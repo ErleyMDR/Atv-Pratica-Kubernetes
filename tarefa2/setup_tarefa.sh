@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # ==============================================================================
-# tarefa2/setup.sh — Tarefa 2: StorageClass (Talos) + ConfigMap/Secret + Postgres
+# tarefa2/setup_tarefa.sh — Tarefa 2: StorageClass (Talos) + ConfigMap/Secret + Postgres
 #
 # Responsabilidades:
 #   1. Configurar driver de armazenamento padrão do Talos (storage/kustomization.yaml)
@@ -248,7 +248,7 @@ setup_postgres_and_pvc() {
  Banco / User: ${pg_db} / ${pg_user}
 
  Próximo passo — validar, popular SQL e testar persistência após deleção:
-   ${SCRIPT_DIR}/start.sh --mode ${MODE} --namespace ${NAMESPACE}
+   ${SCRIPT_DIR}/exec_tarefa.sh --mode ${MODE} --namespace ${NAMESPACE}
 ======================================================================
 EOF
 }

@@ -1,0 +1,15 @@
+=== Transição pós-deleção — 2026-12-13T12:08:38-03:00 ===
+Pod antigo: postgres-db-6c9948d948-27bz9 (término: <=1s)
+Pod novo:   postgres-db-6c9948d948-bf7q2 (1/1 Running: 1s | pg_isready: 2s)
+
+NAME                                 STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE   VOLUMEMODE
+persistentvolumeclaim/postgres-pvc   Bound    pvc-050b83c1-0a7d-494e-9f26-961700cab44e   1Gi        RWO            local-path     <unset>                 91s   Filesystem
+
+NAME                                                        CAPACITY   ACCESS MODES   RECLAIM POLICY   STATUS   CLAIM                  STORAGECLASS   VOLUMEATTRIBUTESCLASS   REASON   AGE   VOLUMEMODE
+persistentvolume/pvc-050b83c1-0a7d-494e-9f26-961700cab44e   1Gi        RWO            Delete           Bound    default/postgres-pvc   local-path     <unset>                          86s   Filesystem
+
+NAME                               READY   STATUS    RESTARTS   AGE   IP           NODE            NOMINATED NODE   READINESS GATES
+pod/nginx-web-69798ccdb6-5rqpw     1/1     Running   0          23m   10.244.5.3   talos-6hm-7r0   <none>           <none>
+pod/nginx-web-69798ccdb6-7d88z     1/1     Running   0          17m   10.244.4.3   talos-owq-5zt   <none>           <none>
+pod/nginx-web-69798ccdb6-tf4r2     1/1     Running   0          24m   10.244.4.2   talos-owq-5zt   <none>           <none>
+pod/postgres-db-6c9948d948-bf7q2   1/1     Running   0          2s    10.244.5.6   talos-6hm-7r0   <none>           <none>

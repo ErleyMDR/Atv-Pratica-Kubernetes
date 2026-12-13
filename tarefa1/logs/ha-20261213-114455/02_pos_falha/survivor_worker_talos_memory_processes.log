@@ -1,0 +1,26 @@
+=== talosctl memory (192.168.56.212) — 2026-12-13T11:50:57-03:00 ===
+NODE             TOTAL   USED   FREE   SHARED   BUFFERS   CACHE   AVAILABLE
+192.168.56.212   925     321    74     106      0         528     388
+
+=== talosctl processes --sort rss (top 20) ===
+NODE             PID    STATE   THREADS   CPU-TIME   VIRTMEM   RESMEM   LABEL                                   COMMAND
+192.168.56.212   1      S       9         7.04       1.5 GB    131 MB   system_u:system_r:init_t:s0             /sbin/init
+192.168.56.212   244    S       7         12.51      1.5 GB    88 MB    system_u:system_r:dashboard_t:s0        /sbin/dashboard
+192.168.56.212   405    S       9         7.93       2.0 GB    78 MB    system_u:system_r:kubelet_t:s0          /usr/local/bin/kubelet --bootstrap-kubeconfig=/etc/kubernetes/bootstrap-kubeconfig --cert-dir=/var/lib/kubelet/pki --config=/etc/kubernetes/kubelet.yaml --hostname-override=talos-6hm-7r0 --kubeconfig=/etc/kubernetes/kubeconfig-kubelet --node-ip=192.168.56.212
+192.168.56.212   297    S       6         0.23       1.5 GB    73 MB    system_u:system_r:apid_t:s0             /apid
+192.168.56.212   88     S       6         0.10       1.4 GB    69 MB    system_u:system_r:sandboxd_t:s0         /sbin/sandboxd
+192.168.56.212   332    S       9         6.68       1.4 GB    58 MB    system_u:system_r:pod_containerd_t:s0   /bin/containerd --address /run/containerd/containerd.sock --config /etc/cri/containerd.toml
+192.168.56.212   894    S       6         0.19       1.3 GB    42 MB    system_u:system_r:pod_t:s0              /opt/bin/flanneld --ip-masq --kube-subnet-mgr --iface-can-reach=192.168.56.1
+192.168.56.212   604    S       4         0.23       1.3 GB    40 MB    system_u:system_r:pod_t:s0              /usr/local/bin/kube-proxy --config=/var/lib/kube-proxy/config.conf --hostname-override=talos-6hm-7r0
+192.168.56.212   97     S       6         0.58       1.3 GB    38 MB    system_u:system_r:sys_containerd_t:s0   /bin/containerd --address /system/run/containerd/containerd.sock --state /system/run/containerd --root /system/var/lib/containerd
+192.168.56.212   503    S       11        2.16       1.3 GB    13 MB    system_u:system_r:pod_containerd_t:s0   /usr/bin/containerd-shim-runc-v2 -namespace k8s.io -id 5bc48f409657b4b260da703deb7db9697ec3afc2e9e94c50d7c028e2adef5a97 -address /run/containerd/containerd.sock
+192.168.56.212   528    S       11        1.77       1.3 GB    13 MB    system_u:system_r:pod_containerd_t:s0   /usr/bin/containerd-shim-runc-v2 -namespace k8s.io -id 4d41c0b1ef962d1cc889b9e9b3fdf568e8e2129a42c64b04dc623a844a15edde -address /run/containerd/containerd.sock
+192.168.56.212   1221   S       11        1.35       1.3 GB    12 MB    system_u:system_r:pod_containerd_t:s0   /usr/bin/containerd-shim-runc-v2 -namespace k8s.io -id 630e19b9e10c7477dbe40687f0d86bad9407bdbe037d800abdbb66a5ac322eec -address /run/containerd/containerd.sock
+192.168.56.212   267    S       10        1.17       1.3 GB    12 MB    system_u:system_r:sys_containerd_t:s0   /usr/bin/containerd-shim-runc-v2 -namespace system -id apid -address /system/run/containerd/containerd.sock
+192.168.56.212   382    S       11        1.28       1.3 GB    11 MB    system_u:system_r:pod_containerd_t:s0   /usr/bin/containerd-shim-runc-v2 -namespace system -id kubelet -address /run/containerd/containerd.sock
+192.168.56.212   102    S       1         0.36       27 MB     6.7 MB   system_u:system_r:udev_t:s0             /sbin/systemd-udevd --resolve-names=never
+192.168.56.212   1271   S       1         0.07       11 MB     6.2 MB   system_u:system_r:pod_t:s0              nginx: master process nginx -g daemon off;
+192.168.56.212   1307   S       1         0.03       11 MB     3.2 MB   system_u:system_r:pod_t:s0              nginx: worker process
+192.168.56.212   543    S       1         0.05       1.1 MB    643 kB   system_u:system_r:pod_t:s0              /pause
+192.168.56.212   563    S       1         0.01       1.1 MB    643 kB   system_u:system_r:pod_t:s0              /pause
+192.168.56.212   1243   S       1         0.04       1.1 MB    643 kB   system_u:system_r:pod_t:s0              /pause

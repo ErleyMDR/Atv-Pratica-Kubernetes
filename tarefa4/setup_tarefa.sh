@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # ==============================================================================
-# tarefa4/setup.sh — Tarefa 4: Inventário, Dry-Run K8s e Plano de Upgrade Talos
+# tarefa4/setup_tarefa.sh — Tarefa 4: Inventário, Dry-Run K8s e Plano de Upgrade Talos
 #
 # Responsabilidades:
 #   1. Verificar o cenário ativo (single ou ha) e listar a versão atual de
@@ -228,7 +228,7 @@ ${dry_run_out}
 Execute o script de orquestração (que inicia o monitor de 0 downtime em processo paralelo, atualiza o K8s se necessário e realiza o upgrade do Talos nó a nó com pausa de confirmação após o 1º nó):
 
 \`\`\`bash
-${SCRIPT_DIR}/start.sh --mode ${MODE} --k8s-version ${TARGET_K8S_VERSION} --talos-version ${TARGET_TALOS_VERSION}
+${SCRIPT_DIR}/exec_tarefa.sh --mode ${MODE} --k8s-version ${TARGET_K8S_VERSION} --talos-version ${TARGET_TALOS_VERSION}
 \`\`\`
 EOF
 

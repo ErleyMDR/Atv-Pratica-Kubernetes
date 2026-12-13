@@ -1,0 +1,73 @@
+=== kubectl get events -n default --sort-by=.lastTimestamp — 2026-12-13T11:55:48-03:00 ===
+LAST SEEN   TYPE      REASON                    OBJECT                            MESSAGE
+14m         Normal    Starting                  node/talos-iwi-e6v                
+14m         Normal    Starting                  node/talos-8l3-936                
+14m         Normal    Starting                  node/talos-owq-5zt                
+14m         Normal    Starting                  node/talos-6hm-7r0                
+4m59s       Normal    Scheduled                 pod/nginx-web-69798ccdb6-7d88z    Successfully assigned default/nginx-web-69798ccdb6-7d88z to talos-owq-5zt
+10m         Normal    Scheduled                 pod/nginx-web-69798ccdb6-5rqpw    Successfully assigned default/nginx-web-69798ccdb6-5rqpw to talos-6hm-7r0
+11m         Normal    Scheduled                 pod/nginx-web-69798ccdb6-pzthl    Successfully assigned default/nginx-web-69798ccdb6-pzthl to talos-6hm-7r0
+11m         Normal    Scheduled                 pod/nginx-web-69798ccdb6-rpt89    Successfully assigned default/nginx-web-69798ccdb6-rpt89 to talos-iwi-e6v
+14m         Normal    Starting                  node/talos-161-b9z                
+14m         Normal    Starting                  node/talos-0if-py8                
+32s         Normal    Starting                  node/talos-8l3-936                
+11m         Normal    Scheduled                 pod/nginx-web-69798ccdb6-tf4r2    Successfully assigned default/nginx-web-69798ccdb6-tf4r2 to talos-owq-5zt
+15m         Normal    RegisteredNode            node/talos-0if-py8                Node talos-0if-py8 event: Registered Node talos-0if-py8 in Controller
+15m         Normal    RegisteredNode            node/talos-8l3-936                Node talos-8l3-936 event: Registered Node talos-8l3-936 in Controller
+14m         Normal    NodeReady                 node/talos-0if-py8                Node talos-0if-py8 status is now: NodeReady
+14m         Normal    RegisteredNode            node/talos-161-b9z                Node talos-161-b9z event: Registered Node talos-161-b9z in Controller
+14m         Normal    NodeReady                 node/talos-8l3-936                Node talos-8l3-936 status is now: NodeReady
+14m         Normal    RegisteredNode            node/talos-iwi-e6v                Node talos-iwi-e6v event: Registered Node talos-iwi-e6v in Controller
+14m         Normal    RegisteredNode            node/talos-owq-5zt                Node talos-owq-5zt event: Registered Node talos-owq-5zt in Controller
+14m         Normal    RegisteredNode            node/talos-6hm-7r0                Node talos-6hm-7r0 event: Registered Node talos-6hm-7r0 in Controller
+14m         Normal    NodeReady                 node/talos-161-b9z                Node talos-161-b9z status is now: NodeReady
+14m         Normal    NodeReady                 node/talos-owq-5zt                Node talos-owq-5zt status is now: NodeReady
+14m         Normal    NodeReady                 node/talos-iwi-e6v                Node talos-iwi-e6v status is now: NodeReady
+14m         Normal    NodeReady                 node/talos-6hm-7r0                Node talos-6hm-7r0 status is now: NodeReady
+12m         Normal    ScalingReplicaSet         deployment/nginx-web              Scaled up replica set nginx-web-69798ccdb6 from 0 to 1
+12m         Normal    SuccessfulCreate          replicaset/nginx-web-69798ccdb6   Created pod: nginx-web-69798ccdb6-tf4r2
+12m         Normal    SuccessfulCreate          replicaset/nginx-web-69798ccdb6   Created pod: nginx-web-69798ccdb6-pzthl
+12m         Normal    SuccessfulCreate          replicaset/nginx-web-69798ccdb6   Created pod: nginx-web-69798ccdb6-rpt89
+12m         Normal    ScalingReplicaSet         deployment/nginx-web              Scaled up replica set nginx-web-69798ccdb6 from 1 to 3
+11m         Normal    Pulling                   pod/nginx-web-69798ccdb6-tf4r2    Pulling image "nginx:alpine"
+11m         Normal    Pulling                   pod/nginx-web-69798ccdb6-rpt89    Pulling image "nginx:alpine"
+11m         Normal    Pulling                   pod/nginx-web-69798ccdb6-pzthl    Pulling image "nginx:alpine"
+11m         Normal    Created                   pod/nginx-web-69798ccdb6-rpt89    Container created
+11m         Normal    Pulled                    pod/nginx-web-69798ccdb6-rpt89    Successfully pulled image "nginx:alpine" in 10.937s (10.937s including waiting). Image size: 28817063 bytes.
+11m         Normal    Started                   pod/nginx-web-69798ccdb6-tf4r2    Container started
+11m         Normal    Created                   pod/nginx-web-69798ccdb6-tf4r2    Container created
+11m         Normal    Pulled                    pod/nginx-web-69798ccdb6-tf4r2    Successfully pulled image "nginx:alpine" in 11.427s (11.427s including waiting). Image size: 28817063 bytes.
+11m         Normal    Pulled                    pod/nginx-web-69798ccdb6-pzthl    Successfully pulled image "nginx:alpine" in 10.523s (10.523s including waiting). Image size: 28817063 bytes.
+11m         Normal    Created                   pod/nginx-web-69798ccdb6-pzthl    Container created
+11m         Normal    Started                   pod/nginx-web-69798ccdb6-pzthl    Container started
+11m         Normal    Started                   pod/nginx-web-69798ccdb6-rpt89    Container started
+10m         Normal    SuccessfulCreate          replicaset/nginx-web-69798ccdb6   Created pod: nginx-web-69798ccdb6-5rqpw
+10m         Normal    Killing                   pod/nginx-web-69798ccdb6-pzthl    Stopping container nginx
+10m         Normal    Pulled                    pod/nginx-web-69798ccdb6-5rqpw    Container image "nginx:alpine" already present on machine and can be accessed by the pod
+10m         Normal    Created                   pod/nginx-web-69798ccdb6-5rqpw    Container created
+10m         Normal    Started                   pod/nginx-web-69798ccdb6-5rqpw    Container started
+10m         Warning   NodeNotReady              pod/nginx-web-69798ccdb6-rpt89    Node is not ready
+10m         Normal    NodeNotReady              node/talos-iwi-e6v                Node talos-iwi-e6v status is now: NodeNotReady
+5m          Normal    TaintManagerEviction      pod/nginx-web-69798ccdb6-rpt89    Marking for deletion Pod default/nginx-web-69798ccdb6-rpt89
+5m          Normal    SuccessfulCreate          replicaset/nginx-web-69798ccdb6   Created pod: nginx-web-69798ccdb6-7d88z
+4m59s       Normal    Pulled                    pod/nginx-web-69798ccdb6-7d88z    Container image "nginx:alpine" already present on machine and can be accessed by the pod
+4m59s       Normal    Created                   pod/nginx-web-69798ccdb6-7d88z    Container created
+4m59s       Normal    Started                   pod/nginx-web-69798ccdb6-7d88z    Container started
+36s         Normal    NodeHasSufficientPID      node/talos-8l3-936                Node talos-8l3-936 status is now: NodeHasSufficientPID
+36s         Normal    NodeNotReady              node/talos-8l3-936                Node talos-8l3-936 status is now: NodeNotReady
+36s         Warning   Rebooted                  node/talos-8l3-936                Node talos-8l3-936 has been rebooted, boot id: 360506c3-223b-47c2-817b-87c395750c49
+36s         Normal    NodeHasNoDiskPressure     node/talos-8l3-936                Node talos-8l3-936 status is now: NodeHasNoDiskPressure
+36s         Normal    NodeHasSufficientMemory   node/talos-8l3-936                Node talos-8l3-936 status is now: NodeHasSufficientMemory
+36s         Normal    NodeAllocatableEnforced   node/talos-8l3-936                Updated Node Allocatable limit across pods
+36s         Normal    Starting                  node/talos-8l3-936                Starting kubelet.
+34s         Normal    NodeReady                 node/talos-8l3-936                Node talos-8l3-936 status is now: NodeReady
+4s          Normal    Starting                  node/talos-iwi-e6v                Starting kubelet.
+3s          Warning   Rebooted                  node/talos-iwi-e6v                Node talos-iwi-e6v has been rebooted, boot id: a8db7944-3874-4582-9067-66b939b22f42
+3s          Normal    NodeHasSufficientMemory   node/talos-iwi-e6v                Node talos-iwi-e6v status is now: NodeHasSufficientMemory
+3s          Normal    NodeHasNoDiskPressure     node/talos-iwi-e6v                Node talos-iwi-e6v status is now: NodeHasNoDiskPressure
+3s          Normal    NodeHasSufficientPID      node/talos-iwi-e6v                Node talos-iwi-e6v status is now: NodeHasSufficientPID
+3s          Normal    NodeNotReady              node/talos-iwi-e6v                Node talos-iwi-e6v status is now: NodeNotReady
+3s          Normal    NodeAllocatableEnforced   node/talos-iwi-e6v                Updated Node Allocatable limit across pods
+3s          Warning   FailedKillPod             pod/nginx-web-69798ccdb6-rpt89    error killing pod: failed to "KillPodSandbox" for "e896556f-4126-43fb-8a06-d9f9a09f06ea" with KillPodSandboxError: "rpc error: code = Unknown desc = failed to destroy network for sandbox \"d0b2384b77b806e944f63b962374ddfceb2f42c1c498726ef4d695d9805a289e\": cni plugin not initialized"
+2s          Normal    NodeReady                 node/talos-iwi-e6v                Node talos-iwi-e6v status is now: NodeReady
+1s          Warning   FailedMount               pod/nginx-web-69798ccdb6-rpt89    MountVolume.SetUp failed for volume "kube-api-access-5rf8q" : object "default"/"kube-root-ca.crt" not registered

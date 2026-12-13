@@ -1,0 +1,11 @@
+=== talosctl stats --namespace cri (192.168.56.212) — 2026-12-13T12:08:39-03:00 ===
+NODE             NAMESPACE   ID                                                              MEMORY(MB)   CPU
+192.168.56.212   k8s.io      default/nginx-web-69798ccdb6-5rqpw                              0.00         0
+192.168.56.212   k8s.io      └─ default/nginx-web-69798ccdb6-5rqpw:nginx:a2470d242610        2.61         253045000
+192.168.56.212   k8s.io      default/postgres-db-6c9948d948-bf7q2                            0.00         0
+192.168.56.212   k8s.io      └─ default/postgres-db-6c9948d948-bf7q2:postgres:1beabec719f1   24.29        413671000
+192.168.56.212   k8s.io      kube-system/kube-flannel-khkn4                                  0.00         0
+192.168.56.212   k8s.io      └─ kube-system/kube-flannel-khkn4:install-config:16d43c44d0bc   0.00         0
+192.168.56.212   k8s.io      └─ kube-system/kube-flannel-khkn4:kube-flannel:353761f0f5bf     21.65        410561000
+192.168.56.212   k8s.io      kube-system/kube-proxy-ktwt7                                    0.00         0
+192.168.56.212   k8s.io      └─ kube-system/kube-proxy-ktwt7:kube-proxy:b58898c5b47a         29.70        684378000

@@ -1,0 +1,3 @@
+=== talosctl containers --namespace system (192.168.56.212) — 2026-12-13T11:50:56-03:00 ===
+NODE             NAMESPACE   ID     IMAGE   PID   STATUS
+192.168.56.212   system      apid           297   RUNNING

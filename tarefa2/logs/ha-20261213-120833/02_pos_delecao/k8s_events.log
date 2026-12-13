@@ -1,0 +1,91 @@
+=== kubectl get events -n default --sort-by=.lastTimestamp ===
+LAST SEEN   TYPE      REASON                    OBJECT                               MESSAGE
+13m         Normal    Starting                  node/talos-8l3-936                   
+27m         Normal    Starting                  node/talos-161-b9z                   
+27m         Normal    Starting                  node/talos-8l3-936                   
+24m         Normal    Scheduled                 pod/nginx-web-69798ccdb6-tf4r2       Successfully assigned default/nginx-web-69798ccdb6-tf4r2 to talos-owq-5zt
+17m         Normal    Scheduled                 pod/nginx-web-69798ccdb6-7d88z       Successfully assigned default/nginx-web-69798ccdb6-7d88z to talos-owq-5zt
+23m         Normal    Scheduled                 pod/nginx-web-69798ccdb6-5rqpw       Successfully assigned default/nginx-web-69798ccdb6-5rqpw to talos-6hm-7r0
+27m         Normal    Starting                  node/talos-6hm-7r0                   
+27m         Normal    Starting                  node/talos-0if-py8                   
+24m         Normal    Scheduled                 pod/nginx-web-69798ccdb6-pzthl       Successfully assigned default/nginx-web-69798ccdb6-pzthl to talos-6hm-7r0
+27m         Normal    Starting                  node/talos-iwi-e6v                   
+27m         Normal    Starting                  node/talos-owq-5zt                   
+24m         Normal    Scheduled                 pod/nginx-web-69798ccdb6-rpt89       Successfully assigned default/nginx-web-69798ccdb6-rpt89 to talos-iwi-e6v
+12m         Normal    Starting                  node/talos-iwi-e6v                   
+84s         Normal    Scheduled                 pod/postgres-db-6c9948d948-27bz9     Successfully assigned default/postgres-db-6c9948d948-27bz9 to talos-6hm-7r0
+1s          Normal    Scheduled                 pod/postgres-db-6c9948d948-bf7q2     Successfully assigned default/postgres-db-6c9948d948-bf7q2 to talos-6hm-7r0
+28m         Normal    RegisteredNode            node/talos-0if-py8                   Node talos-0if-py8 event: Registered Node talos-0if-py8 in Controller
+27m         Normal    RegisteredNode            node/talos-8l3-936                   Node talos-8l3-936 event: Registered Node talos-8l3-936 in Controller
+27m         Normal    NodeReady                 node/talos-0if-py8                   Node talos-0if-py8 status is now: NodeReady
+27m         Normal    RegisteredNode            node/talos-161-b9z                   Node talos-161-b9z event: Registered Node talos-161-b9z in Controller
+27m         Normal    NodeReady                 node/talos-8l3-936                   Node talos-8l3-936 status is now: NodeReady
+27m         Normal    RegisteredNode            node/talos-owq-5zt                   Node talos-owq-5zt event: Registered Node talos-owq-5zt in Controller
+27m         Normal    RegisteredNode            node/talos-6hm-7r0                   Node talos-6hm-7r0 event: Registered Node talos-6hm-7r0 in Controller
+27m         Normal    RegisteredNode            node/talos-iwi-e6v                   Node talos-iwi-e6v event: Registered Node talos-iwi-e6v in Controller
+27m         Normal    NodeReady                 node/talos-161-b9z                   Node talos-161-b9z status is now: NodeReady
+27m         Normal    NodeReady                 node/talos-owq-5zt                   Node talos-owq-5zt status is now: NodeReady
+26m         Normal    NodeReady                 node/talos-iwi-e6v                   Node talos-iwi-e6v status is now: NodeReady
+26m         Normal    NodeReady                 node/talos-6hm-7r0                   Node talos-6hm-7r0 status is now: NodeReady
+24m         Normal    ScalingReplicaSet         deployment/nginx-web                 Scaled up replica set nginx-web-69798ccdb6 from 0 to 1
+24m         Normal    SuccessfulCreate          replicaset/nginx-web-69798ccdb6      Created pod: nginx-web-69798ccdb6-pzthl
+24m         Normal    SuccessfulCreate          replicaset/nginx-web-69798ccdb6      Created pod: nginx-web-69798ccdb6-rpt89
+24m         Normal    SuccessfulCreate          replicaset/nginx-web-69798ccdb6      Created pod: nginx-web-69798ccdb6-tf4r2
+24m         Normal    ScalingReplicaSet         deployment/nginx-web                 Scaled up replica set nginx-web-69798ccdb6 from 1 to 3
+24m         Normal    Pulling                   pod/nginx-web-69798ccdb6-tf4r2       Pulling image "nginx:alpine"
+24m         Normal    Pulling                   pod/nginx-web-69798ccdb6-pzthl       Pulling image "nginx:alpine"
+24m         Normal    Pulling                   pod/nginx-web-69798ccdb6-rpt89       Pulling image "nginx:alpine"
+24m         Normal    Started                   pod/nginx-web-69798ccdb6-rpt89       Container started
+24m         Normal    Pulled                    pod/nginx-web-69798ccdb6-tf4r2       Successfully pulled image "nginx:alpine" in 11.427s (11.427s including waiting). Image size: 28817063 bytes.
+24m         Normal    Created                   pod/nginx-web-69798ccdb6-rpt89       Container created
+24m         Normal    Pulled                    pod/nginx-web-69798ccdb6-rpt89       Successfully pulled image "nginx:alpine" in 10.937s (10.937s including waiting). Image size: 28817063 bytes.
+24m         Normal    Created                   pod/nginx-web-69798ccdb6-tf4r2       Container created
+24m         Normal    Started                   pod/nginx-web-69798ccdb6-pzthl       Container started
+24m         Normal    Created                   pod/nginx-web-69798ccdb6-pzthl       Container created
+24m         Normal    Pulled                    pod/nginx-web-69798ccdb6-pzthl       Successfully pulled image "nginx:alpine" in 10.523s (10.523s including waiting). Image size: 28817063 bytes.
+24m         Normal    Started                   pod/nginx-web-69798ccdb6-tf4r2       Container started
+23m         Normal    SuccessfulCreate          replicaset/nginx-web-69798ccdb6      Created pod: nginx-web-69798ccdb6-5rqpw
+23m         Normal    Killing                   pod/nginx-web-69798ccdb6-pzthl       Stopping container nginx
+23m         Normal    Pulled                    pod/nginx-web-69798ccdb6-5rqpw       Container image "nginx:alpine" already present on machine and can be accessed by the pod
+23m         Normal    Created                   pod/nginx-web-69798ccdb6-5rqpw       Container created
+23m         Normal    Started                   pod/nginx-web-69798ccdb6-5rqpw       Container started
+22m         Normal    NodeNotReady              node/talos-iwi-e6v                   Node talos-iwi-e6v status is now: NodeNotReady
+22m         Warning   NodeNotReady              pod/nginx-web-69798ccdb6-rpt89       Node is not ready
+17m         Normal    SuccessfulCreate          replicaset/nginx-web-69798ccdb6      Created pod: nginx-web-69798ccdb6-7d88z
+17m         Normal    TaintManagerEviction      pod/nginx-web-69798ccdb6-rpt89       Marking for deletion Pod default/nginx-web-69798ccdb6-rpt89
+17m         Normal    Pulled                    pod/nginx-web-69798ccdb6-7d88z       Container image "nginx:alpine" already present on machine and can be accessed by the pod
+17m         Normal    Started                   pod/nginx-web-69798ccdb6-7d88z       Container started
+17m         Normal    Created                   pod/nginx-web-69798ccdb6-7d88z       Container created
+13m         Normal    NodeAllocatableEnforced   node/talos-8l3-936                   Updated Node Allocatable limit across pods
+13m         Normal    NodeHasSufficientMemory   node/talos-8l3-936                   Node talos-8l3-936 status is now: NodeHasSufficientMemory
+13m         Normal    NodeHasNoDiskPressure     node/talos-8l3-936                   Node talos-8l3-936 status is now: NodeHasNoDiskPressure
+13m         Normal    NodeHasSufficientPID      node/talos-8l3-936                   Node talos-8l3-936 status is now: NodeHasSufficientPID
+13m         Warning   Rebooted                  node/talos-8l3-936                   Node talos-8l3-936 has been rebooted, boot id: 360506c3-223b-47c2-817b-87c395750c49
+13m         Normal    NodeNotReady              node/talos-8l3-936                   Node talos-8l3-936 status is now: NodeNotReady
+13m         Normal    Starting                  node/talos-8l3-936                   Starting kubelet.
+13m         Normal    NodeReady                 node/talos-8l3-936                   Node talos-8l3-936 status is now: NodeReady
+12m         Normal    Starting                  node/talos-iwi-e6v                   Starting kubelet.
+12m         Warning   FailedKillPod             pod/nginx-web-69798ccdb6-rpt89       error killing pod: failed to "KillPodSandbox" for "e896556f-4126-43fb-8a06-d9f9a09f06ea" with KillPodSandboxError: "rpc error: code = Unknown desc = failed to destroy network for sandbox \"d0b2384b77b806e944f63b962374ddfceb2f42c1c498726ef4d695d9805a289e\": cni plugin not initialized"
+12m         Normal    NodeAllocatableEnforced   node/talos-iwi-e6v                   Updated Node Allocatable limit across pods
+12m         Normal    NodeNotReady              node/talos-iwi-e6v                   Node talos-iwi-e6v status is now: NodeNotReady
+12m         Normal    NodeHasSufficientPID      node/talos-iwi-e6v                   Node talos-iwi-e6v status is now: NodeHasSufficientPID
+12m         Normal    NodeHasNoDiskPressure     node/talos-iwi-e6v                   Node talos-iwi-e6v status is now: NodeHasNoDiskPressure
+12m         Normal    NodeHasSufficientMemory   node/talos-iwi-e6v                   Node talos-iwi-e6v status is now: NodeHasSufficientMemory
+12m         Warning   Rebooted                  node/talos-iwi-e6v                   Node talos-iwi-e6v has been rebooted, boot id: a8db7944-3874-4582-9067-66b939b22f42
+12m         Normal    NodeReady                 node/talos-iwi-e6v                   Node talos-iwi-e6v status is now: NodeReady
+12m         Warning   FailedMount               pod/nginx-web-69798ccdb6-rpt89       MountVolume.SetUp failed for volume "kube-api-access-5rf8q" : object "default"/"kube-root-ca.crt" not registered
+91s         Normal    ScalingReplicaSet         deployment/postgres-db               Scaled up replica set postgres-db-6c9948d948 from 0 to 1
+91s         Normal    SuccessfulCreate          replicaset/postgres-db-6c9948d948    Created pod: postgres-db-6c9948d948-27bz9
+91s         Normal    WaitForFirstConsumer      persistentvolumeclaim/postgres-pvc   waiting for first consumer to be created before binding
+91s         Normal    ExternalProvisioning      persistentvolumeclaim/postgres-pvc   Waiting for a volume to be created either by the external provisioner 'rancher.io/local-path' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+91s         Normal    Provisioning              persistentvolumeclaim/postgres-pvc   External provisioner is provisioning volume for claim "default/postgres-pvc"
+86s         Normal    ProvisioningSucceeded     persistentvolumeclaim/postgres-pvc   Successfully provisioned volume pvc-050b83c1-0a7d-494e-9f26-961700cab44e
+84s         Normal    Pulling                   pod/postgres-db-6c9948d948-27bz9     Pulling image "postgres:16-alpine"
+73s         Normal    Pulled                    pod/postgres-db-6c9948d948-27bz9     Successfully pulled image "postgres:16-alpine" in 11.225s (11.225s including waiting). Image size: 119010005 bytes.
+73s         Normal    Created                   pod/postgres-db-6c9948d948-27bz9     Container created
+73s         Normal    Started                   pod/postgres-db-6c9948d948-27bz9     Container started
+2s          Normal    SuccessfulCreate          replicaset/postgres-db-6c9948d948    Created pod: postgres-db-6c9948d948-bf7q2
+2s          Normal    Killing                   pod/postgres-db-6c9948d948-27bz9     Stopping container postgres
+1s          Normal    Pulled                    pod/postgres-db-6c9948d948-bf7q2     Container image "postgres:16-alpine" already present on machine and can be accessed by the pod
+1s          Normal    Created                   pod/postgres-db-6c9948d948-bf7q2     Container created
+1s          Normal    Started                   pod/postgres-db-6c9948d948-bf7q2     Container started

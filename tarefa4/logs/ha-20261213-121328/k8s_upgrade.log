@@ -1,0 +1,232 @@
+automatically detected the lowest Kubernetes version 1.37.1
+discovered controlplane nodes ["192.168.56.202" "192.168.56.203" "192.168.56.201"]
+discovered worker nodes ["192.168.56.212" "192.168.56.211" "192.168.56.213"]
+> "192.168.56.202": Talos version 1.14.5 is compatible with Kubernetes version 1.37.2
+> "192.168.56.203": Talos version 1.14.5 is compatible with Kubernetes version 1.37.2
+> "192.168.56.201": Talos version 1.14.5 is compatible with Kubernetes version 1.37.2
+> "192.168.56.212": Talos version 1.14.5 is compatible with Kubernetes version 1.37.2
+> "192.168.56.211": Talos version 1.14.5 is compatible with Kubernetes version 1.37.2
+> "192.168.56.213": Talos version 1.14.5 is compatible with Kubernetes version 1.37.2
+ > "192.168.56.202": pre-pulling registry.k8s.io/kube-apiserver:v1.37.2
+ > "192.168.56.203": pre-pulling registry.k8s.io/kube-apiserver:v1.37.2
+ > "192.168.56.201": pre-pulling registry.k8s.io/kube-apiserver:v1.37.2
+ > "192.168.56.202": pre-pulling registry.k8s.io/kube-controller-manager:v1.37.2
+ > "192.168.56.203": pre-pulling registry.k8s.io/kube-controller-manager:v1.37.2
+ > "192.168.56.201": pre-pulling registry.k8s.io/kube-controller-manager:v1.37.2
+ > "192.168.56.202": pre-pulling registry.k8s.io/kube-scheduler:v1.37.2
+ > "192.168.56.203": pre-pulling registry.k8s.io/kube-scheduler:v1.37.2
+ > "192.168.56.201": pre-pulling registry.k8s.io/kube-scheduler:v1.37.2
+ > "192.168.56.202": pre-pulling ghcr.io/siderolabs/kubelet:v1.37.2
+ > "192.168.56.203": pre-pulling ghcr.io/siderolabs/kubelet:v1.37.2
+ > "192.168.56.201": pre-pulling ghcr.io/siderolabs/kubelet:v1.37.2
+ > "192.168.56.212": pre-pulling ghcr.io/siderolabs/kubelet:v1.37.2
+ > "192.168.56.211": pre-pulling ghcr.io/siderolabs/kubelet:v1.37.2
+ > "192.168.56.213": pre-pulling ghcr.io/siderolabs/kubelet:v1.37.2
+updating "kube-apiserver" to version "1.37.2"
+ > "192.168.56.202": starting update
+ > update kube-apiserver: 1.37.1 -> 1.37.2
+ > "192.168.56.202": machine configuration patched
+ > "192.168.56.202": waiting for kube-apiserver pod update
+ > "192.168.56.202": kube-apiserver: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.202": kube-apiserver: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.202": kube-apiserver: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.202": kube-apiserver: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.202": kube-apiserver: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.202": kube-apiserver: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.202": kube-apiserver: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.202": kube-apiserver: pod is not ready, waiting
+ > "192.168.56.202": kube-apiserver: pod is not ready, waiting
+ > "192.168.56.202": kube-apiserver: pod is not ready, waiting
+ > "192.168.56.202": kube-apiserver: pod is not ready, waiting
+ < "192.168.56.202": successfully updated
+ > "192.168.56.203": starting update
+ > update kube-apiserver: 1.37.1 -> 1.37.2
+ > "192.168.56.203": machine configuration patched
+ > "192.168.56.203": waiting for kube-apiserver pod update
+ > "192.168.56.203": kube-apiserver: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.203": kube-apiserver: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.203": kube-apiserver: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.203": kube-apiserver: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.203": kube-apiserver: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.203": kube-apiserver: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.203": kube-apiserver: pod is not ready, waiting
+ > "192.168.56.203": kube-apiserver: pod is not ready, waiting
+ > "192.168.56.203": kube-apiserver: pod is not ready, waiting
+ > "192.168.56.203": kube-apiserver: pod is not ready, waiting
+ < "192.168.56.203": successfully updated
+ > "192.168.56.201": starting update
+ > update kube-apiserver: 1.37.1 -> 1.37.2
+ > "192.168.56.201": machine configuration patched
+ > "192.168.56.201": waiting for kube-apiserver pod update
+ > "192.168.56.201": kube-apiserver: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.201": kube-apiserver: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.201": kube-apiserver: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.201": kube-apiserver: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.201": kube-apiserver: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.201": kube-apiserver: waiting, config version mismatch: got "1", expected "2"
+ < "192.168.56.201": successfully updated
+updating "kube-controller-manager" to version "1.37.2"
+ > "192.168.56.202": starting update
+ > update kube-controller-manager: 1.37.1 -> 1.37.2
+ > "192.168.56.202": machine configuration patched
+ > "192.168.56.202": waiting for kube-controller-manager pod update
+ > "192.168.56.202": kube-controller-manager: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.202": kube-controller-manager: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.202": kube-controller-manager: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.202": kube-controller-manager: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.202": kube-controller-manager: pod is not ready, waiting
+ > "192.168.56.202": kube-controller-manager: pod is not ready, waiting
+ > "192.168.56.202": kube-controller-manager: pod is not ready, waiting
+ > "192.168.56.202": kube-controller-manager: pod is not ready, waiting
+ < "192.168.56.202": successfully updated
+ > "192.168.56.203": starting update
+ > update kube-controller-manager: 1.37.1 -> 1.37.2
+ > "192.168.56.203": machine configuration patched
+ > "192.168.56.203": waiting for kube-controller-manager pod update
+ > "192.168.56.203": kube-controller-manager: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.203": kube-controller-manager: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.203": kube-controller-manager: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.203": kube-controller-manager: pod is not ready, waiting
+ > "192.168.56.203": kube-controller-manager: pod is not ready, waiting
+ > "192.168.56.203": kube-controller-manager: pod is not ready, waiting
+ > "192.168.56.203": kube-controller-manager: pod is not ready, waiting
+ < "192.168.56.203": successfully updated
+ > "192.168.56.201": starting update
+ > update kube-controller-manager: 1.37.1 -> 1.37.2
+ > "192.168.56.201": machine configuration patched
+ > "192.168.56.201": waiting for kube-controller-manager pod update
+ > "192.168.56.201": kube-controller-manager: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.201": kube-controller-manager: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.201": kube-controller-manager: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.201": kube-controller-manager: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.201": kube-controller-manager: pod is not ready, waiting
+ > "192.168.56.201": kube-controller-manager: pod is not ready, waiting
+ > "192.168.56.201": kube-controller-manager: pod is not ready, waiting
+ > "192.168.56.201": kube-controller-manager: pod is not ready, waiting
+ < "192.168.56.201": successfully updated
+updating "kube-scheduler" to version "1.37.2"
+ > "192.168.56.202": starting update
+ > update kube-scheduler: 1.37.1 -> 1.37.2
+ > "192.168.56.202": machine configuration patched
+ > "192.168.56.202": waiting for kube-scheduler pod update
+ > "192.168.56.202": kube-scheduler: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.202": kube-scheduler: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.202": kube-scheduler: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.202": kube-scheduler: pod is not ready, waiting
+ > "192.168.56.202": kube-scheduler: pod is not ready, waiting
+ > "192.168.56.202": kube-scheduler: pod is not ready, waiting
+ < "192.168.56.202": successfully updated
+ > "192.168.56.203": starting update
+ > update kube-scheduler: 1.37.1 -> 1.37.2
+ > "192.168.56.203": machine configuration patched
+ > "192.168.56.203": waiting for kube-scheduler pod update
+ > "192.168.56.203": kube-scheduler: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.203": kube-scheduler: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.203": kube-scheduler: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.203": kube-scheduler: pod is not ready, waiting
+ > "192.168.56.203": kube-scheduler: pod is not ready, waiting
+ > "192.168.56.203": kube-scheduler: pod is not ready, waiting
+ < "192.168.56.203": successfully updated
+ > "192.168.56.201": starting update
+ > update kube-scheduler: 1.37.1 -> 1.37.2
+ > "192.168.56.201": machine configuration patched
+ > "192.168.56.201": waiting for kube-scheduler pod update
+ > "192.168.56.201": kube-scheduler: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.201": kube-scheduler: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.201": kube-scheduler: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.201": kube-scheduler: waiting, config version mismatch: got "1", expected "2"
+ > "192.168.56.201": kube-scheduler: pod is not ready, waiting
+ > "192.168.56.201": kube-scheduler: pod is not ready, waiting
+ > "192.168.56.201": kube-scheduler: pod is not ready, waiting
+ > "192.168.56.201": kube-scheduler: pod is not ready, waiting
+ < "192.168.56.201": successfully updated
+updating kube-proxy to version "1.37.2"
+ > "192.168.56.202": starting update
+ > "192.168.56.203": starting update
+ > "192.168.56.201": starting update
+updating kubelet to version "1.37.2"
+ > "192.168.56.202": starting update
+ > update kubelet: 1.37.1 -> 1.37.2
+ > "192.168.56.202": machine configuration patched
+ > "192.168.56.202": waiting for kubelet restart
+ > "192.168.56.202": waiting for node update
+ < "192.168.56.202": successfully updated
+ > "192.168.56.203": starting update
+ > update kubelet: 1.37.1 -> 1.37.2
+ > "192.168.56.203": machine configuration patched
+ > "192.168.56.203": waiting for kubelet restart
+ > "192.168.56.203": waiting for node update
+ < "192.168.56.203": successfully updated
+ > "192.168.56.201": starting update
+ > update kubelet: 1.37.1 -> 1.37.2
+ > "192.168.56.201": machine configuration patched
+ > "192.168.56.201": waiting for kubelet restart
+ > "192.168.56.201": waiting for node update
+ < "192.168.56.201": successfully updated
+ > "192.168.56.212": starting update
+ > update kubelet: 1.37.1 -> 1.37.2
+ > "192.168.56.212": machine configuration patched
+ > "192.168.56.212": waiting for kubelet restart
+ > "192.168.56.212": waiting for node update
+ < "192.168.56.212": successfully updated
+ > "192.168.56.211": starting update
+ > update kubelet: 1.37.1 -> 1.37.2
+ > "192.168.56.211": machine configuration patched
+ > "192.168.56.211": waiting for kubelet restart
+ > "192.168.56.211": waiting for node update
+ < "192.168.56.211": successfully updated
+ > "192.168.56.213": starting update
+ > update kubelet: 1.37.1 -> 1.37.2
+ > "192.168.56.213": machine configuration patched
+ > "192.168.56.213": waiting for kubelet restart
+ > "192.168.56.213": waiting for node update
+ < "192.168.56.213": successfully updated
+updating manifests
+ > skipped ClusterRole/flannel: no changes
+ > skipped ClusterRole/system:coredns: no changes
+ > skipped ClusterRole/system:talos-nodes: no changes
+ > skipped ConfigMap/kube-system/coredns: no changes
+ > skipped ConfigMap/kube-system/kube-flannel-cfg: no changes
+ > skipped ConfigMap/kube-system/kube-proxy-config-2705c1c54a3ffec7: no changes
+ > skipped ConfigMap/kube-system/kubeconfig-in-cluster: no changes
+ > skipped Secret/kube-system/bootstrap-token-5if416: no changes
+ > skipped ClusterRoleBinding/flannel: no changes
+ > skipped ClusterRoleBinding/kube-proxy: no changes
+ > skipped ClusterRoleBinding/system-bootstrap-approve-node-client-csr: no changes
+ > skipped ClusterRoleBinding/system-bootstrap-node-bootstrapper: no changes
+ > skipped ClusterRoleBinding/system-bootstrap-node-renewal: no changes
+ > skipped ClusterRoleBinding/system:coredns: no changes
+ > skipped ClusterRoleBinding/system:talos-nodes: no changes
+ > skipped ServiceAccount/kube-system/coredns: no changes
+ > skipped ServiceAccount/kube-system/flannel: no changes
+ > skipped ServiceAccount/kube-system/kube-proxy: no changes
+ > skipped Service/kube-system/kube-dns: no changes
+ > skipped Deployment/kube-system/coredns: no changes
+ > skipped DaemonSet/kube-system/kube-flannel: no changes
+ < configured DaemonSet/kube-system/kube-proxy
+--- a/apps/v1.DaemonSet/kube-system/kube-proxy
++++ b/apps/v1.DaemonSet/kube-system/kube-proxy
+@@ -3,9 +3,9 @@
+ metadata:
+   annotations:
+     config.k8s.io/owning-inventory: talos-bootstrap-manifests-inventory
+-    deprecated.daemonset.template.generation: "1"
++    deprecated.daemonset.template.generation: "2"
+   creationTimestamp: "2026-12-13T14:40:25Z"
++  generation: 2
+-  generation: 1
+   labels:
+     k8s-app: kube-proxy
+     tier: node
+@@ -55,7 +55,7 @@
+             fieldRef:
+               apiVersion: v1
+               fieldPath: status.podIP
++        image: registry.k8s.io/kube-proxy:v1.37.2
+-        image: registry.k8s.io/kube-proxy:v1.37.1
+         imagePullPolicy: IfNotPresent
+         name: kube-proxy
+         resources:
+
+waiting for kubernetes objects to be fully reconciled
+done

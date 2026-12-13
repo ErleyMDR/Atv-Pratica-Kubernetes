@@ -1,0 +1,15 @@
+=== talosctl stats --namespace cri (192.168.56.201) — 2026-12-13T11:50:56-03:00 ===
+NODE             NAMESPACE   ID                                                                                          MEMORY(MB)   CPU
+192.168.56.201   k8s.io      kube-system/kube-apiserver-talos-8l3-936                                                    0.00         0
+192.168.56.201   k8s.io      └─ kube-system/kube-apiserver-talos-8l3-936:kube-apiserver:87cabfb27334                     219.44       28648086000
+192.168.56.201   k8s.io      kube-system/kube-controller-manager-talos-8l3-936                                           0.00         0
+192.168.56.201   k8s.io      └─ kube-system/kube-controller-manager-talos-8l3-936:kube-controller-manager:29160116bf28   0.00         0
+192.168.56.201   k8s.io      └─ kube-system/kube-controller-manager-talos-8l3-936:kube-controller-manager:695fb13b274b   15.81        1232860000
+192.168.56.201   k8s.io      kube-system/kube-flannel-fb5mj                                                              0.00         0
+192.168.56.201   k8s.io      └─ kube-system/kube-flannel-fb5mj:install-config:1a496cc7d233                               0.00         0
+192.168.56.201   k8s.io      └─ kube-system/kube-flannel-fb5mj:kube-flannel:e0e02721e0bb                                 9.03         373722000
+192.168.56.201   k8s.io      kube-system/kube-proxy-sc4x9                                                                0.00         0
+192.168.56.201   k8s.io      └─ kube-system/kube-proxy-sc4x9:kube-proxy:0087557abe0e                                     12.23        704950000
+192.168.56.201   k8s.io      kube-system/kube-scheduler-talos-8l3-936                                                    0.00         0
+192.168.56.201   k8s.io      └─ kube-system/kube-scheduler-talos-8l3-936:kube-scheduler:024ff6f07e96                     19.87        2221625000
+192.168.56.201   k8s.io      └─ kube-system/kube-scheduler-talos-8l3-936:kube-scheduler:d50084f65cd4                     0.00         0

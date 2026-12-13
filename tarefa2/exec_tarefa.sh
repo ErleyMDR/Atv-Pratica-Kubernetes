@@ -2,11 +2,11 @@
 set -euo pipefail
 
 # ==============================================================================
-# tarefa2/start.sh — Tarefa 2: Validação, Carga SQL, Deleção do Pod e Persistência
+# tarefa2/exec_tarefa.sh — Tarefa 2: Validação, Carga SQL, Deleção do Pod e Persistência
 #
 # Responsabilidades:
 #   1. Validar existência do local-path-storage, StorageClass, PVC/PV e postgres-db
-#      (acionando ./setup.sh automaticamente se faltar algum recurso)
+#      (acionando ./setup_tarefa.sh automaticamente se faltar algum recurso)
 #   2. Executar todos os scripts SQL em postgres/sql/ ordenadamente via psql
 #   3. Coletar baseline pré-deleção (SQL hash, PVC/PV, talosctl containers/stats/ls)
 #   4. Deletar o Pod do PostgreSQL e cronometrar término, recriação e pg_isready
@@ -66,7 +66,7 @@ Opções:
   -m, --mode <single|ha>  Cenário alvo (se omitido, detecta automaticamente)
   -n, --namespace <ns>    Namespace do PostgreSQL (padrão: default)
       --check             Apenas valida se local-path-storage, PV/PVC e postgres-db existem
-      --no-setup          Não chama setup.sh automaticamente caso falte algum recurso
+      --no-setup          Não chama setup_tarefa.sh automaticamente caso falte algum recurso
       --reset-db          Recria as tabelas (DROP TABLE ... CASCADE) antes dos scripts SQL
       --timeout <seg>     Timeout para recriação do Pod e pg_isready (padrão: 180)
       --out-dir <dir>     Diretório de saída dos logs/relatório
@@ -214,15 +214,15 @@ ensure_resources_or_setup() {
 
   if [[ "${NO_SETUP}" == "true" ]]; then
     log_error "Recursos ausentes ou não prontos (${MISSING_RESOURCES[*]}) e --no-setup foi informado."
-    log_info "Execute primeiro: ${SCRIPT_DIR}/setup.sh --mode ${MODE} --namespace ${NAMESPACE}"
+    log_info "Execute primeiro: ${SCRIPT_DIR}/setup_tarefa.sh --mode ${MODE} --namespace ${NAMESPACE}"
     exit 1
   fi
 
-  log_warn "Recursos ausentes/pendentes (${MISSING_RESOURCES[*]}). Acionando setup.sh..."
-  bash "${SCRIPT_DIR}/setup.sh" --mode "${MODE}" --namespace "${NAMESPACE}"
+  log_warn "Recursos ausentes/pendentes (${MISSING_RESOURCES[*]}). Acionando setup_tarefa.sh..."
+  bash "${SCRIPT_DIR}/setup_tarefa.sh" --mode "${MODE}" --namespace "${NAMESPACE}"
 
   if ! validate_tarefa2_resources; then
-    log_error "Mesmo após executar setup.sh, ainda há pendências: ${MISSING_RESOURCES[*]}"
+    log_error "Mesmo após executar setup_tarefa.sh, ainda há pendências: ${MISSING_RESOURCES[*]}"
     exit 1
   fi
 }

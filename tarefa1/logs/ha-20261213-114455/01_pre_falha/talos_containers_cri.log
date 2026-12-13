@@ -1,0 +1,9 @@
+=== talosctl containers --namespace cri (192.168.56.211) — 2026-12-13T11:45:03-03:00 ===
+NODE             NAMESPACE   ID                                                              IMAGE                                PID   STATUS
+192.168.56.211   k8s.io      default/nginx-web-69798ccdb6-rpt89                              registry.k8s.io/pause:3.10.2         553   SANDBOX_READY
+192.168.56.211   k8s.io      └─ default/nginx-web-69798ccdb6-rpt89:nginx:6d83ddf22da1        docker.io/library/nginx:alpine       586   CONTAINER_RUNNING
+192.168.56.211   k8s.io      kube-system/kube-flannel-w558l                                  registry.k8s.io/pause:3.10.2         141   SANDBOX_READY
+192.168.56.211   k8s.io      └─ kube-system/kube-flannel-w558l:install-config:c82cf89d8d38   ghcr.io/siderolabs/flannel:0.28.9    0     CONTAINER_EXITED
+192.168.56.211   k8s.io      └─ kube-system/kube-flannel-w558l:kube-flannel:59b5822dba64     ghcr.io/siderolabs/flannel:0.28.9    448   CONTAINER_RUNNING
+192.168.56.211   k8s.io      kube-system/kube-proxy-qskgb                                    registry.k8s.io/pause:3.10.2         174   SANDBOX_READY
+192.168.56.211   k8s.io      └─ kube-system/kube-proxy-qskgb:kube-proxy:edccb3ca5e5c         registry.k8s.io/kube-proxy:v1.37.1   216   CONTAINER_RUNNING

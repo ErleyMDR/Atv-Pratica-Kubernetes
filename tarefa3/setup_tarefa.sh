@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # ==============================================================================
-# tarefa3/setup.sh — Tarefa 3: Traefik Ingress Controller (Helm) + Apps + Ingress
+# tarefa3/setup_tarefa.sh — Tarefa 3: Traefik Ingress Controller (Helm) + Apps + Ingress
 #
 # Responsabilidades:
 #   1. Instalar Traefik via Helm (NodePort 30080/30443) e aguardar Pod Ready
@@ -218,7 +218,7 @@ setup_apps_and_ingress() {
 
  Próximos passos:
    ${SCRIPT_DIR}/discover.sh --mode ${MODE}   # Inspecionar CNI Flannel e gerar .md
-   ${SCRIPT_DIR}/start.sh --mode ${MODE}      # Menu interativo de load balancing
+   ${SCRIPT_DIR}/exec_tarefa.sh --mode ${MODE} # Menu interativo de load balancing
 ======================================================================
 EOF
 }

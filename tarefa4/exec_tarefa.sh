@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # ==============================================================================
-# tarefa4/start.sh — Tarefa 4: Upgrade Kubernetes + Rolling Upgrade Talos +
+# tarefa4/exec_tarefa.sh — Tarefa 4: Upgrade Kubernetes + Rolling Upgrade Talos +
 #                    Rollback por nó + Validação de 0 Downtime (curl em loop)
 #
 # Responsabilidades:
@@ -231,7 +231,7 @@ start_downtime_monitor() {
 
   if ! resolve_monitor_url; then
     log_warn "Traefik/aplicação da Tarefa 3 não detectados para monitor automático."
-    log_info "Para validar 0 downtime via curl, rode './tarefa3/setup.sh' antes ou informe --monitor-url."
+    log_info "Para validar 0 downtime via curl, rode './tarefa3/setup_tarefa.sh' antes ou informe --monitor-url."
     MONITOR_ENABLED="false"
     return 0
   fi

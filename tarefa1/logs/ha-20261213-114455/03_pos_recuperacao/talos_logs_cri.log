@@ -1,0 +1,131 @@
+=== talosctl logs cri --tail 250 (192.168.56.211) — 2026-12-13T11:55:48-03:00 ===
+192.168.56.211: time="2026-12-13T14:55:50Z" level=warning msg="Configuration migrated from version 3, use `containerd config migrate` to avoid migration" t="6.769µs"
+192.168.56.211: time="2026-12-13T14:55:50Z" level=warning msg="Configuration migrated from version 3, use `containerd config migrate` to avoid migration" t="3.079µs"
+192.168.56.211: {"level":"info","msg":"starting containerd","revision":"6f589cf13dc01a5b493911355427e05b2ff005d7","time":"2026-12-13T14:55:50.480775051Z","version":"v2.3.7"}
+192.168.56.211: {"id":"io.containerd.content.v1.content","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.481053988Z","type":"io.containerd.content.v1"}
+192.168.56.211: {"error":"enable fsverity failed: inappropriate ioctl for device","level":"warning","msg":"failed check for fsverity support","path":"/var/lib/containerd/io.containerd.content.v1.content","time":"2026-12-13T14:55:50.485511000Z"}
+192.168.56.211: {"id":"io.containerd.image-verifier.v1.bindir","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.485535590Z","type":"io.containerd.image-verifier.v1"}
+192.168.56.211: {"id":"io.containerd.internal.v1.opt","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.485547014Z","type":"io.containerd.internal.v1"}
+192.168.56.211: {"id":"io.containerd.warning.v1.deprecations","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.486300304Z","type":"io.containerd.warning.v1"}
+192.168.56.211: {"id":"io.containerd.event.v1.exchange","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.486318442Z","type":"io.containerd.event.v1"}
+192.168.56.211: {"id":"io.containerd.mount-handler.v1.erofs","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.486336833Z","type":"io.containerd.mount-handler.v1"}
+192.168.56.211: {"id":"io.containerd.snapshotter.v1.devmapper","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.486350301Z","type":"io.containerd.snapshotter.v1"}
+192.168.56.211: {"error":"devmapper not configured: skip plugin","id":"io.containerd.snapshotter.v1.devmapper","level":"info","msg":"skip loading plugin","time":"2026-12-13T14:55:50.486362496Z","type":"io.containerd.snapshotter.v1"}
+192.168.56.211: {"id":"io.containerd.snapshotter.v1.native","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.486368805Z","type":"io.containerd.snapshotter.v1"}
+192.168.56.211: {"id":"io.containerd.snapshotter.v1.overlayfs","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.486402458Z","type":"io.containerd.snapshotter.v1"}
+192.168.56.211: {"id":"io.containerd.monitor.task.v1.cgroups","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.486528263Z","type":"io.containerd.monitor.task.v1"}
+192.168.56.211: {"id":"io.containerd.metadata.v1.bolt","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.486729082Z","type":"io.containerd.metadata.v1"}
+192.168.56.211: {"level":"info","msg":"metadata content store policy set","policy":"shared","time":"2026-12-13T14:55:50.486750326Z"}
+192.168.56.211: {"id":"io.containerd.gc.v1.scheduler","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.526894186Z","type":"io.containerd.gc.v1"}
+192.168.56.211: {"id":"io.containerd.server.v1.metrics","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.526955284Z","type":"io.containerd.server.v1"}
+192.168.56.211: {"error":"skip plugin","id":"io.containerd.server.v1.metrics","level":"info","msg":"skip loading plugin","time":"2026-12-13T14:55:50.526975716Z","type":"io.containerd.server.v1"}
+192.168.56.211: {"id":"io.containerd.nri.v1.nri","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.526983625Z","type":"io.containerd.nri.v1"}
+192.168.56.211: {"level":"info","msg":"built-in NRI default validator is disabled","time":"2026-12-13T14:55:50.527092510Z"}
+192.168.56.211: {"level":"info","msg":"runtime interface created","time":"2026-12-13T14:55:50.527099490Z"}
+192.168.56.211: {"level":"info","msg":"created NRI interface","time":"2026-12-13T14:55:50.527103756Z"}
+192.168.56.211: {"id":"io.containerd.service.v1.containers-service","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527108644Z","type":"io.containerd.service.v1"}
+192.168.56.211: {"id":"io.containerd.service.v1.content-service","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527122768Z","type":"io.containerd.service.v1"}
+192.168.56.211: {"id":"io.containerd.mount-manager.v1.bolt","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527130398Z","type":"io.containerd.mount-manager.v1"}
+192.168.56.211: {"id":"io.containerd.differ.v1.walking","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527348406Z","type":"io.containerd.differ.v1"}
+192.168.56.211: {"id":"io.containerd.service.v1.diff-service","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527371101Z","type":"io.containerd.service.v1"}
+192.168.56.211: {"id":"io.containerd.service.v1.images-service","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527380784Z","type":"io.containerd.service.v1"}
+192.168.56.211: {"id":"io.containerd.service.v1.introspection-service","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527394120Z","type":"io.containerd.service.v1"}
+192.168.56.211: {"id":"io.containerd.service.v1.namespaces-service","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527401466Z","type":"io.containerd.service.v1"}
+192.168.56.211: {"id":"io.containerd.service.v1.snapshots-service","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527409693Z","type":"io.containerd.service.v1"}
+192.168.56.211: {"id":"io.containerd.shim.v1.manager","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527421096Z","type":"io.containerd.shim.v1"}
+192.168.56.211: {"id":"io.containerd.runtime.v2.task","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527440485Z","type":"io.containerd.runtime.v2"}
+192.168.56.211: {"id":"io.containerd.service.v1.tasks-service","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527525457Z","type":"io.containerd.service.v1"}
+192.168.56.211: {"id":"io.containerd.grpc.v1.containers","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527538148Z","type":"io.containerd.grpc.v1"}
+192.168.56.211: {"id":"io.containerd.grpc.v1.content","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527547078Z","type":"io.containerd.grpc.v1"}
+192.168.56.211: {"id":"io.containerd.grpc.v1.diff","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527553968Z","type":"io.containerd.grpc.v1"}
+192.168.56.211: {"id":"io.containerd.grpc.v1.events","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527561373Z","type":"io.containerd.grpc.v1"}
+192.168.56.211: {"id":"io.containerd.grpc.v1.images","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527568341Z","type":"io.containerd.grpc.v1"}
+192.168.56.211: {"id":"io.containerd.grpc.v1.introspection","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527585932Z","type":"io.containerd.grpc.v1"}
+192.168.56.211: {"id":"io.containerd.lease.v1.manager","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527593112Z","type":"io.containerd.lease.v1"}
+192.168.56.211: {"id":"io.containerd.grpc.v1.leases","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527605761Z","type":"io.containerd.grpc.v1"}
+192.168.56.211: {"id":"io.containerd.grpc.v1.mounts","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527613456Z","type":"io.containerd.grpc.v1"}
+192.168.56.211: {"id":"io.containerd.grpc.v1.namespaces","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527621552Z","type":"io.containerd.grpc.v1"}
+192.168.56.211: {"id":"io.containerd.sandbox.store.v1.local","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527630022Z","type":"io.containerd.sandbox.store.v1"}
+192.168.56.211: {"id":"io.containerd.transfer.v1.local","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527641452Z","type":"io.containerd.transfer.v1"}
+192.168.56.211: {"id":"io.containerd.cri.v1.images","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.527673203Z","type":"io.containerd.cri.v1"}
+192.168.56.211: {"level":"info","msg":"Get image filesystem path \"/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs\" for snapshotter \"overlayfs\"","time":"2026-12-13T14:55:50.527756317Z"}
+192.168.56.211: {"level":"info","msg":"Start snapshots syncer","time":"2026-12-13T14:55:50.527765471Z"}
+192.168.56.211: {"id":"io.containerd.cri.v1.runtime","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.528440253Z","type":"io.containerd.cri.v1"}
+192.168.56.211: {"config":"{\"containerd\":{\"defaultRuntimeName\":\"runc\",\"runtimes\":{\"runc\":{\"runtimeType\":\"io.containerd.runc.v2\",\"runtimePath\":\"\",\"PodAnnotations\":null,\"ContainerAnnotations\":null,\"options\":{\"BinaryName\":\"\",\"CriuImagePath\":\"\",\"CriuWorkPath\":\"\",\"IoGid\":0,\"IoUid\":0,\"NoNewKeyring\":false,\"Root\":\"\",\"ShimCgroup\":\"/podruntime/shim\",\"SystemdCgroup\":false},\"privileged_without_host_devices\":false,\"privileged_without_host_devices_all_devices_allowed\":false,\"cgroupWritable\":false,\"baseRuntimeSpec\":\"/etc/cri/conf.d/base-spec.json\",\"cniConfDir\":\"\",\"cniMaxConfNum\":0,\"snapshotter\":\"\",\"sandboxer\":\"podsandbox\",\"io_type\":\"\"}},\"ignoreBlockIONotEnabledErrors\":false,\"ignoreRdtNotEnabledErrors\":false},\"cni\":{\"binDir\":\"\",\"binDirs\":[\"/opt/cni/bin\"],\"confDir\":\"/etc/cni/net.d\",\"maxConfNum\":1,\"setupSerially\":false,\"confTemplate\":\"\",\"ipPref\":\"\",\"useInternalLoopback\":false},\"enableSelinux\":false,\"selinuxCategoryRange\":1024,\"maxContainerLogLineSize\":16384,\"disableApparmor\":false,\"restrictOOMScoreAdj\":false,\"disableProcMount\":false,\"unsetSeccompProfile\":\"\",\"tolerateMissingHugetlbController\":true,\"disableHugetlbController\":true,\"device_ownership_from_security_context\":false,\"ignoreImageDefinedVolumes\":false,\"netnsMountsUnderStateDir\":false,\"enableUnprivilegedPorts\":true,\"enableUnprivilegedICMP\":true,\"enableCDI\":true,\"cdiSpecDirs\":[\"/run/cdi\"],\"drainExecSyncIOTimeout\":\"0s\",\"ignoreDeprecationWarnings\":null,\"statsCollectPeriod\":\"\",\"statsRetentionPeriod\":\"\",\"enableCRIU\":true,\"enableExperimentalRestoreViaCreate\":false,\"containerdRootDir\":\"/var/lib/containerd\",\"containerdEndpoint\":\"/run/containerd/containerd.sock\",\"rootDir\":\"/var/lib/containerd/io.containerd.grpc.v1.cri\",\"stateDir\":\"/run/containerd/io.containerd.grpc.v1.cri\"}","level":"info","msg":"starting cri plugin","time":"2026-12-13T14:55:50.529372772Z"}
+192.168.56.211: {"id":"io.containerd.podsandbox.controller.v1.podsandbox","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.531729603Z","type":"io.containerd.podsandbox.controller.v1"}
+192.168.56.211: {"id":"io.containerd.sandbox.controller.v1.shim","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.533979017Z","type":"io.containerd.sandbox.controller.v1"}
+192.168.56.211: {"id":"io.containerd.grpc.v1.sandbox-controllers","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.534107628Z","type":"io.containerd.grpc.v1"}
+192.168.56.211: {"id":"io.containerd.grpc.v1.sandboxes","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.534132849Z","type":"io.containerd.grpc.v1"}
+192.168.56.211: {"id":"io.containerd.grpc.v1.snapshots","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.534142560Z","type":"io.containerd.grpc.v1"}
+192.168.56.211: {"id":"io.containerd.streaming.v1.manager","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.534157163Z","type":"io.containerd.streaming.v1"}
+192.168.56.211: {"id":"io.containerd.grpc.v1.streaming","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.534168025Z","type":"io.containerd.grpc.v1"}
+192.168.56.211: {"id":"io.containerd.grpc.v1.tasks","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.534181176Z","type":"io.containerd.grpc.v1"}
+192.168.56.211: {"id":"io.containerd.grpc.v1.transfer","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.534189764Z","type":"io.containerd.grpc.v1"}
+192.168.56.211: {"id":"io.containerd.grpc.v1.version","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.534200096Z","type":"io.containerd.grpc.v1"}
+192.168.56.211: {"id":"io.containerd.grpc.v1.healthcheck","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.534207685Z","type":"io.containerd.grpc.v1"}
+192.168.56.211: {"id":"io.containerd.grpc.v1.cri","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.534222178Z","type":"io.containerd.grpc.v1"}
+192.168.56.211: {"level":"info","msg":"Connect containerd service","time":"2026-12-13T14:55:50.534244693Z"}
+192.168.56.211: {"level":"info","msg":"using experimental NRI integration - disable nri plugin to prevent this","time":"2026-12-13T14:55:50.534265949Z"}
+192.168.56.211: {"error":"cni config load failed: no network config found in /etc/cni/net.d: cni plugin not initialized: failed to load cni config","level":"warning","msg":"failed to load cni during init, please check CRI plugin status before setting up network for pods","time":"2026-12-13T14:55:50.535642503Z"}
+192.168.56.211: {"id":"io.containerd.server.v1.ttrpc","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.550089253Z","type":"io.containerd.server.v1"}
+192.168.56.211: {"id":"io.containerd.monitor.container.v1.restart","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.550206720Z","type":"io.containerd.monitor.container.v1"}
+192.168.56.211: {"id":"io.containerd.metrics.v1.grpc-prometheus","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.550262556Z","type":"io.containerd.metrics.v1"}
+192.168.56.211: {"id":"io.containerd.metrics.v1.grpc-otel","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.550306621Z","type":"io.containerd.metrics.v1"}
+192.168.56.211: {"id":"io.containerd.server.v1.grpc","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.550337954Z","type":"io.containerd.server.v1"}
+192.168.56.211: {"id":"io.containerd.server.v1.grpc-tcp","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.559267876Z","type":"io.containerd.server.v1"}
+192.168.56.211: {"error":"skip plugin","id":"io.containerd.server.v1.grpc-tcp","level":"info","msg":"skip loading plugin","time":"2026-12-13T14:55:50.559339769Z","type":"io.containerd.server.v1"}
+192.168.56.211: {"id":"io.containerd.http.v1.pprof","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.559941545Z","type":"io.containerd.http.v1"}
+192.168.56.211: {"id":"io.containerd.server.v1.debug","level":"info","msg":"loading plugin","time":"2026-12-13T14:55:50.559996574Z","type":"io.containerd.server.v1"}
+192.168.56.211: {"error":"skip plugin","id":"io.containerd.server.v1.debug","level":"info","msg":"skip loading plugin","time":"2026-12-13T14:55:50.560016195Z","type":"io.containerd.server.v1"}
+192.168.56.211: {"address":"/run/containerd/containerd.sock.ttrpc","level":"info","msg":"serving...","time":"2026-12-13T14:55:50.560251953Z"}
+192.168.56.211: {"address":"/run/containerd/containerd.sock","gid":0,"level":"info","msg":"starting GRPC server","time":"2026-12-13T14:55:50.560290369Z","uid":0}
+192.168.56.211: {"address":"/run/containerd/containerd.sock","level":"info","msg":"serving...","time":"2026-12-13T14:55:50.560363676Z"}
+192.168.56.211: {"level":"info","msg":"Start subscribing containerd event","time":"2026-12-13T14:55:50.560406802Z"}
+192.168.56.211: {"level":"info","msg":"Start stats collector","time":"2026-12-13T14:55:50.560464726Z"}
+192.168.56.211: {"level":"info","msg":"Start recovering state","time":"2026-12-13T14:55:50.560483251Z"}
+192.168.56.211: {"level":"info","msg":"Start event monitor","time":"2026-12-13T14:55:50.629486147Z"}
+192.168.56.211: {"level":"info","msg":"Start cni network conf syncer for default","time":"2026-12-13T14:55:50.629539232Z"}
+192.168.56.211: {"level":"info","msg":"Start streaming server","time":"2026-12-13T14:55:50.629548015Z"}
+192.168.56.211: {"level":"info","msg":"Registered namespace \"k8s.io\" with NRI","time":"2026-12-13T14:55:50.629557960Z"}
+192.168.56.211: {"level":"info","msg":"runtime interface starting up...","time":"2026-12-13T14:55:50.629564719Z"}
+192.168.56.211: {"level":"info","msg":"starting plugins...","time":"2026-12-13T14:55:50.629569873Z"}
+192.168.56.211: {"level":"info","msg":"Synchronizing NRI (plugin) with current runtime state","time":"2026-12-13T14:55:50.629593834Z"}
+192.168.56.211: {"level":"info","msg":"containerd successfully booted in 0.152240s","time":"2026-12-13T14:55:50.630462841Z"}
+192.168.56.211: {"address":"unix:///run/containerd/s/962cf41f2ac48833a2be13852f068a1337459c1e8cb491130aa46184ec2f08a1","level":"info","msg":"connecting to shim kubelet","namespace":"system","protocol":"ttrpc","time":"2026-12-13T14:55:44.385800575Z","version":3}
+192.168.56.211: {"level":"info","msg":"No cni config template is specified, wait for other system components to drop the config.","time":"2026-12-13T14:55:45.190882036Z"}
+192.168.56.211: {"level":"info","msg":"StopPodSandbox for \"d0b2384b77b806e944f63b962374ddfceb2f42c1c498726ef4d695d9805a289e\"","time":"2026-12-13T14:55:45.941184528Z"}
+192.168.56.211: {"level":"info","msg":"Container to stop \"6d83ddf22da16bab001508145517d0d3d9c322b6797d345afcd05abd88f11d89\" must be in running or unknown state, current state \"CONTAINER_EXITED\"","time":"2026-12-13T14:55:45.941352689Z"}
+192.168.56.211: {"error":"rpc error: code = Unknown desc = failed to destroy network for sandbox \"d0b2384b77b806e944f63b962374ddfceb2f42c1c498726ef4d695d9805a289e\": cni plugin not initialized","level":"error","msg":"StopPodSandbox for \"d0b2384b77b806e944f63b962374ddfceb2f42c1c498726ef4d695d9805a289e\" failed","time":"2026-12-13T14:55:45.941864094Z"}
+192.168.56.211: {"level":"info","msg":"StopPodSandbox for \"5806b544ba3897d8cf43c002da4454f8ce0852572e2bb5f8769eb5c49dd4fe75\"","time":"2026-12-13T14:55:46.238306246Z"}
+192.168.56.211: {"level":"info","msg":"Container to stop \"59b5822dba64f342b4bb598accf43e9a2aaf9b521093021d902dadaae9719af4\" must be in running or unknown state, current state \"CONTAINER_EXITED\"","time":"2026-12-13T14:55:46.238480502Z"}
+192.168.56.211: {"level":"info","msg":"Container to stop \"c82cf89d8d3823fd81059f013d80f285b85530051e2749b62ec4e264caa22795\" must be in running or unknown state, current state \"CONTAINER_EXITED\"","time":"2026-12-13T14:55:46.238514937Z"}
+192.168.56.211: {"level":"info","msg":"TearDown network for sandbox \"5806b544ba3897d8cf43c002da4454f8ce0852572e2bb5f8769eb5c49dd4fe75\" successfully","time":"2026-12-13T14:55:46.239024357Z"}
+192.168.56.211: {"level":"info","msg":"StopPodSandbox for \"5806b544ba3897d8cf43c002da4454f8ce0852572e2bb5f8769eb5c49dd4fe75\" returns successfully","time":"2026-12-13T14:55:46.239135392Z"}
+192.168.56.211: {"level":"info","msg":"StopPodSandbox for \"25bc8ea1c98e7c7034ac4674195e6659fd02070f3dbe625bfe0038f7c147bb80\"","time":"2026-12-13T14:55:46.240789315Z"}
+192.168.56.211: {"level":"info","msg":"Container to stop \"edccb3ca5e5ca5689553973807292a4d07befadd213ef1dd822c37b30b036037\" must be in running or unknown state, current state \"CONTAINER_EXITED\"","time":"2026-12-13T14:55:46.240845855Z"}
+192.168.56.211: {"level":"info","msg":"TearDown network for sandbox \"25bc8ea1c98e7c7034ac4674195e6659fd02070f3dbe625bfe0038f7c147bb80\" successfully","time":"2026-12-13T14:55:46.241008517Z"}
+192.168.56.211: {"level":"info","msg":"StopPodSandbox for \"25bc8ea1c98e7c7034ac4674195e6659fd02070f3dbe625bfe0038f7c147bb80\" returns successfully","time":"2026-12-13T14:55:46.241048137Z"}
+192.168.56.211: {"level":"info","msg":"RemoveContainer for \"c82cf89d8d3823fd81059f013d80f285b85530051e2749b62ec4e264caa22795\"","time":"2026-12-13T14:55:46.244764335Z"}
+192.168.56.211: {"level":"info","msg":"RunPodSandbox for name:\"kube-proxy-qskgb\"  uid:\"c896bd57-66ee-4c62-9998-fd686de7467e\"  namespace:\"kube-system\"  attempt:1","time":"2026-12-13T14:55:46.252312676Z"}
+192.168.56.211: {"level":"info","msg":"RemoveContainer for \"c82cf89d8d3823fd81059f013d80f285b85530051e2749b62ec4e264caa22795\" returns successfully","time":"2026-12-13T14:55:46.272684396Z"}
+192.168.56.211: {"level":"info","msg":"RunPodSandbox for name:\"kube-flannel-w558l\"  uid:\"779e8853-19ea-416b-92bb-17ef7083e963\"  namespace:\"kube-system\"  attempt:1","time":"2026-12-13T14:55:46.294309722Z"}
+192.168.56.211: {"address":"unix:///run/containerd/s/fd6a76151acf7df620359b51be778b973fb390d38edc4a8600533b0b9699d5b7","level":"info","msg":"connecting to shim c9313ee7c915aa33cb6ecd8be925eb97def68982f75daa9cf9c1f2a0771ea6f2","namespace":"k8s.io","protocol":"ttrpc","time":"2026-12-13T14:55:46.414202419Z","version":3}
+192.168.56.211: {"address":"unix:///run/containerd/s/ff77e8a521d26fc6d84a44ee4e12e0fbbc94b3a30baec434917220abbcb30ee1","level":"info","msg":"connecting to shim 1b1beff7c0502e77206efebd98ae7e20cfd787ba414ba1180e05abea73fa58f2","namespace":"k8s.io","protocol":"ttrpc","time":"2026-12-13T14:55:46.415106328Z","version":3}
+192.168.56.211: {"level":"info","msg":"RunPodSandbox for name:\"kube-proxy-qskgb\"  uid:\"c896bd57-66ee-4c62-9998-fd686de7467e\"  namespace:\"kube-system\"  attempt:1 returns sandbox id \"c9313ee7c915aa33cb6ecd8be925eb97def68982f75daa9cf9c1f2a0771ea6f2\"","time":"2026-12-13T14:55:46.495206247Z"}
+192.168.56.211: {"level":"info","msg":"CreateContainer within sandbox \"c9313ee7c915aa33cb6ecd8be925eb97def68982f75daa9cf9c1f2a0771ea6f2\" for container name:\"kube-proxy\"  attempt:1","time":"2026-12-13T14:55:46.513359254Z"}
+192.168.56.211: {"level":"info","msg":"CreateContainer within sandbox \"c9313ee7c915aa33cb6ecd8be925eb97def68982f75daa9cf9c1f2a0771ea6f2\" for name:\"kube-proxy\"  attempt:1 returns container id \"ca97ead58e1938e27d510400386e2310253842bd20355cd82940ba55e334670d\"","time":"2026-12-13T14:55:46.606162864Z"}
+192.168.56.211: {"level":"info","msg":"StartContainer for \"ca97ead58e1938e27d510400386e2310253842bd20355cd82940ba55e334670d\"","time":"2026-12-13T14:55:46.607203973Z"}
+192.168.56.211: {"address":"unix:///run/containerd/s/fd6a76151acf7df620359b51be778b973fb390d38edc4a8600533b0b9699d5b7","level":"info","msg":"connecting to shim ca97ead58e1938e27d510400386e2310253842bd20355cd82940ba55e334670d","protocol":"ttrpc","time":"2026-12-13T14:55:46.608817840Z","version":3}
+192.168.56.211: {"level":"info","msg":"RunPodSandbox for name:\"kube-flannel-w558l\"  uid:\"779e8853-19ea-416b-92bb-17ef7083e963\"  namespace:\"kube-system\"  attempt:1 returns sandbox id \"1b1beff7c0502e77206efebd98ae7e20cfd787ba414ba1180e05abea73fa58f2\"","time":"2026-12-13T14:55:46.610446705Z"}
+192.168.56.211: {"level":"info","msg":"CreateContainer within sandbox \"1b1beff7c0502e77206efebd98ae7e20cfd787ba414ba1180e05abea73fa58f2\" for container name:\"install-config\"  attempt:1","time":"2026-12-13T14:55:46.621714985Z"}
+192.168.56.211: {"level":"info","msg":"CreateContainer within sandbox \"1b1beff7c0502e77206efebd98ae7e20cfd787ba414ba1180e05abea73fa58f2\" for name:\"install-config\"  attempt:1 returns container id \"39789ef2d8d4c7f570201d326e2e226fe24a34fd100d462d5e848b741c68d878\"","time":"2026-12-13T14:55:46.706345409Z"}
+192.168.56.211: {"level":"info","msg":"StartContainer for \"39789ef2d8d4c7f570201d326e2e226fe24a34fd100d462d5e848b741c68d878\"","time":"2026-12-13T14:55:46.708454902Z"}
+192.168.56.211: {"address":"unix:///run/containerd/s/ff77e8a521d26fc6d84a44ee4e12e0fbbc94b3a30baec434917220abbcb30ee1","level":"info","msg":"connecting to shim 39789ef2d8d4c7f570201d326e2e226fe24a34fd100d462d5e848b741c68d878","protocol":"ttrpc","time":"2026-12-13T14:55:46.709638771Z","version":3}
+192.168.56.211: {"level":"info","msg":"StartContainer for \"ca97ead58e1938e27d510400386e2310253842bd20355cd82940ba55e334670d\" returns successfully","time":"2026-12-13T14:55:46.758631619Z"}
+192.168.56.211: {"level":"info","msg":"received container exit event container_id:\"39789ef2d8d4c7f570201d326e2e226fe24a34fd100d462d5e848b741c68d878\"  id:\"39789ef2d8d4c7f570201d326e2e226fe24a34fd100d462d5e848b741c68d878\"  pid:226  exited_at:{seconds:1797173746  nanos:926606697}","time":"2026-12-13T14:55:46.929172033Z"}
+192.168.56.211: {"level":"info","msg":"StartContainer for \"39789ef2d8d4c7f570201d326e2e226fe24a34fd100d462d5e848b741c68d878\" returns successfully","time":"2026-12-13T14:55:46.930248915Z"}
+192.168.56.211: {"level":"info","msg":"CreateContainer within sandbox \"1b1beff7c0502e77206efebd98ae7e20cfd787ba414ba1180e05abea73fa58f2\" for container name:\"kube-flannel\"  attempt:1","time":"2026-12-13T14:55:47.208876556Z"}
+192.168.56.211: {"level":"info","msg":"CreateContainer within sandbox \"1b1beff7c0502e77206efebd98ae7e20cfd787ba414ba1180e05abea73fa58f2\" for name:\"kube-flannel\"  attempt:1 returns container id \"c40cc9b03cdda0d7d66ddb5f9c45370d93b8cbd81995a054ba14fd865ddf5246\"","time":"2026-12-13T14:55:47.253598149Z"}
+192.168.56.211: {"level":"info","msg":"StartContainer for \"c40cc9b03cdda0d7d66ddb5f9c45370d93b8cbd81995a054ba14fd865ddf5246\"","time":"2026-12-13T14:55:47.265437523Z"}
+192.168.56.211: {"address":"unix:///run/containerd/s/ff77e8a521d26fc6d84a44ee4e12e0fbbc94b3a30baec434917220abbcb30ee1","level":"info","msg":"connecting to shim c40cc9b03cdda0d7d66ddb5f9c45370d93b8cbd81995a054ba14fd865ddf5246","protocol":"ttrpc","time":"2026-12-13T14:55:47.267322036Z","version":3}
+192.168.56.211: {"level":"info","msg":"StartContainer for \"c40cc9b03cdda0d7d66ddb5f9c45370d93b8cbd81995a054ba14fd865ddf5246\" returns successfully","time":"2026-12-13T14:55:47.376902233Z"}

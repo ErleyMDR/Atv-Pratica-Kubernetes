@@ -1,0 +1,17 @@
+=== Teste de Self-Healing em nível de Pod ===
+Timestamp início: 2026-12-13T11:44:55-03:00
+Pod removido:     nginx-web-69798ccdb6-pzthl
+NAME                         READY   STATUS    RESTARTS   AGE   IP           NODE            NOMINATED NODE   READINESS GATES
+nginx-web-69798ccdb6-pzthl   1/1     Running   0          67s   10.244.5.2   talos-6hm-7r0   <none>           <none>
+nginx-web-69798ccdb6-rpt89   1/1     Running   0          67s   10.244.3.2   talos-iwi-e6v   <none>           <none>
+nginx-web-69798ccdb6-tf4r2   1/1     Running   0          67s   10.244.4.2   talos-owq-5zt   <none>           <none>
+
+Executando: kubectl delete pod nginx-web-69798ccdb6-pzthl -n default --wait=false
+pod "nginx-web-69798ccdb6-pzthl" deleted from default namespace
+
+Timestamp fim:    2026-12-13T11:45:02-03:00
+Tempo de self-healing do Pod: 7s
+NAME                         READY   STATUS    RESTARTS   AGE   IP           NODE            NOMINATED NODE   READINESS GATES
+nginx-web-69798ccdb6-5rqpw   1/1     Running   0          7s    10.244.5.3   talos-6hm-7r0   <none>           <none>
+nginx-web-69798ccdb6-rpt89   1/1     Running   0          74s   10.244.3.2   talos-iwi-e6v   <none>           <none>
+nginx-web-69798ccdb6-tf4r2   1/1     Running   0          74s   10.244.4.2   talos-owq-5zt   <none>           <none>

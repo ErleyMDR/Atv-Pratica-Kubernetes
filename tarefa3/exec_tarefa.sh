@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # ==============================================================================
-# tarefa3/start.sh — Tarefa 3: Menu interativo de Load Balancing e Ingress
+# tarefa3/exec_tarefa.sh — Tarefa 3: Menu interativo de Load Balancing e Ingress
 #
 # Demonstra o roteamento HTTP via Traefik Ingress (/api e /web) e o balanceamento
 # de carga entre Pods/Nodes/VMs escolhendo o sufixo de IP do nó de destino.
@@ -37,7 +37,7 @@ load balancing e os nós/VMs onde os Pods respondem.
 Opções:
   -m, --mode <single|ha>  Cenário alvo (se omitido, detecta automaticamente)
   -n, --namespace <ns>    Namespace das aplicações/Ingress (padrão: default)
-      --no-setup          Não chama setup.sh automaticamente caso falte algum recurso
+      --no-setup          Não chama setup_tarefa.sh automaticamente caso falte algum recurso
   -h, --help              Exibe esta ajuda
 
 Exemplos:
@@ -103,11 +103,11 @@ validate_or_setup_tarefa3() {
   if [[ ${#missing[@]} -gt 0 ]]; then
     if [[ "${NO_SETUP}" == "true" ]]; then
       log_error "Recursos ausentes ou não prontos: ${missing[*]}"
-      log_info "Execute primeiro: ${SCRIPT_DIR}/setup.sh --mode ${MODE} --namespace ${NAMESPACE}"
+      log_info "Execute primeiro: ${SCRIPT_DIR}/setup_tarefa.sh --mode ${MODE} --namespace ${NAMESPACE}"
       exit 1
     fi
-    log_warn "Recursos ausentes/pendentes (${missing[*]}). Acionando setup.sh..."
-    bash "${SCRIPT_DIR}/setup.sh" --mode "${MODE}" --namespace "${NAMESPACE}"
+    log_warn "Recursos ausentes/pendentes (${missing[*]}). Acionando setup_tarefa.sh..."
+    bash "${SCRIPT_DIR}/setup_tarefa.sh" --mode "${MODE}" --namespace "${NAMESPACE}"
   else
     log_ok "Traefik, app-web, app-api e apps-ingress estão prontos."
   fi

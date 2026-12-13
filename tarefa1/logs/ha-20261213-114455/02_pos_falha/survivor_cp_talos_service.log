@@ -1,0 +1,50 @@
+=== talosctl service (192.168.56.201) — 2026-12-13T11:50:56-03:00 ===
+NODE             SERVICE      STATE     HEALTH   LAST CHANGE   LAST EVENT
+192.168.56.201   apid         Running   OK       12m34s ago    Health check successful
+192.168.56.201   auditd       Running   OK       11m36s ago    Health check successful
+192.168.56.201   containerd   Running   OK       11m36s ago    Health check successful
+192.168.56.201   cri          Running   OK       12m34s ago    Health check successful
+192.168.56.201   dashboard    Running   ?        11m25s ago    Process Process(["/sbin/dashboard"]) started with PID 274
+192.168.56.201   etcd         Running   OK       11m22s ago    Health check successful
+192.168.56.201   kubelet      Running   OK       12m24s ago    Health check successful
+192.168.56.201   machined     Running   OK       11m36s ago    Health check successful
+192.168.56.201   sandboxd     Running   OK       11m36s ago    Health check successful
+192.168.56.201   syslogd      Running   OK       11m35s ago    Health check successful
+192.168.56.201   trustd       Running   OK       12m33s ago    Health check successful
+192.168.56.201   udevd        Running   OK       11m25s ago    Health check successful
+
+=== talosctl service kubelet ===
+NODE     192.168.56.201
+ID       kubelet
+STATE    Running
+HEALTH   OK
+EVENTS   [Running]: Health check successful (12m24s ago)
+         [Running]: Started task kubelet (PID 83) for container kubelet (12m26s ago)
+         [Preparing]: Creating service runner (12m26s ago)
+         [Preparing]: Running pre state (12m33s ago)
+         [Waiting]: Waiting for volumes /var/lib, KUBELET, LOG, /var/log/audit, /var/log/containers, /var/log/pods, /var/lib/kubelet/seccomp, /var/lib/kubelet/seccomp/profiles, /var/log/audit/kube, /var/mnt to be mounted, service "cri" to be "up", time sync, network (12m33s ago)
+         [Starting]: Starting service (12m33s ago)
+
+=== talosctl service cri ===
+NODE     192.168.56.201
+ID       cri
+STATE    Running
+HEALTH   OK
+EVENTS   [Running]: Health check successful (12m34s ago)
+         [Running]: Process Process(["/bin/containerd" "--address" "/run/containerd/containerd.sock" "--config" "/etc/cri/containerd.toml"]) started with PID 355 (11m25s ago)
+         [Preparing]: Creating service runner (11m25s ago)
+         [Preparing]: Running pre state (11m25s ago)
+         [Waiting]: Waiting for volumes /var/lib, /var/lib/cni, CRI, /var/run, /var/run/lock, /opt to be mounted, service "sandboxd" to be "up", network, /etc files ["machine-id" "cri/conf.d/cri.toml" "cri/conf.d/base-spec.json"] to be ready, unattended install (11m25s ago)
+         [Starting]: Starting service (11m25s ago)
+
+=== talosctl service etcd ===
+NODE     192.168.56.201
+ID       etcd
+STATE    Running
+HEALTH   OK
+EVENTS   [Running]: Health check successful (11m22s ago)
+         [Running]: Started task etcd (PID 153) for container etcd (11m27s ago)
+         [Preparing]: Creating service runner (11m28s ago)
+         [Preparing]: Running pre state (11m28s ago)
+         [Waiting]: Waiting for volumes /var/lib, ETCD to be mounted, service "cri" to be "up", time sync, network, etcd spec (11m28s ago)
+         [Starting]: Starting service (11m28s ago)

@@ -1,0 +1,15 @@
+=== 01_create_tables.sql (2026-12-13T12:08:33-03:00) ===
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+
+=== 02_insert_into_tables.sql (2026-12-13T12:08:33-03:00) ===
+INSERT 0 1
+INSERT 0 1
+INSERT 0 5
+
+=== 03_alter_table_trabalho.sql (2026-12-13T12:08:34-03:00) ===
+ALTER TABLE
+UPDATE 1
+ALTER TABLE
+
