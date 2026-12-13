@@ -140,7 +140,7 @@ helm version
 
 ### 2.6. ISO do Talos Linux (`metal-amd64.iso`)
 
-Não é obrigatório baixar a ISO manualmente antes: o script [setup.sh](file:///home/erley/Documentos/pessoal/SD/setup.sh) verifica `${HOME}/talos-vbox/metal-amd64.iso` e faz o download automático da versão correspondente ao seu `talosctl`. Se você já tiver uma ISO local, basta passá-la com `--iso /caminho/para/metal-amd64.iso`.
+Não é obrigatório baixar a ISO manualmente antes: o script `setup.sh` verifica `${HOME}/talos-vbox/metal-amd64.iso` e faz o download automático da versão correspondente ao seu `talosctl`. Se você já tiver uma ISO local, basta passá-la com `--iso /caminho/para/metal-amd64.iso`.
 
 ---
 
@@ -164,13 +164,13 @@ Cada VM utiliza duas interfaces de rede com controlador `82540EM`:
 - **Adaptador 1 (`NAT`):** acesso à internet para download das imagens de contêiner e do instalador Talos.
 - **Adaptador 2 (`Host-only`, `vboxnet0`):** rede privada `192.168.56.0/24` entre o Host Ubuntu e as VMs com reserva de IP fixo no servidor DHCP do VirtualBox.
 
-Ao gerar as configurações (`talosctl gen config`), [setup.sh](file:///home/erley/Documentos/pessoal/SD/setup.sh) injeta automaticamente patches para que `etcd` (`advertisedSubnets`), `kubelet` (`KubeNodeConfig.nodeIP.validSubnets`) e Flannel CNI (`--iface-can-reach=192.168.56.1`) utilizem a interface Host-only em vez do IP isolado do NAT (`10.0.2.15`).
+Ao gerar as configurações (`talosctl gen config`), `setup.sh` injeta automaticamente patches para que `etcd` (`advertisedSubnets`), `kubelet` (`KubeNodeConfig.nodeIP.validSubnets`) e Flannel CNI (`--iface-can-reach=192.168.56.1`) utilizem a interface Host-only em vez do IP isolado do NAT (`10.0.2.15`).
 
 ---
 
 ## 4. Passo a Passo — Tarefa 0: Setup e Inicialização do Cluster
 
-A criação ([setup.sh](file:///home/erley/Documentos/pessoal/SD/setup.sh)) e a inicialização ([start.sh](file:///home/erley/Documentos/pessoal/SD/start.sh)) são separadas em scripts distintos:
+A criação (`setup.sh`) e a inicialização (`start.sh`) são separadas em scripts distintos:
 - **`start.sh`** valida se todas as VMs e configurações (`controlplane.yaml`, `worker.yaml`, `talosconfig`, `kubeconfig`) já existem. Se algo estiver faltando, aciona `setup.sh` automaticamente; se já existir, apenas liga as VMs e valida a saúde do cluster.
 - **`setup.sh`** cria a rede `vboxnet0`/DHCP, baixa a ISO (se necessário), cria as VMs, gera e aplica as configurações, executa `talosctl bootstrap`, baixa o `kubeconfig`, valida nós/Pods e ajusta o taint.
 
@@ -254,7 +254,7 @@ Os scripts da Tarefa 1 ficam em `tarefa1/` e detectam automaticamente qual cená
 ./tarefa1/setup_tarefa.sh
 ```
 
-O script [setup_tarefa.sh](file:///home/erley/Documentos/pessoal/SD/tarefa1/setup_tarefa.sh) aplica [nginx-deployment.yaml](file:///home/erley/Documentos/pessoal/SD/tarefa1/nginx-deployment.yaml), escala `nginx-web` para `3` réplicas via `kubectl scale` e aguarda o rollout ficar `3/3 Ready`.
+O script `tarefa1/setup_tarefa.sh` aplica `tarefa1/nginx-deployment.yaml`, escala `nginx-web` para `3` réplicas via `kubectl scale` e aguarda o rollout ficar `3/3 Ready`.
 
 Opções úteis:
 - `--fast-eviction`: reduz `tolerationSeconds` (`not-ready` e `unreachable`) para `15s` em vez dos `300s` padrão do Kubernetes — útil para demonstrações rápidas em apresentação.
@@ -267,7 +267,7 @@ Opções úteis:
 ./tarefa1/exec_tarefa.sh
 ```
 
-O script [exec_tarefa.sh](file:///home/erley/Documentos/pessoal/SD/tarefa1/exec_tarefa.sh) executa automaticamente todo o roteiro da Tarefa 1:
+O script `tarefa1/exec_tarefa.sh` executa automaticamente todo o roteiro da Tarefa 1:
 1. **Validação:** identifica o cenário (`single` ou `ha`) e verifica se `nginx-web` está `3/3 Ready`.
 2. **Baseline (`01_pre_falha/`):** executa micro-teste de self-healing em nível de Pod (`kubectl delete pod`) e salva estado inicial de `kubectl`, `talosctl containers`, `talosctl stats`, `talosctl service` e `talosctl memory`.
 3. **Falha forçada (`02_pos_falha/`):** identifica uma VM que possui Pods do `nginx-web` (priorizando um Worker no modo HA) e executa `VBoxManage controlvm <VM> poweroff`.
@@ -303,10 +303,10 @@ Os scripts da Tarefa 2 ficam em `tarefa2/` e automatizam o provisionamento de ar
 ./tarefa2/setup_tarefa.sh
 ```
 
-O script [setup_tarefa.sh](file:///home/erley/Documentos/pessoal/SD/tarefa2/setup_tarefa.sh) é **idempotente** (verifica a existência de cada componente antes de aplicar) e executa:
-1. **Driver de armazenamento ([kustomization.yaml](file:///home/erley/Documentos/pessoal/SD/tarefa2/storage/kustomization.yaml)):** instala o Rancher `local-path-provisioner` adaptado ao Talos Linux (armazenando volumes na partição gravável `/var/local-path-provisioner` e marcando o namespace `local-path-storage` com `pod-security.kubernetes.io/enforce: privileged`) e cria a `StorageClass` `local-path` como padrão.
-2. **Configurações e Credenciais ([postgres-config-secret.yaml](file:///home/erley/Documentos/pessoal/SD/tarefa2/postgres/postgres-config-secret.yaml)):** aplica `ConfigMap` (`postgres-config`: `POSTGRES_DB`, `POSTGRES_USER`, `PGDATA`) e `Secret` (`postgres-secret`: `POSTGRES_PASSWORD`).
-3. **Banco + PVC ([postgres-deployment.yaml](file:///home/erley/Documentos/pessoal/SD/tarefa2/postgres/postgres-deployment.yaml)):** cria o `PersistentVolumeClaim` (`postgres-pvc`, `1Gi`, `ReadWriteOnce`) e o `Deployment` `postgres-db` com estratégia `Recreate` e `envFrom`, aguardando o PVC ficar `Bound`, `pg_isready` responder e validando as variáveis de ambiente injetadas.
+O script `tarefa2/setup_tarefa.sh` é **idempotente** (verifica a existência de cada componente antes de aplicar) e executa:
+1. **Driver de armazenamento (`tarefa2/storage/kustomization.yaml`):** instala o Rancher `local-path-provisioner` adaptado ao Talos Linux (armazenando volumes na partição gravável `/var/local-path-provisioner` e marcando o namespace `local-path-storage` com `pod-security.kubernetes.io/enforce: privileged`) e cria a `StorageClass` `local-path` como padrão.
+2. **Configurações e Credenciais (`tarefa2/postgres/postgres-config-secret.yaml`):** aplica `ConfigMap` (`postgres-config`: `POSTGRES_DB`, `POSTGRES_USER`, `PGDATA`) e `Secret` (`postgres-secret`: `POSTGRES_PASSWORD`).
+3. **Banco + PVC (`tarefa2/postgres/postgres-deployment.yaml`):** cria o `PersistentVolumeClaim` (`postgres-pvc`, `1Gi`, `ReadWriteOnce`) e o `Deployment` `postgres-db` com estratégia `Recreate` e `envFrom`, aguardando o PVC ficar `Bound`, `pg_isready` responder e validando as variáveis de ambiente injetadas.
 
 Opções úteis:
 - `--force`: reaplica manifestos mesmo se os recursos já existirem.
@@ -318,7 +318,7 @@ Opções úteis:
 ./tarefa2/exec_tarefa.sh
 ```
 
-O script [exec_tarefa.sh](file:///home/erley/Documentos/pessoal/SD/tarefa2/exec_tarefa.sh) realiza:
+O script `tarefa2/exec_tarefa.sh` realiza:
 1. **Validação completa:** confirma que `local-path-storage`, `StorageClass`, `ConfigMap`/`Secret`, `PVC`/`PV` e `postgres-db` estão ativos (acionando `./tarefa2/setup_tarefa.sh` automaticamente se faltar algum recurso, salvo com `--no-setup`).
 2. **Execução ordenada dos scripts SQL:** roda em sequência `01_create_tables.sql`, `02_insert_into_tables.sql` e `03_alter_table_trabalho.sql` via `kubectl exec -i deploy/postgres-db -- psql -v ON_ERROR_STOP=1`.
 3. **Baseline (`01_pre_delecao/`):** registra recursos Kubernetes, snapshot e hash `SHA-256` das tabelas, `talosctl containers/stats/service --namespace cri` e os arquivos físicos gravados na VM (`talosctl ls /var/local-path-provisioner/...`).
@@ -342,7 +342,7 @@ Os scripts da Tarefa 3 ficam em `tarefa3/` e demonstram a CNI nativa do Talos (*
 ./tarefa3/discover.sh
 ```
 
-O script [discover.sh](file:///home/erley/Documentos/pessoal/SD/tarefa3/discover.sh) executa os comandos de descoberta de rede e gera `tarefa3/logs/<modo>-<timestamp>/descoberta_cni_flannel.md` com as saídas reais e destaques para a apostila:
+O script `tarefa3/discover.sh` executa os comandos de descoberta de rede e gera `tarefa3/logs/<modo>-<timestamp>/descoberta_cni_flannel.md` com as saídas reais e destaques para a apostila:
 - `kubectl get ds,pods -n kube-system -l 'k8s-app in (flannel,kube-proxy)' -o wide`
 - `kubectl get cm kube-flannel-cfg -n kube-system -o yaml` (rede `10.244.0.0/16` e backend `vxlan` na porta `4789`)
 - `kubectl get nodes -o custom-columns=...` (sub-rede `/24` exclusiva por nó)
@@ -354,10 +354,10 @@ O script [discover.sh](file:///home/erley/Documentos/pessoal/SD/tarefa3/discover
 ./tarefa3/setup_tarefa.sh
 ```
 
-O script [setup_tarefa.sh](file:///home/erley/Documentos/pessoal/SD/tarefa3/setup_tarefa.sh) é **idempotente** e executa:
+O script `tarefa3/setup_tarefa.sh` é **idempotente** e executa:
 1. **Traefik via Helm:** instala a release `traefik` no namespace `traefik` com `service.spec.type=NodePort` nas portas **`30080`** (HTTP) e **`30443`** (HTTPS), aguarda o Pod ficar `Ready` e valida o `Service` e a `IngressClass` `traefik`.
-2. **Aplicações `ClusterIP` ([apps-clusterip.yaml](file:///home/erley/Documentos/pessoal/SD/tarefa3/apps-clusterip.yaml)):** implanta `app-web` (2 réplicas, HTML) e `app-api` (2 réplicas, JSON) com seus respectivos Services `ClusterIP` (`app-web-svc` e `app-api-svc`). Cada resposta utiliza a *Downward API* + mapa de IPs para exibir **Pod**, **Node Kubernetes** e **VM do VirtualBox**.
-3. **Rotas de Ingress ([apps-ingress.yaml](file:///home/erley/Documentos/pessoal/SD/tarefa3/apps-ingress.yaml)):** mapeia `/web` → `app-web-svc` e `/api` → `app-api-svc` pela `IngressClass` `traefik`, validando com `rollout status`, `get` e `describe`.
+2. **Aplicações `ClusterIP` (`tarefa3/apps-clusterip.yaml`):** implanta `app-web` (2 réplicas, HTML) e `app-api` (2 réplicas, JSON) com seus respectivos Services `ClusterIP` (`app-web-svc` e `app-api-svc`). Cada resposta utiliza a *Downward API* + mapa de IPs para exibir **Pod**, **Node Kubernetes** e **VM do VirtualBox**.
+3. **Rotas de Ingress (`tarefa3/apps-ingress.yaml`):** mapeia `/web` → `app-web-svc` e `/api` → `app-api-svc` pela `IngressClass` `traefik`, validando com `rollout status`, `get` e `describe`.
 
 Opções úteis:
 - `--force`: força `helm upgrade` e reaplicação dos YAMLs.
@@ -369,7 +369,7 @@ Opções úteis:
 ./tarefa3/exec_tarefa.sh
 ```
 
-O script [exec_tarefa.sh](file:///home/erley/Documentos/pessoal/SD/tarefa3/exec_tarefa.sh) valida que Traefik, aplicações e Ingress estão prontos (chamando `setup_tarefa.sh` automaticamente se faltar algo) e abre um **menu interativo em loop**:
+O script `tarefa3/exec_tarefa.sh` valida que Traefik, aplicações e Ingress estão prontos (chamando `setup_tarefa.sh` automaticamente se faltar algo) e abre um **menu interativo em loop**:
 - Lista os sufixos de IP disponíveis no cenário ativo (`201–203` e `211–213` em `ha`; `101` em `single`).
 - Permite enviar requisições únicas ou em rajada para `/api` ou `/web`, testar todos os nós em sequência (comprovando o roteamento `kube-proxy` + Flannel VXLAN) e encerrar com `0`, `q` ou `Ctrl+C`.
 
@@ -385,7 +385,7 @@ Os scripts da Tarefa 4 ficam em `tarefa4/` e automatizam o planejamento e a exec
 ./tarefa4/setup_tarefa.sh
 ```
 
-O script [setup_tarefa.sh](file:///home/erley/Documentos/pessoal/SD/tarefa4/setup_tarefa.sh) realiza:
+O script `tarefa4/setup_tarefa.sh` realiza:
 1. **Inventário de versões:** identifica o cenário (`single` ou `ha`) e lista para cada nó a versão atual do **Kubernetes** (`kubeletVersion`) e do **Talos Linux**, além de detectar quais nós possuem `PersistentVolume` local (`local-path`).
 2. **Dry-run do Kubernetes:** executa `talosctl upgrade-k8s --to <versao> --dry-run` (padrão `1.37.2`) para validar compatibilidade e visualizar as imagens/componentes que serão atualizados.
 3. **Ordem segura de `drain` e `upgrade`:** ordena automaticamente os nós — **Workers sem PV local** primeiro (mantendo até o PostgreSQL da Tarefa 2 disponível durante o 1º nó) → **Workers com PV local** → **Control Planes secundários** → **Control Plane bootstrap** por último (preservando o quórum do `etcd`), gravando `tarefa4/logs/<modo>-<timestamp>/plano_upgrade.md`.
@@ -400,7 +400,7 @@ Opções úteis:
 ./tarefa4/exec_tarefa.sh
 ```
 
-O script [exec_tarefa.sh](file:///home/erley/Documentos/pessoal/SD/tarefa4/exec_tarefa.sh) executa:
+O script `tarefa4/exec_tarefa.sh` executa:
 1. **Monitor de 0 downtime em processo separado:** inicia um processo em background executando `curl` em loop contínuo contra a rota `/api` da Tarefa 3 (gravando `downtime_monitor.log`) para comprovar que as requisições continuam respondendo `HTTP 200` durante a drenagem e o reboot dos nós.
 2. **Upgrade do Kubernetes (`talosctl upgrade-k8s`):** caso haja nós abaixo da versão alvo (ou com `--force-k8s`), aplica o upgrade dos componentes do Control Plane e do `kubelet` e verifica as mensagens de saída.
 3. **Rolling upgrade imutável do Talos nó a nó:**
