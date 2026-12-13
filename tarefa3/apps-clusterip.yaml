@@ -1,0 +1,207 @@
+# apps-clusterip.yaml
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-web-conf
+data:
+  default.conf.template: |
+    map "${NODE_IP}" $vm_name {
+      "192.168.56.101" "talos-controlplane";
+      "192.168.56.201" "talos-cp-1";
+      "192.168.56.202" "talos-cp-2";
+      "192.168.56.203" "talos-cp-3";
+      "192.168.56.211" "talos-worker-1";
+      "192.168.56.212" "talos-worker-2";
+      "192.168.56.213" "talos-worker-3";
+      default "desconhecida";
+    }
+
+    server {
+      listen 80;
+      location /web {
+        default_type text/html;
+        return 200 "<h1>Aplicacao WEB - Tarefa 3</h1>
+          <ul>
+            <li><b>Pod:</b> ${POD_NAME} (${POD_IP})</li>
+            <li><b>Node K8s:</b> ${NODE_NAME} (${NODE_IP})</li>
+            <li><b>VM VirtualBox:</b> $vm_name</li>
+            <li><b>Rota:</b> $request_uri</li>
+          </ul>\n";
+      }
+      location / {
+        return 200 "OK - app-web | Pod=${POD_NAME} | Node=${NODE_NAME} | VM=$vm_name\n";
+      }
+    }
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: app-web
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: app-web
+  template:
+    metadata:
+      labels:
+        app: app-web
+    spec:
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: ScheduleAnyway
+          labelSelector:
+            matchLabels:
+              app: app-web
+      containers:
+        - name: nginx
+          image: nginx:alpine
+          ports:
+            - containerPort: 80
+          env:
+            - name: NGINX_ENVSUBST_FILTER
+              value: "^(POD_|NODE_)"
+            - name: POD_NAME
+              valueFrom:
+                fieldRef:
+                  fieldPath: metadata.name
+            - name: POD_IP
+              valueFrom:
+                fieldRef:
+                  fieldPath: status.podIP
+            - name: NODE_NAME
+              valueFrom:
+                fieldRef:
+                  fieldPath: spec.nodeName
+            - name: NODE_IP
+              valueFrom:
+                fieldRef:
+                  fieldPath: status.hostIP
+          volumeMounts:
+            - name: conf
+              mountPath: /etc/nginx/templates
+          resources:
+            requests:
+              cpu: 25m
+              memory: 16Mi
+            limits:
+              cpu: 100m
+              memory: 64Mi
+      volumes:
+        - name: conf
+          configMap:
+            name: app-web-conf
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: app-web-svc
+spec:
+  type: ClusterIP
+  selector:
+    app: app-web
+  ports:
+    - port: 80
+      targetPort: 80
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-api-conf
+data:
+  default.conf.template: |
+    map "${NODE_IP}" $vm_name {
+      "192.168.56.101" "talos-controlplane";
+      "192.168.56.201" "talos-cp-1";
+      "192.168.56.202" "talos-cp-2";
+      "192.168.56.203" "talos-cp-3";
+      "192.168.56.211" "talos-worker-1";
+      "192.168.56.212" "talos-worker-2";
+      "192.168.56.213" "talos-worker-3";
+      default "desconhecida";
+    }
+
+    server {
+      listen 80;
+      location /api {
+        default_type application/json;
+        return 200 '{"service":"app-api","pod":{"name":"${POD_NAME}","ip":"${POD_IP}"},"node":{"name": "${NODE_NAME}","ip":"${NODE_IP}"},"vm":"$vm_name","path":"$request_uri","status":"ok"}\n';
+      }
+      location / {
+        default_type application/json;
+        return 200 '{"service":"app-api","pod":"${POD_NAME}","node":"${NODE_NAME}","vm":"$vm_name","status":"ok"}\n';
+      }
+    }
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: app-api
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: app-api
+  template:
+    metadata:
+      labels:
+        app: app-api
+    spec:
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: ScheduleAnyway
+          labelSelector:
+            matchLabels:
+              app: app-api
+      containers:
+        - name: nginx
+          image: nginx:alpine
+          ports:
+            - containerPort: 80
+          env:
+            - name: NGINX_ENVSUBST_FILTER
+              value: "^(POD_|NODE_)"
+            - name: POD_NAME
+              valueFrom:
+                fieldRef:
+                  fieldPath: metadata.name
+            - name: POD_IP
+              valueFrom:
+                fieldRef:
+                  fieldPath: status.podIP
+            - name: NODE_NAME
+              valueFrom:
+                fieldRef:
+                  fieldPath: spec.nodeName
+            - name: NODE_IP
+              valueFrom:
+                fieldRef:
+                  fieldPath: status.hostIP
+          volumeMounts:
+            - name: conf
+              mountPath: /etc/nginx/templates
+          resources:
+            requests:
+              cpu: 25m
+              memory: 16Mi
+            limits:
+              cpu: 100m
+              memory: 64Mi
+      volumes:
+        - name: conf
+          configMap:
+            name: app-api-conf
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: app-api-svc
+spec:
+  type: ClusterIP
+  selector:
+    app: app-api
+  ports:
+    - port: 80
+      targetPort: 80

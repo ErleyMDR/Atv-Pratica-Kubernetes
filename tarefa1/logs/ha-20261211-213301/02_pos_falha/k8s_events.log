@@ -1,0 +1,201 @@
+=== kubectl get events -n default --sort-by=.lastTimestamp — 2026-12-11T21:39:10-03:00 ===
+LAST SEEN   TYPE      REASON                    OBJECT                            MESSAGE
+10m         Normal    Starting                  node/talos-xmr-vr2                
+64m         Normal    Starting                  node/talos-xmr-vr2                
+10m         Normal    Starting                  node/talos-84o-cj6                
+10m         Normal    Starting                  node/talos-deq-4wg                
+8m23s       Normal    Scheduled                 pod/nginx-web-69798ccdb6-54jff    Successfully assigned default/nginx-web-69798ccdb6-54jff to talos-z8f-e8j
+8m29s       Normal    Scheduled                 pod/nginx-web-69798ccdb6-5djh6    Successfully assigned default/nginx-web-69798ccdb6-5djh6 to talos-84o-cj6
+9s          Normal    Scheduled                 pod/nginx-web-69798ccdb6-gfnsg    Successfully assigned default/nginx-web-69798ccdb6-gfnsg to talos-z8f-e8j
+65m         Warning   FailedScheduling          pod/nginx-web-764b8f8574-bxdhr    0/6 nodes are available: 6 node(s) had untolerated taint(s). preemption: 0/6 nodes are available: 6 Preemption is not helpful for scheduling.
+64m         Normal    Scheduled                 pod/nginx-web-764b8f8574-bxdhr    Successfully assigned default/nginx-web-764b8f8574-bxdhr to talos-xmr-vr2
+64m         Normal    Scheduled                 pod/nginx-web-764b8f8574-4dkls    Successfully assigned default/nginx-web-764b8f8574-4dkls to talos-xmr-vr2
+10m         Normal    Starting                  node/talos-z8f-e8j                
+65m         Warning   FailedScheduling          pod/nginx-web-764b8f8574-4dkls    0/6 nodes are available: 6 node(s) had untolerated taint(s). preemption: 0/6 nodes are available: 6 Preemption is not helpful for scheduling.
+65m         Warning   FailedScheduling          pod/nginx-web-764b8f8574-g7glj    0/6 nodes are available: 6 node(s) had untolerated taint(s). preemption: 0/6 nodes are available: 6 Preemption is not helpful for scheduling.
+8m29s       Normal    Scheduled                 pod/nginx-web-764b8f8574-snhx6    Successfully assigned default/nginx-web-764b8f8574-snhx6 to talos-84o-cj6
+10m         Normal    Starting                  node/talos-xa3-5if                
+8m29s       Normal    Scheduled                 pod/nginx-web-69798ccdb6-m8l8f    Successfully assigned default/nginx-web-69798ccdb6-m8l8f to talos-z8f-e8j
+10m         Normal    Starting                  node/talos-o1w-ftw                
+6m9s        Normal    Scheduled                 pod/nginx-web-69798ccdb6-t27b4    Successfully assigned default/nginx-web-69798ccdb6-t27b4 to talos-xmr-vr2
+64m         Normal    Scheduled                 pod/nginx-web-764b8f8574-g7glj    Successfully assigned default/nginx-web-764b8f8574-g7glj to talos-xmr-vr2
+70m         Warning   NodeNotReady              pod/nginx-web-764b8f8574-stht8    Node is not ready
+70m         Warning   NodeNotReady              pod/nginx-web-764b8f8574-wjt75    Node is not ready
+70m         Normal    NodeNotReady              node/talos-xmr-vr2                Node talos-xmr-vr2 status is now: NodeNotReady
+70m         Warning   NodeNotReady              pod/nginx-web-764b8f8574-76z8m    Node is not ready
+68m         Normal    NodeNotReady              node/talos-z8f-e8j                Node talos-z8f-e8j status is now: NodeNotReady
+65m         Normal    TaintManagerEviction      pod/nginx-web-764b8f8574-wjt75    Marking for deletion Pod default/nginx-web-764b8f8574-wjt75
+65m         Normal    TaintManagerEviction      pod/nginx-web-764b8f8574-76z8m    Marking for deletion Pod default/nginx-web-764b8f8574-76z8m
+65m         Normal    TaintManagerEviction      pod/nginx-web-764b8f8574-stht8    Marking for deletion Pod default/nginx-web-764b8f8574-stht8
+65m         Normal    SuccessfulCreate          replicaset/nginx-web-764b8f8574   Created pod: nginx-web-764b8f8574-4dkls
+65m         Normal    SuccessfulCreate          replicaset/nginx-web-764b8f8574   Created pod: nginx-web-764b8f8574-g7glj
+65m         Normal    SuccessfulCreate          replicaset/nginx-web-764b8f8574   Created pod: nginx-web-764b8f8574-bxdhr
+64m         Warning   Rebooted                  node/talos-xmr-vr2                Node talos-xmr-vr2 has been rebooted, boot id: 4aae32b5-3bf2-45c2-8511-36645a1423dd
+64m         Normal    Starting                  node/talos-xmr-vr2                Starting kubelet.
+64m         Normal    NodeAllocatableEnforced   node/talos-xmr-vr2                Updated Node Allocatable limit across pods
+64m         Normal    NodeHasSufficientMemory   node/talos-xmr-vr2                Node talos-xmr-vr2 status is now: NodeHasSufficientMemory
+64m         Normal    NodeHasNoDiskPressure     node/talos-xmr-vr2                Node talos-xmr-vr2 status is now: NodeHasNoDiskPressure
+64m         Normal    NodeHasSufficientPID      node/talos-xmr-vr2                Node talos-xmr-vr2 status is now: NodeHasSufficientPID
+64m         Normal    NodeNotReady              node/talos-xmr-vr2                Node talos-xmr-vr2 status is now: NodeNotReady
+64m         Warning   FailedKillPod             pod/nginx-web-764b8f8574-wjt75    error killing pod: failed to "KillPodSandbox" for "81372e9b-2763-4e03-9dfd-2e0c32407257" with KillPodSandboxError: "rpc error: code = Unknown desc = failed to destroy network for sandbox \"73fe19b22a8d4447ee3539a1c45bdda75bc2edbc6459a01fd510956d823fcaec\": cni plugin not initialized"
+64m         Warning   FailedMount               pod/nginx-web-764b8f8574-76z8m    MountVolume.SetUp failed for volume "kube-api-access-pkx7h" : object "default"/"kube-root-ca.crt" not registered
+64m         Warning   FailedKillPod             pod/nginx-web-764b8f8574-76z8m    error killing pod: failed to "KillPodSandbox" for "32725e33-6c21-4846-b33e-8707b03ef445" with KillPodSandboxError: "rpc error: code = Unknown desc = failed to destroy network for sandbox \"843dd6fe33b65572a3a88252b1e71a3534e8562801847701bd1a17549ef087bc\": cni plugin not initialized"
+64m         Warning   FailedMount               pod/nginx-web-764b8f8574-wjt75    MountVolume.SetUp failed for volume "kube-api-access-h66j5" : object "default"/"kube-root-ca.crt" not registered
+64m         Warning   FailedMount               pod/nginx-web-764b8f8574-stht8    MountVolume.SetUp failed for volume "kube-api-access-q5s5z" : object "default"/"kube-root-ca.crt" not registered
+64m         Warning   FailedKillPod             pod/nginx-web-764b8f8574-stht8    error killing pod: failed to "KillPodSandbox" for "1b911689-8313-402f-8594-577a1b7e2c07" with KillPodSandboxError: "rpc error: code = Unknown desc = failed to destroy network for sandbox \"37cd8f2513b231a7fa736582ff5b65b79a0f0aff70793f5bd3a57d641c554b7e\": cni plugin not initialized"
+64m         Warning   FailedCreatePodSandBox    pod/nginx-web-764b8f8574-4dkls    Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "b257b92fde9b933c2c956c618a72b7308414da5985176cb4c7ce79783d4bc1f0": plugin type="flannel" failed (add): failed to load flannel 'subnet.env' file: open /run/flannel/subnet.env: no such file or directory. Check the flannel pod log for this node.
+64m         Normal    NodeReady                 node/talos-xmr-vr2                Node talos-xmr-vr2 status is now: NodeReady
+64m         Warning   FailedCreatePodSandBox    pod/nginx-web-764b8f8574-g7glj    Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "a3c8a4d66aade6d67dd155d1eb1032dd314cc90917239ee3f1c42753fc3bb5ea": plugin type="flannel" failed (add): failed to load flannel 'subnet.env' file: open /run/flannel/subnet.env: no such file or directory. Check the flannel pod log for this node.
+64m         Warning   FailedCreatePodSandBox    pod/nginx-web-764b8f8574-bxdhr    Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "4b3013eb2553563c74e4b4f06a2a3d7962389275c8b32bfdd84897accf283f1d": plugin type="flannel" failed (add): failed to load flannel 'subnet.env' file: open /run/flannel/subnet.env: no such file or directory. Check the flannel pod log for this node.
+64m         Normal    TaintManagerEviction      pod/nginx-web-764b8f8574-4dkls    Cancelling deletion of Pod default/nginx-web-764b8f8574-4dkls
+64m         Normal    TaintManagerEviction      pod/nginx-web-764b8f8574-g7glj    Cancelling deletion of Pod default/nginx-web-764b8f8574-g7glj
+64m         Normal    TaintManagerEviction      pod/nginx-web-764b8f8574-bxdhr    Cancelling deletion of Pod default/nginx-web-764b8f8574-bxdhr
+64m         Normal    Pulled                    pod/nginx-web-764b8f8574-bxdhr    Container image "nginx:alpine" already present on machine and can be accessed by the pod
+64m         Normal    Created                   pod/nginx-web-764b8f8574-bxdhr    Container created
+64m         Normal    Started                   pod/nginx-web-764b8f8574-bxdhr    Container started
+64m         Normal    Created                   pod/nginx-web-764b8f8574-g7glj    Container created
+64m         Normal    Started                   pod/nginx-web-764b8f8574-g7glj    Container started
+64m         Normal    Pulled                    pod/nginx-web-764b8f8574-g7glj    Container image "nginx:alpine" already present on machine and can be accessed by the pod
+64m         Normal    Pulled                    pod/nginx-web-764b8f8574-4dkls    Container image "nginx:alpine" already present on machine and can be accessed by the pod
+64m         Normal    Started                   pod/nginx-web-764b8f8574-4dkls    Container started
+64m         Normal    Created                   pod/nginx-web-764b8f8574-4dkls    Container created
+14m         Normal    Shutdown                  node/talos-deq-4wg                Shutdown manager detected shutdown event
+14m         Normal    NodeNotReady              node/talos-deq-4wg                Node talos-deq-4wg status is now: NodeNotReady
+14m         Normal    NodeNotSchedulable        node/talos-deq-4wg                Node talos-deq-4wg status is now: NodeNotSchedulable
+13m         Normal    RegisteredNode            node/talos-xmr-vr2                Node talos-xmr-vr2 event: Registered Node talos-xmr-vr2 in Controller
+13m         Normal    RegisteredNode            node/talos-z8f-e8j                Node talos-z8f-e8j event: Registered Node talos-z8f-e8j in Controller
+13m         Normal    RegisteredNode            node/talos-deq-4wg                Node talos-deq-4wg event: Registered Node talos-deq-4wg in Controller
+13m         Normal    RegisteredNode            node/talos-84o-cj6                Node talos-84o-cj6 event: Registered Node talos-84o-cj6 in Controller
+13m         Normal    RegisteredNode            node/talos-o1w-ftw                Node talos-o1w-ftw event: Registered Node talos-o1w-ftw in Controller
+13m         Normal    RegisteredNode            node/talos-xa3-5if                Node talos-xa3-5if event: Registered Node talos-xa3-5if in Controller
+13m         Normal    Shutdown                  node/talos-o1w-ftw                Shutdown manager detected shutdown event
+13m         Normal    NodeNotReady              node/talos-o1w-ftw                Node talos-o1w-ftw status is now: NodeNotReady
+11m         Normal    Starting                  node/talos-xmr-vr2                Starting kubelet.
+11m         Normal    Starting                  node/talos-deq-4wg                Starting kubelet.
+11m         Normal    NodeAllocatableEnforced   node/talos-84o-cj6                Updated Node Allocatable limit across pods
+11m         Normal    Starting                  node/talos-84o-cj6                Starting kubelet.
+11m         Normal    NodeAllocatableEnforced   node/talos-xmr-vr2                Updated Node Allocatable limit across pods
+11m         Normal    NodeAllocatableEnforced   node/talos-deq-4wg                Updated Node Allocatable limit across pods
+11m         Normal    Starting                  node/talos-z8f-e8j                Starting kubelet.
+11m         Normal    NodeAllocatableEnforced   node/talos-z8f-e8j                Updated Node Allocatable limit across pods
+11m         Normal    Starting                  node/talos-o1w-ftw                Starting kubelet.
+11m         Normal    NodeAllocatableEnforced   node/talos-xa3-5if                Updated Node Allocatable limit across pods
+11m         Normal    Starting                  node/talos-xa3-5if                Starting kubelet.
+11m         Normal    NodeAllocatableEnforced   node/talos-o1w-ftw                Updated Node Allocatable limit across pods
+11m         Normal    NodeHasSufficientPID      node/talos-84o-cj6                Node talos-84o-cj6 status is now: NodeHasSufficientPID
+11m         Normal    NodeHasSufficientPID      node/talos-xmr-vr2                Node talos-xmr-vr2 status is now: NodeHasSufficientPID
+11m         Normal    NodeHasSufficientMemory   node/talos-xmr-vr2                Node talos-xmr-vr2 status is now: NodeHasSufficientMemory
+11m         Normal    NodeHasSufficientPID      node/talos-deq-4wg                Node talos-deq-4wg status is now: NodeHasSufficientPID
+11m         Normal    NodeHasSufficientPID      node/talos-z8f-e8j                Node talos-z8f-e8j status is now: NodeHasSufficientPID
+11m         Normal    NodeHasNoDiskPressure     node/talos-xmr-vr2                Node talos-xmr-vr2 status is now: NodeHasNoDiskPressure
+10m         Normal    NodeHasNoDiskPressure     node/talos-deq-4wg                Node talos-deq-4wg status is now: NodeHasNoDiskPressure
+10m         Normal    NodeHasSufficientMemory   node/talos-deq-4wg                Node talos-deq-4wg status is now: NodeHasSufficientMemory
+10m         Normal    NodeHasNoDiskPressure     node/talos-84o-cj6                Node talos-84o-cj6 status is now: NodeHasNoDiskPressure
+10m         Normal    NodeHasSufficientMemory   node/talos-84o-cj6                Node talos-84o-cj6 status is now: NodeHasSufficientMemory
+10m         Normal    NodeHasNoDiskPressure     node/talos-z8f-e8j                Node talos-z8f-e8j status is now: NodeHasNoDiskPressure
+10m         Normal    NodeHasSufficientPID      node/talos-o1w-ftw                Node talos-o1w-ftw status is now: NodeHasSufficientPID
+10m         Normal    NodeHasSufficientMemory   node/talos-z8f-e8j                Node talos-z8f-e8j status is now: NodeHasSufficientMemory
+10m         Normal    NodeHasSufficientPID      node/talos-xa3-5if                Node talos-xa3-5if status is now: NodeHasSufficientPID
+10m         Normal    NodeHasSufficientMemory   node/talos-o1w-ftw                Node talos-o1w-ftw status is now: NodeHasSufficientMemory
+10m         Normal    NodeHasNoDiskPressure     node/talos-o1w-ftw                Node talos-o1w-ftw status is now: NodeHasNoDiskPressure
+10m         Normal    NodeHasNoDiskPressure     node/talos-xa3-5if                Node talos-xa3-5if status is now: NodeHasNoDiskPressure
+10m         Normal    NodeHasSufficientMemory   node/talos-xa3-5if                Node talos-xa3-5if status is now: NodeHasSufficientMemory
+10m         Normal    NodeHasNoDiskPressure     node/talos-xmr-vr2                Node talos-xmr-vr2 status is now: NodeHasNoDiskPressure
+10m         Normal    NodeHasSufficientMemory   node/talos-deq-4wg                Node talos-deq-4wg status is now: NodeHasSufficientMemory
+10m         Normal    NodeHasNoDiskPressure     node/talos-deq-4wg                Node talos-deq-4wg status is now: NodeHasNoDiskPressure
+10m         Normal    NodeHasSufficientPID      node/talos-deq-4wg                Node talos-deq-4wg status is now: NodeHasSufficientPID
+10m         Warning   Rebooted                  node/talos-deq-4wg                Node talos-deq-4wg has been rebooted, boot id: a69062cc-266c-431a-a280-9d7d612d5430
+10m         Normal    NodeReady                 node/talos-deq-4wg                Node talos-deq-4wg status is now: NodeReady
+10m         Normal    NodeHasSufficientMemory   node/talos-xmr-vr2                Node talos-xmr-vr2 status is now: NodeHasSufficientMemory
+10m         Normal    NodeHasSufficientPID      node/talos-xmr-vr2                Node talos-xmr-vr2 status is now: NodeHasSufficientPID
+10m         Normal    NodeHasNoDiskPressure     node/talos-z8f-e8j                Node talos-z8f-e8j status is now: NodeHasNoDiskPressure
+10m         Normal    NodeHasNoDiskPressure     node/talos-84o-cj6                Node talos-84o-cj6 status is now: NodeHasNoDiskPressure
+10m         Normal    NodeHasSufficientPID      node/talos-84o-cj6                Node talos-84o-cj6 status is now: NodeHasSufficientPID
+10m         Warning   Rebooted                  node/talos-84o-cj6                Node talos-84o-cj6 has been rebooted, boot id: 222c35ae-5a83-461f-961f-9f114bc456a9
+10m         Normal    NodeNotReady              node/talos-84o-cj6                Node talos-84o-cj6 status is now: NodeNotReady
+10m         Normal    NodeReady                 node/talos-84o-cj6                Node talos-84o-cj6 status is now: NodeReady
+10m         Normal    NodeReady                 node/talos-z8f-e8j                Node talos-z8f-e8j status is now: NodeReady
+10m         Normal    NodeHasSufficientMemory   node/talos-84o-cj6                Node talos-84o-cj6 status is now: NodeHasSufficientMemory
+10m         Normal    NodeNotReady              node/talos-z8f-e8j                Node talos-z8f-e8j status is now: NodeNotReady
+10m         Warning   Rebooted                  node/talos-z8f-e8j                Node talos-z8f-e8j has been rebooted, boot id: 4ab340ea-4440-4dcf-80f0-50018d43be11
+10m         Normal    NodeHasSufficientPID      node/talos-z8f-e8j                Node talos-z8f-e8j status is now: NodeHasSufficientPID
+10m         Normal    NodeHasSufficientMemory   node/talos-z8f-e8j                Node talos-z8f-e8j status is now: NodeHasSufficientMemory
+10m         Warning   Rebooted                  node/talos-xmr-vr2                Node talos-xmr-vr2 has been rebooted, boot id: fc970b56-4a34-460f-af90-90851be40790
+10m         Normal    NodeNotReady              node/talos-xmr-vr2                Node talos-xmr-vr2 status is now: NodeNotReady
+10m         Normal    NodeReady                 node/talos-o1w-ftw                Node talos-o1w-ftw status is now: NodeReady
+10m         Normal    NodeHasSufficientPID      node/talos-xa3-5if                Node talos-xa3-5if status is now: NodeHasSufficientPID
+10m         Normal    NodeHasNoDiskPressure     node/talos-o1w-ftw                Node talos-o1w-ftw status is now: NodeHasNoDiskPressure
+10m         Normal    NodeHasSufficientPID      node/talos-o1w-ftw                Node talos-o1w-ftw status is now: NodeHasSufficientPID
+10m         Warning   Rebooted                  node/talos-o1w-ftw                Node talos-o1w-ftw has been rebooted, boot id: d5d12d24-1c3f-4e4d-b759-f9aafba680db
+10m         Normal    NodeHasSufficientMemory   node/talos-o1w-ftw                Node talos-o1w-ftw status is now: NodeHasSufficientMemory
+10m         Normal    NodeHasSufficientMemory   node/talos-xa3-5if                Node talos-xa3-5if status is now: NodeHasSufficientMemory
+10m         Normal    NodeHasNoDiskPressure     node/talos-xa3-5if                Node talos-xa3-5if status is now: NodeHasNoDiskPressure
+10m         Warning   NetworkNotReady           pod/nginx-web-764b8f8574-bxdhr    network is not ready: container runtime network not ready: NetworkReady=false reason:NetworkPluginNotReady message:Network plugin returns error: cni plugin not initialized
+10m         Warning   Rebooted                  node/talos-xa3-5if                Node talos-xa3-5if has been rebooted, boot id: 67a69176-d8ce-434a-adfd-1e30376a7d35
+10m         Warning   NetworkNotReady           pod/nginx-web-764b8f8574-g7glj    network is not ready: container runtime network not ready: NetworkReady=false reason:NetworkPluginNotReady message:Network plugin returns error: cni plugin not initialized
+10m         Warning   NetworkNotReady           pod/nginx-web-764b8f8574-4dkls    network is not ready: container runtime network not ready: NetworkReady=false reason:NetworkPluginNotReady message:Network plugin returns error: cni plugin not initialized
+10m         Warning   FailedMount               pod/nginx-web-764b8f8574-bxdhr    MountVolume.SetUp failed for volume "kube-api-access-2hcp9" : object "default"/"kube-root-ca.crt" not registered
+10m         Warning   FailedMount               pod/nginx-web-764b8f8574-g7glj    MountVolume.SetUp failed for volume "kube-api-access-sxf86" : object "default"/"kube-root-ca.crt" not registered
+10m         Warning   FailedMount               pod/nginx-web-764b8f8574-4dkls    MountVolume.SetUp failed for volume "kube-api-access-gmnt8" : object "default"/"kube-root-ca.crt" not registered
+10m         Normal    SandboxChanged            pod/nginx-web-764b8f8574-bxdhr    Pod sandbox changed, it will be killed and re-created.
+10m         Normal    SandboxChanged            pod/nginx-web-764b8f8574-g7glj    Pod sandbox changed, it will be killed and re-created.
+10m         Normal    SandboxChanged            pod/nginx-web-764b8f8574-4dkls    Pod sandbox changed, it will be killed and re-created.
+10m         Normal    Pulled                    pod/nginx-web-764b8f8574-bxdhr    Container image "nginx:alpine" already present on machine and can be accessed by the pod
+10m         Normal    Pulled                    pod/nginx-web-764b8f8574-g7glj    Container image "nginx:alpine" already present on machine and can be accessed by the pod
+10m         Normal    Pulled                    pod/nginx-web-764b8f8574-4dkls    Container image "nginx:alpine" already present on machine and can be accessed by the pod
+10m         Normal    Created                   pod/nginx-web-764b8f8574-bxdhr    Container created
+10m         Normal    Started                   pod/nginx-web-764b8f8574-g7glj    Container started
+10m         Normal    Created                   pod/nginx-web-764b8f8574-g7glj    Container created
+10m         Normal    Created                   pod/nginx-web-764b8f8574-4dkls    Container created
+10m         Normal    Started                   pod/nginx-web-764b8f8574-4dkls    Container started
+10m         Normal    Started                   pod/nginx-web-764b8f8574-bxdhr    Container started
+10m         Normal    NodeReady                 node/talos-xmr-vr2                Node talos-xmr-vr2 status is now: NodeReady
+10m         Normal    RegisteredNode            node/talos-xmr-vr2                Node talos-xmr-vr2 event: Registered Node talos-xmr-vr2 in Controller
+10m         Normal    RegisteredNode            node/talos-84o-cj6                Node talos-84o-cj6 event: Registered Node talos-84o-cj6 in Controller
+10m         Normal    RegisteredNode            node/talos-z8f-e8j                Node talos-z8f-e8j event: Registered Node talos-z8f-e8j in Controller
+10m         Normal    RegisteredNode            node/talos-o1w-ftw                Node talos-o1w-ftw event: Registered Node talos-o1w-ftw in Controller
+10m         Normal    RegisteredNode            node/talos-xa3-5if                Node talos-xa3-5if event: Registered Node talos-xa3-5if in Controller
+10m         Normal    RegisteredNode            node/talos-deq-4wg                Node talos-deq-4wg event: Registered Node talos-deq-4wg in Controller
+8m30s       Normal    ScalingReplicaSet         deployment/nginx-web              Scaled down replica set nginx-web-764b8f8574 from 3 to 1
+8m29s       Normal    ScalingReplicaSet         deployment/nginx-web              Scaled up replica set nginx-web-69798ccdb6 from 1 to 2
+8m29s       Normal    Pulled                    pod/nginx-web-69798ccdb6-m8l8f    Container image "nginx:alpine" already present on machine and can be accessed by the pod
+8m29s       Normal    Pulled                    pod/nginx-web-69798ccdb6-5djh6    Container image "nginx:alpine" already present on machine and can be accessed by the pod
+8m29s       Normal    Killing                   pod/nginx-web-764b8f8574-bxdhr    Stopping container nginx
+8m29s       Normal    Killing                   pod/nginx-web-764b8f8574-g7glj    Stopping container nginx
+8m29s       Normal    Created                   pod/nginx-web-69798ccdb6-5djh6    Container created
+8m29s       Normal    SuccessfulCreate          replicaset/nginx-web-69798ccdb6   Created pod: nginx-web-69798ccdb6-m8l8f
+8m29s       Normal    ScalingReplicaSet         deployment/nginx-web              Scaled up replica set nginx-web-764b8f8574 from 1 to 2
+8m29s       Normal    Started                   pod/nginx-web-69798ccdb6-5djh6    Container started
+8m29s       Normal    ScalingReplicaSet         deployment/nginx-web              Scaled up replica set nginx-web-69798ccdb6 from 0 to 1
+8m29s       Normal    SuccessfulDelete          replicaset/nginx-web-764b8f8574   Deleted pod: nginx-web-764b8f8574-bxdhr
+8m29s       Normal    Created                   pod/nginx-web-69798ccdb6-m8l8f    Container created
+8m29s       Normal    Started                   pod/nginx-web-764b8f8574-snhx6    Container started
+8m29s       Normal    Pulled                    pod/nginx-web-764b8f8574-snhx6    Container image "nginx:alpine" already present on machine and can be accessed by the pod
+8m29s       Normal    Created                   pod/nginx-web-764b8f8574-snhx6    Container created
+8m29s       Normal    SuccessfulCreate          replicaset/nginx-web-764b8f8574   Created pod: nginx-web-764b8f8574-snhx6
+8m29s       Normal    Started                   pod/nginx-web-69798ccdb6-m8l8f    Container started
+8m29s       Normal    SuccessfulCreate          replicaset/nginx-web-69798ccdb6   Created pod: nginx-web-69798ccdb6-5djh6
+8m29s       Normal    SuccessfulDelete          replicaset/nginx-web-764b8f8574   Deleted pod: nginx-web-764b8f8574-g7glj
+8m23s       Normal    SuccessfulCreate          replicaset/nginx-web-69798ccdb6   Created pod: nginx-web-69798ccdb6-54jff
+8m23s       Normal    Pulled                    pod/nginx-web-69798ccdb6-54jff    Container image "nginx:alpine" already present on machine and can be accessed by the pod
+8m23s       Normal    ScalingReplicaSet         deployment/nginx-web              Scaled down replica set nginx-web-764b8f8574 from 2 to 1
+8m23s       Normal    Started                   pod/nginx-web-69798ccdb6-54jff    Container started
+8m23s       Normal    Created                   pod/nginx-web-69798ccdb6-54jff    Container created
+8m23s       Normal    SuccessfulDelete          replicaset/nginx-web-764b8f8574   Deleted pod: nginx-web-764b8f8574-snhx6
+8m23s       Normal    Killing                   pod/nginx-web-764b8f8574-snhx6    Stopping container nginx
+8m23s       Normal    ScalingReplicaSet         deployment/nginx-web              Scaled up replica set nginx-web-69798ccdb6 from 2 to 3
+8m21s       Normal    ScalingReplicaSet         deployment/nginx-web              Scaled down replica set nginx-web-764b8f8574 from 1 to 0
+8m21s       Normal    Killing                   pod/nginx-web-764b8f8574-4dkls    Stopping container nginx
+8m21s       Normal    SuccessfulDelete          replicaset/nginx-web-764b8f8574   Deleted pod: nginx-web-764b8f8574-4dkls
+6m9s        Normal    SuccessfulCreate          replicaset/nginx-web-69798ccdb6   Created pod: nginx-web-69798ccdb6-t27b4
+6m9s        Normal    Killing                   pod/nginx-web-69798ccdb6-54jff    Stopping container nginx
+6m8s        Normal    Pulled                    pod/nginx-web-69798ccdb6-t27b4    Container image "nginx:alpine" already present on machine and can be accessed by the pod
+6m8s        Normal    Created                   pod/nginx-web-69798ccdb6-t27b4    Container created
+6m8s        Normal    Started                   pod/nginx-web-69798ccdb6-t27b4    Container started
+5m10s       Normal    NodeNotReady              node/talos-84o-cj6                Node talos-84o-cj6 status is now: NodeNotReady
+5m10s       Warning   NodeNotReady              pod/nginx-web-69798ccdb6-5djh6    Node is not ready
+10s         Normal    TaintManagerEviction      pod/nginx-web-69798ccdb6-5djh6    Marking for deletion Pod default/nginx-web-69798ccdb6-5djh6
+10s         Normal    SuccessfulCreate          replicaset/nginx-web-69798ccdb6   Created pod: nginx-web-69798ccdb6-gfnsg
+9s          Normal    Pulled                    pod/nginx-web-69798ccdb6-gfnsg    Container image "nginx:alpine" already present on machine and can be accessed by the pod
+9s          Normal    Created                   pod/nginx-web-69798ccdb6-gfnsg    Container created
+9s          Normal    Started                   pod/nginx-web-69798ccdb6-gfnsg    Container started

@@ -1,0 +1,27 @@
+=== talosctl memory (192.168.56.212) — 2026-12-11T21:39:34-03:00 ===
+NODE             TOTAL   USED   FREE   SHARED   BUFFERS   CACHE   AVAILABLE
+192.168.56.212   925     313    66     107      0         545     393
+
+=== talosctl processes --sort rss (top 20) ===
+NODE             PID    STATE   THREADS   CPU-TIME   VIRTMEM   RESMEM   LABEL                                   COMMAND
+192.168.56.212   1      S       9         5.01       1.5 GB    130 MB   system_u:system_r:init_t:s0             /sbin/init
+192.168.56.212   242    S       7         10.41      1.4 GB    89 MB    system_u:system_r:dashboard_t:s0        /sbin/dashboard
+192.168.56.212   338    S       9         7.14       2.0 GB    87 MB    system_u:system_r:kubelet_t:s0          /usr/local/bin/kubelet --bootstrap-kubeconfig=/etc/kubernetes/bootstrap-kubeconfig --cert-dir=/var/lib/kubelet/pki --config=/etc/kubernetes/kubelet.yaml --hostname-override=talos-xmr-vr2 --kubeconfig=/etc/kubernetes/kubeconfig-kubelet --node-ip=192.168.56.212
+192.168.56.212   416    S       6         0.15       1.4 GB    75 MB    system_u:system_r:apid_t:s0             /apid
+192.168.56.212   89     S       6         0.07       1.4 GB    70 MB    system_u:system_r:sandboxd_t:s0         /sbin/sandboxd
+192.168.56.212   277    S       12        3.67       1.4 GB    57 MB    system_u:system_r:pod_containerd_t:s0   /bin/containerd --address /run/containerd/containerd.sock --config /etc/cri/containerd.toml
+192.168.56.212   944    S       6         0.85       1.4 GB    49 MB    system_u:system_r:pod_t:s0              /coredns -conf /etc/coredns/Corefile
+192.168.56.212   92     S       6         0.47       1.3 GB    38 MB    system_u:system_r:sys_containerd_t:s0   /bin/containerd --address /system/run/containerd/containerd.sock --state /system/run/containerd --root /system/var/lib/containerd
+192.168.56.212   574    S       4         0.34       1.3 GB    38 MB    system_u:system_r:pod_t:s0              /usr/local/bin/kube-proxy --config=/var/lib/kube-proxy/config.conf --hostname-override=talos-xmr-vr2
+192.168.56.212   788    S       7         0.16       1.3 GB    36 MB    system_u:system_r:pod_t:s0              /opt/bin/flanneld --ip-masq --kube-subnet-mgr --iface-can-reach=192.168.56.1
+192.168.56.212   460    S       12        2.22       1.3 GB    13 MB    system_u:system_r:pod_containerd_t:s0   /usr/bin/containerd-shim-runc-v2 -namespace k8s.io -id 0f86eb40e6c769e194d7e317da1771c76186fa9bd4350b0d5adc1ab0df231f3a -address /run/containerd/containerd.sock
+192.168.56.212   1866   S       11        1.22       1.3 GB    12 MB    system_u:system_r:pod_containerd_t:s0   /usr/bin/containerd-shim-runc-v2 -namespace k8s.io -id d64ea7612a3bda8d6b8e5acfbf4e2cf321d48c64d4b5314fdb1ba2635477e566 -address /run/containerd/containerd.sock
+192.168.56.212   878    S       11        2.04       1.3 GB    12 MB    system_u:system_r:pod_containerd_t:s0   /usr/bin/containerd-shim-runc-v2 -namespace k8s.io -id a2d2701f8a15f4cfaf1da3752043a8e4774125eba1feb733b1039741d041aa45 -address /run/containerd/containerd.sock
+192.168.56.212   504    S       11        1.94       1.3 GB    12 MB    system_u:system_r:pod_containerd_t:s0   /usr/bin/containerd-shim-runc-v2 -namespace k8s.io -id f0cebf14bcc1dc5c4b406b4b28b3402fa4de6eecf5a0a8964e70327d871ac0a9 -address /run/containerd/containerd.sock
+192.168.56.212   394    S       11        1.24       1.3 GB    11 MB    system_u:system_r:sys_containerd_t:s0   /usr/bin/containerd-shim-runc-v2 -namespace system -id apid -address /system/run/containerd/containerd.sock
+192.168.56.212   313    S       11        1.03       1.3 GB    11 MB    system_u:system_r:pod_containerd_t:s0   /usr/bin/containerd-shim-runc-v2 -namespace system -id kubelet -address /run/containerd/containerd.sock
+192.168.56.212   96     S       1         0.12       27 MB     6.7 MB   system_u:system_r:udev_t:s0             /sbin/systemd-udevd --resolve-names=never
+192.168.56.212   1916   S       1         0.04       11 MB     6.4 MB   system_u:system_r:pod_t:s0              nginx: master process nginx -g daemon off;
+192.168.56.212   1954   S       1         0.04       11 MB     3.4 MB   system_u:system_r:pod_t:s0              nginx: worker process
+192.168.56.212   528    S       1         0.00       1.1 MB    729 kB   system_u:system_r:pod_t:s0              /pause
+192.168.56.212   900    S       1         0.02       1.1 MB    729 kB   system_u:system_r:pod_t:s0              /pause

@@ -11,7 +11,9 @@ Automação e roteiro prático para criação, inicialização e experimentaçã
 - [3. Arquitetura dos Cenários](#3-arquitetura-dos-cenários)
 - [4. Passo a Passo — Tarefa 0: Setup e Inicialização do Cluster](#4-passo-a-passo--tarefa-0-setup-e-inicialização-do-cluster)
 - [5. Passo a Passo — Tarefa 1: Deployment Nginx, Falha de VM e Métricas](#5-passo-a-passo--tarefa-1-deployment-nginx-falha-de-vm-e-métricas)
-- [6. Diagnóstico e Solução de Problemas](#6-diagnóstico-e-solução-de-problemas)
+- [6. Passo a Passo — Tarefa 2: Configurações, Segredos e Persistência de Dados](#6-passo-a-passo--tarefa-2-configurações-segredos-e-persistência-de-dados)
+- [7. Passo a Passo — Tarefa 3: Redes, Serviços e Ingress](#7-passo-a-passo--tarefa-3-redes-serviços-e-ingress)
+- [8. Diagnóstico e Solução de Problemas](#8-diagnóstico-e-solução-de-problemas)
 
 ---
 
@@ -19,14 +21,32 @@ Automação e roteiro prático para criação, inicialização e experimentaçã
 
 ```text
 .
-├── common.sh                  # Configurações de topologia, rede e funções compartilhadas
-├── setup.sh                   # Criação e provisionamento das VMs e do cluster Talos/Kubernetes
-├── start.sh                   # Validação de existência e inicialização/parada dos cenários
-└── tarefa1/
-    ├── common_tarefa.sh       # Detecção de cenário e mapeamento Nó K8s <-> VM VirtualBox
-    ├── nginx-deployment.yaml  # Manifesto base do Deployment Nginx (probes e TopologySpread)
-    ├── setup_tarefa.sh        # Implanta e escala o Deployment nginx-web para 3 réplicas
-    └── exec_tarefa.sh         # Simula falha de VM, coleta logs/métricas e restaura o cenário
+├── common.sh                              # Topologia, rede e helpers compartilhados entre todas as tarefas
+├── setup.sh                               # Criação e provisionamento das VMs e do cluster Talos/Kubernetes
+├── start.sh                               # Validação de existência e inicialização/parada dos cenários
+├── tarefa1/
+│   ├── common_tarefa.sh                   # Wrapper compatível usando common.sh
+│   ├── nginx-deployment.yaml              # Manifesto base do Deployment Nginx (probes e TopologySpread)
+│   ├── setup_tarefa.sh                    # Implanta e escala o Deployment nginx-web para 3 réplicas
+│   └── exec_tarefa.sh                     # Simula falha de VM, coleta logs/métricas e restaura o cenário
+├── tarefa2/
+│   ├── setup.sh                           # Configura local-path-storage, ConfigMap/Secret, PVC e Postgres
+│   ├── start.sh                           # Valida recursos, roda scripts SQL, deleta Pod e valida persistência
+│   ├── storage/
+│   │   └── kustomization.yaml             # Kustomize do Rancher local-path-provisioner adaptado ao Talos
+│   └── postgres/
+│       ├── postgres-config-secret.yaml    # ConfigMap e Secret injetados no PostgreSQL
+│       ├── postgres-deployment.yaml       # PVC (1Gi) e Deployment do PostgreSQL 16 Alpine
+│       └── sql/
+│           ├── 01_create_tables.sql       # Criação das tabelas (cadeira, trabalho, tarefa)
+│           ├── 02_insert_into_tables.sql  # Carga inicial idempotente com dados do trabalho
+│           └── 03_alter_table_trabalho.sql# Evolução de schema idempotente (coluna data_entrega)
+└── tarefa3/
+    ├── apps-clusterip.yaml                # Deployments app-web/app-api (Downward API + VM map) e ClusterIPs
+    ├── apps-ingress.yaml                  # Regras Ingress (/web e /api) usando IngressClass traefik
+    ├── discover.sh                        # Inspeciona Flannel/kube-proxy/talosctl links/routes e gera .md
+    ├── setup.sh                           # Instala Traefik via Helm (NodePort) e aplica apps + Ingress
+    └── start.sh                           # Menu interativo para testar load balancing por sufixo de IP
 ```
 
 ---
@@ -87,8 +107,8 @@ O `kubectl` é a CLI oficial para gerenciar os recursos do cluster Kubernetes (p
 ```bash
 curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl"
 # (Opcional) Validar checksum SHA-256:
-curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl.sha256"
-echo "$(cat kubectl.sha256)  kubectl" | sha256sum --check
+# curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl.sha256"
+# echo "$(cat kubectl.sha256)  kubectl" | sha256sum --check
 
 sudo install -o root -g root -m 0755 kubectl /usr/local/bin/kubectl
 rm -f kubectl kubectl.sha256
@@ -100,7 +120,21 @@ Verifique a instalação:
 kubectl version --client
 ```
 
-### 2.5. ISO do Talos Linux (`metal-amd64.iso`)
+### 2.5. Instalação do `helm`
+
+O **Helm** (v3) é o gerenciador de pacotes do Kubernetes utilizado na **Tarefa 3** para instalar o Ingress Controller (**Traefik**). Consulte também a [documentação oficial do Helm](https://helm.sh/docs/intro/install/):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3 | bash
+```
+
+Verifique a instalação:
+
+```bash
+helm version
+```
+
+### 2.6. ISO do Talos Linux (`metal-amd64.iso`)
 
 Não é obrigatório baixar a ISO manualmente antes: o script [setup.sh](file:///home/erley/Documentos/pessoal/SD/setup.sh) verifica `${HOME}/talos-vbox/metal-amd64.iso` e faz o download automático da versão correspondente ao seu `talosctl`. Se você já tiver uma ISO local, basta passá-la com `--iso /caminho/para/metal-amd64.iso`.
 
@@ -255,7 +289,89 @@ Abra o relatório gerado em `tarefa1/logs/<modo>-<timestamp>/resumo_metricas.md`
 
 ---
 
-## 6. Diagnóstico e Solução de Problemas
+## 6. Passo a Passo — Tarefa 2: Configurações, Segredos e Persistência de Dados
+
+Os scripts da Tarefa 2 ficam em `tarefa2/` e automatizam o provisionamento de armazenamento local persistente no Talos Linux, injeção de `ConfigMap`/`Secret` no **PostgreSQL 16 Alpine**, execução dos scripts SQL e comprovação de persistência após exclusão do Pod.
+
+### 6.1. Provisionar Storage, ConfigMap/Secret e PostgreSQL (`tarefa2/setup.sh`)
+
+```bash
+./tarefa2/setup.sh
+```
+
+O script [setup.sh](file:///home/erley/Documentos/pessoal/SD/tarefa2/setup.sh) é **idempotente** (verifica a existência de cada componente antes de aplicar) e executa:
+1. **Driver de armazenamento ([kustomization.yaml](file:///home/erley/Documentos/pessoal/SD/tarefa2/storage/kustomization.yaml)):** instala o Rancher `local-path-provisioner` adaptado ao Talos Linux (armazenando volumes na partição gravável `/var/local-path-provisioner` e marcando o namespace `local-path-storage` com `pod-security.kubernetes.io/enforce: privileged`) e cria a `StorageClass` `local-path` como padrão.
+2. **Configurações e Credenciais ([postgres-config-secret.yaml](file:///home/erley/Documentos/pessoal/SD/tarefa2/postgres/postgres-config-secret.yaml)):** aplica `ConfigMap` (`postgres-config`: `POSTGRES_DB`, `POSTGRES_USER`, `PGDATA`) e `Secret` (`postgres-secret`: `POSTGRES_PASSWORD`).
+3. **Banco + PVC ([postgres-deployment.yaml](file:///home/erley/Documentos/pessoal/SD/tarefa2/postgres/postgres-deployment.yaml)):** cria o `PersistentVolumeClaim` (`postgres-pvc`, `1Gi`, `ReadWriteOnce`) e o `Deployment` `postgres-db` com estratégia `Recreate` e `envFrom`, aguardando o PVC ficar `Bound`, `pg_isready` responder e validando as variáveis de ambiente injetadas.
+
+Opções úteis:
+- `--force`: reaplica manifestos mesmo se os recursos já existirem.
+- `--cleanup` / `--cleanup-all`: remove os recursos do PostgreSQL (ou tudo incluindo `local-path-storage`).
+
+### 6.2. Validar, executar SQL, deletar o Pod e comprovar persistência (`tarefa2/start.sh`)
+
+```bash
+./tarefa2/start.sh
+```
+
+O script [start.sh](file:///home/erley/Documentos/pessoal/SD/tarefa2/start.sh) realiza:
+1. **Validação completa:** confirma que `local-path-storage`, `StorageClass`, `ConfigMap`/`Secret`, `PVC`/`PV` e `postgres-db` estão ativos (acionando `./tarefa2/setup.sh` automaticamente se faltar algum recurso, salvo com `--no-setup`).
+2. **Execução ordenada dos scripts SQL:** roda em sequência `01_create_tables.sql`, `02_insert_into_tables.sql` e `03_alter_table_trabalho.sql` via `kubectl exec -i deploy/postgres-db -- psql -v ON_ERROR_STOP=1`.
+3. **Baseline (`01_pre_delecao/`):** registra recursos Kubernetes, snapshot e hash `SHA-256` das tabelas, `talosctl containers/stats/service --namespace cri` e os arquivos físicos gravados na VM (`talosctl ls /var/local-path-provisioner/...`).
+4. **Simulação de exclusão do Pod (`02_pos_delecao/`):** executa `kubectl delete pod` e cronometra o encerramento do Pod antigo, a recriação (`1/1 Running`) e o retorno de `pg_isready`.
+5. **Validação de persistência (`03_pos_recriacao/`):** compara as contagens e o hash `SHA-256` dos registros após a recriação do Pod e gera `tarefa2/logs/<modo>-<timestamp>/resumo_metricas.md`.
+
+Opções úteis:
+- `--check`: apenas valida a existência de `local-path-storage`, `PV`/`PVC` e `postgres-db`.
+- `--reset-db`: executa `DROP TABLE IF EXISTS ... CASCADE` antes de reaplicar os scripts SQL.
+- `--no-setup`: falha caso algum recurso pré-requisito esteja ausente em vez de chamar `setup.sh`.
+
+---
+
+## 7. Passo a Passo — Tarefa 3: Redes, Serviços e Ingress
+
+Os scripts da Tarefa 3 ficam em `tarefa3/` e demonstram a CNI nativa do Talos (**Flannel**), a instalação de um Ingress Controller (**Traefik**) via **Helm** e o roteamento HTTP baseado em caminhos (`/api` e `/web`) com balanceamento de carga entre réplicas.
+
+### 7.1. Inspecionar a CNI nativa (Flannel) no Talos (`tarefa3/discover.sh`)
+
+```bash
+./tarefa3/discover.sh
+```
+
+O script [discover.sh](file:///home/erley/Documentos/pessoal/SD/tarefa3/discover.sh) executa os comandos de descoberta de rede e gera `tarefa3/logs/<modo>-<timestamp>/descoberta_cni_flannel.md` com as saídas reais e destaques para a apostila:
+- `kubectl get ds,pods -n kube-system -l 'k8s-app in (flannel,kube-proxy)' -o wide`
+- `kubectl get cm kube-flannel-cfg -n kube-system -o yaml` (rede `10.244.0.0/16` e backend `vxlan` na porta `4789`)
+- `kubectl get nodes -o custom-columns=...` (sub-rede `/24` exclusiva por nó)
+- `talosctl get links` e `talosctl get routes` (interfaces `cni0`, `flannel.1`, `veth*` e tabela de rotas sem precisar de SSH)
+
+### 7.2. Instalar Traefik via Helm, aplicações e Ingress (`tarefa3/setup.sh`)
+
+```bash
+./tarefa3/setup.sh
+```
+
+O script [setup.sh](file:///home/erley/Documentos/pessoal/SD/tarefa3/setup.sh) é **idempotente** e executa:
+1. **Traefik via Helm:** instala a release `traefik` no namespace `traefik` com `service.spec.type=NodePort` nas portas **`30080`** (HTTP) e **`30443`** (HTTPS), aguarda o Pod ficar `Ready` e valida o `Service` e a `IngressClass` `traefik`.
+2. **Aplicações `ClusterIP` ([apps-clusterip.yaml](file:///home/erley/Documentos/pessoal/SD/tarefa3/apps-clusterip.yaml)):** implanta `app-web` (2 réplicas, HTML) e `app-api` (2 réplicas, JSON) com seus respectivos Services `ClusterIP` (`app-web-svc` e `app-api-svc`). Cada resposta utiliza a *Downward API* + mapa de IPs para exibir **Pod**, **Node Kubernetes** e **VM do VirtualBox**.
+3. **Rotas de Ingress ([apps-ingress.yaml](file:///home/erley/Documentos/pessoal/SD/tarefa3/apps-ingress.yaml)):** mapeia `/web` → `app-web-svc` e `/api` → `app-api-svc` pela `IngressClass` `traefik`, validando com `rollout status`, `get` e `describe`.
+
+Opções úteis:
+- `--force`: força `helm upgrade` e reaplicação dos YAMLs.
+- `--cleanup` / `--cleanup-all`: remove aplicações/Ingress (ou tudo incluindo a release Helm do Traefik).
+
+### 7.3. Demonstrar Load Balancing e roteamento por sufixo de IP (`tarefa3/start.sh`)
+
+```bash
+./tarefa3/start.sh
+```
+
+O script [start.sh](file:///home/erley/Documentos/pessoal/SD/tarefa3/start.sh) valida que Traefik, aplicações e Ingress estão prontos (chamando `setup.sh` automaticamente se faltar algo) e abre um **menu interativo em loop**:
+- Lista os sufixos de IP disponíveis no cenário ativo (`201–203` e `211–213` em `ha`; `101` em `single`).
+- Permite enviar requisições únicas ou em rajada para `/api` ou `/web`, testar todos os nós em sequência (comprovando o roteamento `kube-proxy` + Flannel VXLAN) e encerrar com `0`, `q` ou `Ctrl+C`.
+
+---
+
+## 8. Diagnóstico e Solução de Problemas
 
 Comandos rápidos para investigar qualquer anomalia no cluster:
 

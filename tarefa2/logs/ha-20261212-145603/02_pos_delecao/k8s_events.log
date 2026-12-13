@@ -1,0 +1,50 @@
+=== kubectl get events -n default --sort-by=.lastTimestamp ===
+LAST SEEN   TYPE      REASON                    OBJECT                              MESSAGE
+27m         Normal    Starting                  node/talos-z8f-e8j                  
+40m         Normal    Scheduled                 pod/postgres-db-654f6675b6-c89x5    Successfully assigned default/postgres-db-654f6675b6-c89x5 to talos-z8f-e8j
+40m         Normal    SuccessfulCreate          replicaset/postgres-db-654f6675b6   Created pod: postgres-db-654f6675b6-c89x5
+40m         Normal    Killing                   pod/postgres-db-654f6675b6-z8gzl    Stopping container postgres
+40m         Normal    Started                   pod/postgres-db-654f6675b6-c89x5    Container started
+40m         Normal    Created                   pod/postgres-db-654f6675b6-c89x5    Container created
+40m         Normal    Pulled                    pod/postgres-db-654f6675b6-c89x5    Container image "postgres:16-alpine" already present on machine and can be accessed by the pod
+32m         Normal    SuccessfulCreate          replicaset/postgres-db-654f6675b6   Created pod: postgres-db-654f6675b6-x4jwh
+32m         Normal    Killing                   pod/nginx-web-69798ccdb6-gfnsg      Stopping container nginx
+32m         Normal    Killing                   pod/nginx-web-69798ccdb6-m8l8f      Stopping container nginx
+32m         Normal    Killing                   pod/postgres-db-654f6675b6-c89x5    Stopping container postgres
+32m         Normal    SuccessfulCreate          replicaset/nginx-web-69798ccdb6     Created pod: nginx-web-69798ccdb6-n2rl2
+32m         Warning   Unhealthy                 pod/nginx-web-69798ccdb6-gfnsg      Readiness probe failed: Get "http://10.244.5.8:80/": dial tcp 10.244.5.8:80: connect: connection refused
+32m         Normal    SuccessfulCreate          replicaset/nginx-web-69798ccdb6     Created pod: nginx-web-69798ccdb6-d2bnm
+32m         Normal    Created                   pod/nginx-web-69798ccdb6-n2rl2      Container created
+32m         Normal    Pulled                    pod/nginx-web-69798ccdb6-n2rl2      Container image "nginx:alpine" already present on machine and can be accessed by the pod
+32m         Normal    Scheduled                 pod/nginx-web-69798ccdb6-n2rl2      Successfully assigned default/nginx-web-69798ccdb6-n2rl2 to talos-84o-cj6
+32m         Normal    Scheduled                 pod/nginx-web-69798ccdb6-d2bnm      Successfully assigned default/nginx-web-69798ccdb6-d2bnm to talos-xmr-vr2
+32m         Normal    Created                   pod/nginx-web-69798ccdb6-d2bnm      Container created
+32m         Normal    Pulled                    pod/nginx-web-69798ccdb6-d2bnm      Container image "nginx:alpine" already present on machine and can be accessed by the pod
+32m         Normal    Started                   pod/nginx-web-69798ccdb6-n2rl2      Container started
+32m         Normal    Started                   pod/nginx-web-69798ccdb6-d2bnm      Container started
+32m         Normal    NodeNotSchedulable        node/talos-z8f-e8j                  Node talos-z8f-e8j status is now: NodeNotSchedulable
+32m         Normal    NodeNotReady              node/talos-z8f-e8j                  Node talos-z8f-e8j status is now: NodeNotReady
+32m         Normal    Shutdown                  node/talos-z8f-e8j                  Shutdown manager detected shutdown event
+27m         Normal    Starting                  node/talos-z8f-e8j                  Starting kubelet.
+27m         Normal    NodeHasNoDiskPressure     node/talos-z8f-e8j                  Node talos-z8f-e8j status is now: NodeHasNoDiskPressure
+27m         Normal    NodeAllocatableEnforced   node/talos-z8f-e8j                  Updated Node Allocatable limit across pods
+27m         Normal    NodeNotSchedulable        node/talos-z8f-e8j                  Node talos-z8f-e8j status is now: NodeNotSchedulable
+27m         Normal    NodeNotReady              node/talos-z8f-e8j                  Node talos-z8f-e8j status is now: NodeNotReady
+27m         Normal    NodeHasSufficientPID      node/talos-z8f-e8j                  Node talos-z8f-e8j status is now: NodeHasSufficientPID
+27m         Normal    NodeHasSufficientMemory   node/talos-z8f-e8j                  Node talos-z8f-e8j status is now: NodeHasSufficientMemory
+27m         Warning   Rebooted                  node/talos-z8f-e8j                  Node talos-z8f-e8j has been rebooted, boot id: e4b72828-7681-4d47-abf1-3c3697009505
+27m         Normal    NodeReady                 node/talos-z8f-e8j                  Node talos-z8f-e8j status is now: NodeReady
+27m         Warning   FailedScheduling          pod/postgres-db-654f6675b6-x4jwh    0/6 nodes are available: 1 node(s) were unschedulable, 2 node(s) didn't match PersistentVolume's node affinity, 3 node(s) had untolerated taint(s). preemption: 0/6 nodes are available: 6 Preemption is not helpful for scheduling.
+27m         Normal    Scheduled                 pod/postgres-db-654f6675b6-x4jwh    Successfully assigned default/postgres-db-654f6675b6-x4jwh to talos-z8f-e8j
+27m         Warning   FailedCreatePodSandBox    pod/postgres-db-654f6675b6-x4jwh    Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "ad4ba1416d907c621e2974a3de3cb3224bbb4db086f18f6928e601f94a45259e": plugin type="flannel" failed (add): failed to load flannel 'subnet.env' file: open /run/flannel/subnet.env: no such file or directory. Check the flannel pod log for this node.
+27m         Warning   FailedScheduling          pod/postgres-db-654f6675b6-x4jwh    0/6 nodes are available: 2 node(s) didn't match PersistentVolume's node affinity, 4 node(s) had untolerated taint(s). preemption: 0/6 nodes are available: 6 Preemption is not helpful for scheduling.
+27m         Normal    NodeSchedulable           node/talos-z8f-e8j                  Node talos-z8f-e8j status is now: NodeSchedulable
+26m         Normal    Created                   pod/postgres-db-654f6675b6-x4jwh    Container created
+26m         Normal    Pulled                    pod/postgres-db-654f6675b6-x4jwh    Container image "postgres:16-alpine" already present on machine and can be accessed by the pod
+26m         Normal    Started                   pod/postgres-db-654f6675b6-x4jwh    Container started
+1s          Normal    SuccessfulCreate          replicaset/postgres-db-654f6675b6   Created pod: postgres-db-654f6675b6-wl6q5
+1s          Normal    Killing                   pod/postgres-db-654f6675b6-x4jwh    Stopping container postgres
+1s          Normal    Scheduled                 pod/postgres-db-654f6675b6-wl6q5    Successfully assigned default/postgres-db-654f6675b6-wl6q5 to talos-z8f-e8j
+0s          Normal    Pulled                    pod/postgres-db-654f6675b6-wl6q5    Container image "postgres:16-alpine" already present on machine and can be accessed by the pod
+0s          Normal    Created                   pod/postgres-db-654f6675b6-wl6q5    Container created
+0s          Normal    Started                   pod/postgres-db-654f6675b6-wl6q5    Container started

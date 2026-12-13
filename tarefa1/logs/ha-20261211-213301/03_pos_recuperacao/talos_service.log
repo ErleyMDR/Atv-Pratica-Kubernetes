@@ -1,0 +1,37 @@
+=== talosctl service (192.168.56.211) — 2026-12-11T21:39:33-03:00 ===
+NODE             SERVICE      STATE     HEALTH   LAST CHANGE   LAST EVENT
+192.168.56.211   apid         Running   OK       3s ago        Health check successful
+192.168.56.211   auditd       Running   OK       7s ago        Health check successful
+192.168.56.211   containerd   Running   OK       7s ago        Health check successful
+192.168.56.211   cri          Running   OK       3s ago        Health check successful
+192.168.56.211   dashboard    Running   ?        -2s ago       Process Process(["/sbin/dashboard"]) started with PID 244
+192.168.56.211   kubelet      Running   OK       1s ago        Health check successful
+192.168.56.211   machined     Running   OK       7s ago        Health check successful
+192.168.56.211   sandboxd     Running   OK       7s ago        Health check successful
+192.168.56.211   syslogd      Running   OK       6s ago        Health check successful
+192.168.56.211   udevd        Running   OK       -2s ago       Health check successful
+
+=== talosctl service kubelet ===
+NODE     192.168.56.211
+ID       kubelet
+STATE    Running
+HEALTH   OK
+EVENTS   [Running]: Health check successful (1s ago)
+         [Running]: Started task kubelet (PID 55) for container kubelet (3s ago)
+         [Preparing]: Creating service runner (3s ago)
+         [Preparing]: Running pre state (3s ago)
+         [Waiting]: Waiting for service "cri" to be "up" (3s ago)
+         [Waiting]: Waiting for volumes /var/lib, KUBELET, LOG, /var/log/audit, /var/log/containers, /var/log/pods, /var/lib/kubelet/seccomp, /var/lib/kubelet/seccomp/profiles, /var/log/audit/kube, /var/mnt to be mounted, service "cri" to be "up", time sync, network (-2s ago)
+         [Starting]: Starting service (-2s ago)
+
+=== talosctl service cri ===
+NODE     192.168.56.211
+ID       cri
+STATE    Running
+HEALTH   OK
+EVENTS   [Running]: Health check successful (3s ago)
+         [Running]: Process Process(["/bin/containerd" "--address" "/run/containerd/containerd.sock" "--config" "/etc/cri/containerd.toml"]) started with PID 337 (-2s ago)
+         [Preparing]: Creating service runner (-2s ago)
+         [Preparing]: Running pre state (-2s ago)
+         [Waiting]: Waiting for volumes /var/lib, /var/lib/cni, CRI, /var/run, /var/run/lock, /opt to be mounted, service "sandboxd" to be "up", network, /etc files ["machine-id" "cri/conf.d/cri.toml" "cri/conf.d/base-spec.json"] to be ready, unattended install (-2s ago)
+         [Starting]: Starting service (-2s ago)

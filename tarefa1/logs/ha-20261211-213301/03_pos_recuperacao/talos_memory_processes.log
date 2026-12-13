@@ -1,0 +1,22 @@
+=== talosctl memory (192.168.56.211) — 2026-12-11T21:39:34-03:00 ===
+NODE             TOTAL   USED   FREE   SHARED   BUFFERS   CACHE   AVAILABLE
+192.168.56.211   925     264    214    106      0         445     443
+
+=== talosctl processes --sort rss (top 20) ===
+NODE             PID   STATE   THREADS   CPU-TIME   VIRTMEM   RESMEM   LABEL                                   COMMAND
+192.168.56.211   1     S       9         0.87       1.5 GB    124 MB   system_u:system_r:init_t:s0             /sbin/init
+192.168.56.211   244   S       6         0.16       1.4 GB    84 MB    system_u:system_r:dashboard_t:s0        /sbin/dashboard
+192.168.56.211   396   S       8         0.28       1.9 GB    76 MB    system_u:system_r:kubelet_t:s0          /usr/local/bin/kubelet --bootstrap-kubeconfig=/etc/kubernetes/bootstrap-kubeconfig --cert-dir=/var/lib/kubelet/pki --config=/etc/kubernetes/kubelet.yaml --hostname-override=talos-84o-cj6 --kubeconfig=/etc/kubernetes/kubeconfig-kubelet --node-ip=192.168.56.211
+192.168.56.211   293   S       6         0.07       1.4 GB    74 MB    system_u:system_r:apid_t:s0             /apid
+192.168.56.211   87    S       5         0.02       1.5 GB    70 MB    system_u:system_r:sandboxd_t:s0         /sbin/sandboxd
+192.168.56.211   337   S       11        0.19       1.3 GB    53 MB    system_u:system_r:pod_containerd_t:s0   /bin/containerd --address /run/containerd/containerd.sock --config /etc/cri/containerd.toml
+192.168.56.211   546   S       4         0.07       1.4 GB    44 MB    system_u:system_r:pod_t:s0              /usr/local/bin/kube-proxy --config=/var/lib/kube-proxy/config.conf --hostname-override=talos-84o-cj6
+192.168.56.211   752   S       4         0.06       1.3 GB    42 MB    system_u:system_r:pod_t:s0              /opt/bin/flanneld --ip-masq --kube-subnet-mgr --iface-can-reach=192.168.56.1
+192.168.56.211   90    S       6         0.08       1.3 GB    38 MB    system_u:system_r:sys_containerd_t:s0   /bin/containerd --address /system/run/containerd/containerd.sock --state /system/run/containerd --root /system/var/lib/containerd
+192.168.56.211   469   S       13        0.07       1.3 GB    12 MB    system_u:system_r:pod_containerd_t:s0   /usr/bin/containerd-shim-runc-v2 -namespace k8s.io -id b0718051701e9c30dc6aa6f1502a948966fa563348d043bd311d5ca7aa38bc3c -address /run/containerd/containerd.sock
+192.168.56.211   451   S       10        0.00       1.3 GB    12 MB    system_u:system_r:pod_containerd_t:s0   /usr/bin/containerd-shim-runc-v2 -namespace k8s.io -id 5ea23cedb351b9c89edcd82aa9a0343d35ade436a5a849c5e5aa8a43382136bc -address /run/containerd/containerd.sock
+192.168.56.211   268   S       10        0.05       1.3 GB    12 MB    system_u:system_r:sys_containerd_t:s0   /usr/bin/containerd-shim-runc-v2 -namespace system -id apid -address /system/run/containerd/containerd.sock
+192.168.56.211   372   S       10        0.02       1.3 GB    10 MB    system_u:system_r:pod_containerd_t:s0   /usr/bin/containerd-shim-runc-v2 -namespace system -id kubelet -address /run/containerd/containerd.sock
+192.168.56.211   101   S       1         0.06       27 MB     6.8 MB   system_u:system_r:udev_t:s0             /sbin/systemd-udevd --resolve-names=never
+192.168.56.211   512   S       1         0.02       1.1 MB    729 kB   system_u:system_r:pod_t:s0              /pause
+192.168.56.211   500   S       1         0.00       1.1 MB    729 kB   system_u:system_r:pod_t:s0              /pause

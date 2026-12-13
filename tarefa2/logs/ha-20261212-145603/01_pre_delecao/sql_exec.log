@@ -1,0 +1,19 @@
+=== 01_create_tables.sql (2026-12-12T14:56:03-03:00) ===
+NOTICE:  relation "cadeira" already exists, skipping
+NOTICE:  relation "trabalho" already exists, skipping
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+NOTICE:  relation "tarefa" already exists, skipping
+
+=== 02_insert_into_tables.sql (2026-12-12T14:56:04-03:00) ===
+INSERT 0 0
+INSERT 0 0
+INSERT 0 0
+
+=== 03_alter_table_trabalho.sql (2026-12-12T14:56:04-03:00) ===
+NOTICE:  column "data_entrega" of relation "trabalho" already exists, skipping
+ALTER TABLE
+UPDATE 0
+ALTER TABLE
+

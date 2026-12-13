@@ -1,0 +1,73 @@
+=== kubectl get nodes -o wide — 2026-12-11T21:39:10-03:00 ===
+NAME            STATUS     ROLES           AGE     VERSION   INTERNAL-IP      EXTERNAL-IP   OS-IMAGE          KERNEL-VERSION          CONTAINER-RUNTIME
+talos-84o-cj6   NotReady   <none>          3h20m   v1.37.1   192.168.56.211   <none>        Talos (v1.14.5)   6.18.58-talos (amd64)   containerd://2.3.7
+talos-deq-4wg   Ready      control-plane   3h21m   v1.37.1   192.168.56.201   <none>        Talos (v1.14.5)   6.18.58-talos (amd64)   containerd://2.3.7
+talos-o1w-ftw   Ready      control-plane   3h20m   v1.37.1   192.168.56.202   <none>        Talos (v1.14.5)   6.18.58-talos (amd64)   containerd://2.3.7
+talos-xa3-5if   Ready      control-plane   3h21m   v1.37.1   192.168.56.203   <none>        Talos (v1.14.5)   6.18.58-talos (amd64)   containerd://2.3.7
+talos-xmr-vr2   Ready      <none>          3h21m   v1.37.1   192.168.56.212   <none>        Talos (v1.14.5)   6.18.58-talos (amd64)   containerd://2.3.7
+talos-z8f-e8j   Ready      <none>          3h20m   v1.37.1   192.168.56.213   <none>        Talos (v1.14.5)   6.18.58-talos (amd64)   containerd://2.3.7
+
+=== kubectl get deployment,replicaset,pods -n default -l app=nginx-web -o wide ===
+NAME                        READY   UP-TO-DATE   AVAILABLE   AGE    CONTAINERS   IMAGES         SELECTOR
+deployment.apps/nginx-web   3/3     3            3           161m   nginx        nginx:alpine   app=nginx-web
+
+NAME                                   DESIRED   CURRENT   READY   AGE     CONTAINERS   IMAGES         SELECTOR
+replicaset.apps/nginx-web-69798ccdb6   3         3         3       8m29s   nginx        nginx:alpine   app=nginx-web,pod-template-hash=69798ccdb6
+replicaset.apps/nginx-web-764b8f8574   0         0         0       161m    nginx        nginx:alpine   app=nginx-web,pod-template-hash=764b8f8574
+
+NAME                             READY   STATUS        RESTARTS   AGE     IP            NODE            NOMINATED NODE   READINESS GATES
+pod/nginx-web-69798ccdb6-5djh6   1/1     Terminating   0          8m29s   10.244.4.9    talos-84o-cj6   <none>           <none>
+pod/nginx-web-69798ccdb6-gfnsg   1/1     Running       0          10s     10.244.5.7    talos-z8f-e8j   <none>           <none>
+pod/nginx-web-69798ccdb6-m8l8f   1/1     Running       0          8m29s   10.244.5.5    talos-z8f-e8j   <none>           <none>
+pod/nginx-web-69798ccdb6-t27b4   1/1     Running       0          6m9s    10.244.1.22   talos-xmr-vr2   <none>           <none>
+
+=== kubectl describe deployment nginx-web -n default ===
+Name:                   nginx-web
+Namespace:              default
+CreationTimestamp:      Fri, 11 Dec 2026 18:57:36 -0300
+Labels:                 app=nginx-web
+                        tarefa=1
+Annotations:            deployment.kubernetes.io/revision: 2
+Selector:               app=nginx-web
+Replicas:               3 desired | 3 updated | 3 total | 3 available | 0 unavailable
+StrategyType:           RollingUpdate
+MinReadySeconds:        0
+RollingUpdateStrategy:  25% max unavailable, 25% max surge
+Pod Template:
+  Labels:  app=nginx-web
+  Containers:
+   nginx:
+    Image:      nginx:alpine
+    Port:       80/TCP (http)
+    Host Port:  0/TCP (http)
+    Limits:
+      cpu:     200m
+      memory:  128Mi
+    Requests:
+      cpu:                      50m
+      memory:                   32Mi
+    Liveness:                   http-get http://:http/ delay=5s timeout=1s period=10s successThreshold=1 failureThreshold=3
+    Readiness:                  http-get http://:http/ delay=2s timeout=1s period=5s successThreshold=1 failureThreshold=3
+    Environment:                <none>
+    Mounts:                     <none>
+  Volumes:                      <none>
+  Topology Spread Constraints:  kubernetes.io/hostname:ScheduleAnyway when max skew 1 is exceeded for selector app=nginx-web
+  Node-Selectors:               <none>
+  Tolerations:                  <none>
+Conditions:
+  Type           Status  Reason
+  ----           ------  ------
+  Progressing    True    NewReplicaSetAvailable
+  Available      True    MinimumReplicasAvailable
+OldReplicaSets:  nginx-web-764b8f8574 (0/0 replicas created)
+NewReplicaSet:   nginx-web-69798ccdb6 (3/3 replicas created)
+Events:
+  Type    Reason             Age    From                   Message
+  ----    ------             ----   ----                   -------
+  Normal  ScalingReplicaSet  8m30s  deployment-controller  Scaled down replica set nginx-web-764b8f8574 from 3 to 1
+  Normal  ScalingReplicaSet  8m29s  deployment-controller  Scaled up replica set nginx-web-69798ccdb6 from 0 to 1
+  Normal  ScalingReplicaSet  8m29s  deployment-controller  Scaled up replica set nginx-web-69798ccdb6 from 1 to 2
+  Normal  ScalingReplicaSet  8m29s  deployment-controller  Scaled up replica set nginx-web-764b8f8574 from 1 to 2
+  Normal  ScalingReplicaSet  8m23s  deployment-controller  Scaled down replica set nginx-web-764b8f8574 from 2 to 1
+  Normal  ScalingReplicaSet  8m23s  deployment-controller  Scaled up replica set nginx-web-69798ccdb6 from 2 to 3
+  Normal  ScalingReplicaSet  8m21s  deployment-controller  Scaled down replica set nginx-web-764b8f8574 from 1 to 0

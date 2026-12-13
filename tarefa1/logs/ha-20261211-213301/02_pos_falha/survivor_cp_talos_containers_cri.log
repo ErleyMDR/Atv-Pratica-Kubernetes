@@ -1,0 +1,15 @@
+=== talosctl containers --namespace cri (192.168.56.201) — 2026-12-11T21:39:10-03:00 ===
+NODE             NAMESPACE   ID                                                                                          IMAGE                                             PID   STATUS
+192.168.56.201   k8s.io      kube-system/kube-apiserver-talos-deq-4wg                                                    registry.k8s.io/pause:3.10.2                      282   SANDBOX_READY
+192.168.56.201   k8s.io      └─ kube-system/kube-apiserver-talos-deq-4wg:kube-apiserver:9fee2f8d78a1                     registry.k8s.io/kube-apiserver:v1.37.1            357   CONTAINER_RUNNING
+192.168.56.201   k8s.io      kube-system/kube-controller-manager-talos-deq-4wg                                           registry.k8s.io/pause:3.10.2                      249   SANDBOX_READY
+192.168.56.201   k8s.io      └─ kube-system/kube-controller-manager-talos-deq-4wg:kube-controller-manager:e02f55c6c3e0   registry.k8s.io/kube-controller-manager:v1.37.1   452   CONTAINER_RUNNING
+192.168.56.201   k8s.io      └─ kube-system/kube-controller-manager-talos-deq-4wg:kube-controller-manager:ff7561a9381f   registry.k8s.io/kube-controller-manager:v1.37.1   0     CONTAINER_EXITED
+192.168.56.201   k8s.io      kube-system/kube-flannel-jc9tj                                                              registry.k8s.io/pause:3.10.2                      554   SANDBOX_READY
+192.168.56.201   k8s.io      └─ kube-system/kube-flannel-jc9tj:install-config:c62f8b5a1880                               ghcr.io/siderolabs/flannel:0.28.9                 0     CONTAINER_EXITED
+192.168.56.201   k8s.io      └─ kube-system/kube-flannel-jc9tj:kube-flannel:902e3438fe11                                 ghcr.io/siderolabs/flannel:0.28.9                 815   CONTAINER_RUNNING
+192.168.56.201   k8s.io      kube-system/kube-proxy-45fdt                                                                registry.k8s.io/pause:3.10.2                      551   SANDBOX_READY
+192.168.56.201   k8s.io      └─ kube-system/kube-proxy-45fdt:kube-proxy:553335d21e85                                     registry.k8s.io/kube-proxy:v1.37.1                588   CONTAINER_RUNNING
+192.168.56.201   k8s.io      kube-system/kube-scheduler-talos-deq-4wg                                                    registry.k8s.io/pause:3.10.2                      269   SANDBOX_READY
+192.168.56.201   k8s.io      └─ kube-system/kube-scheduler-talos-deq-4wg:kube-scheduler:4d4977882c86                     registry.k8s.io/kube-scheduler:v1.37.1            450   CONTAINER_RUNNING
+192.168.56.201   k8s.io      └─ kube-system/kube-scheduler-talos-deq-4wg:kube-scheduler:edef88279d57                     registry.k8s.io/kube-scheduler:v1.37.1            0     CONTAINER_EXITED

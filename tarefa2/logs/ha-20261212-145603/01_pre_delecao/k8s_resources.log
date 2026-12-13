@@ -1,0 +1,70 @@
+=== kubectl get storageclass,pvc,pv,deployment,pods -o wide — 2026-12-12T14:56:05-03:00 ===
+NAME                   PROVISIONER             RECLAIMPOLICY   VOLUMEBINDINGMODE      ALLOWVOLUMEEXPANSION   AGE
+local-path (default)   rancher.io/local-path   Delete          WaitForFirstConsumer   false                  16h
+
+NAME                                 STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE     VOLUMEMODE
+persistentvolumeclaim/postgres-pvc   Bound    pvc-f4aebb92-04a4-45e4-9766-ff98dff73caf   1Gi        RWO            local-path     <unset>                 3h24m   Filesystem
+
+NAME                                                        CAPACITY   ACCESS MODES   RECLAIM POLICY   STATUS   CLAIM                  STORAGECLASS   VOLUMEATTRIBUTESCLASS   REASON   AGE    VOLUMEMODE
+persistentvolume/pvc-f4aebb92-04a4-45e4-9766-ff98dff73caf   1Gi        RWO            Delete           Bound    default/postgres-pvc   local-path     <unset>                          178m   Filesystem
+
+NAME                          READY   UP-TO-DATE   AVAILABLE   AGE     CONTAINERS   IMAGES               SELECTOR
+deployment.apps/nginx-web     3/3     3            3           19h     nginx        nginx:alpine         app=nginx-web
+deployment.apps/postgres-db   1/1     1            1           3h24m   postgres     postgres:16-alpine   app=postgres-db
+
+NAME                               READY   STATUS    RESTARTS      AGE   IP            NODE            NOMINATED NODE   READINESS GATES
+pod/nginx-web-69798ccdb6-d2bnm     1/1     Running   0             32m   10.244.1.25   talos-xmr-vr2   <none>           <none>
+pod/nginx-web-69798ccdb6-n2rl2     1/1     Running   0             32m   10.244.4.15   talos-84o-cj6   <none>           <none>
+pod/nginx-web-69798ccdb6-t27b4     1/1     Running   1 (13h ago)   17h   10.244.1.24   talos-xmr-vr2   <none>           <none>
+pod/postgres-db-654f6675b6-x4jwh   1/1     Running   0             32m   10.244.5.15   talos-z8f-e8j   <none>           <none>
+
+=== kubectl describe pvc postgres-pvc ===
+Name:          postgres-pvc
+Namespace:     default
+StorageClass:  local-path
+Status:        Bound
+Volume:        pvc-f4aebb92-04a4-45e4-9766-ff98dff73caf
+Labels:        <none>
+Annotations:   pv.kubernetes.io/bind-completed: yes
+               pv.kubernetes.io/bound-by-controller: yes
+               volume.beta.kubernetes.io/storage-provisioner: rancher.io/local-path
+               volume.kubernetes.io/selected-node: talos-z8f-e8j
+               volume.kubernetes.io/storage-provisioner: rancher.io/local-path
+Finalizers:    [kubernetes.io/pvc-protection]
+Capacity:      1Gi
+Access Modes:  RWO
+VolumeMode:    Filesystem
+Used By:       postgres-db-654f6675b6-x4jwh
+Conditions:
+  Type     Status  LastProbeTime                     LastTransitionTime                Reason        Message
+  ----     ------  -----------------                 ------------------                ------        -------
+  Unused   False   Mon, 01 Jan 0001 00:00:00 +0000   Sat, 12 Dec 2026 12:03:03 -0300   PodUsingPVC   A pod is currently referencing this PVC
+Events:    <none>
+
+=== kubectl describe pv pvc-f4aebb92-04a4-45e4-9766-ff98dff73caf ===
+Name:              pvc-f4aebb92-04a4-45e4-9766-ff98dff73caf
+Labels:            <none>
+Annotations:       local.path.provisioner/selected-node: talos-z8f-e8j
+                   pv.kubernetes.io/provisioned-by: rancher.io/local-path
+Finalizers:        [kubernetes.io/pv-protection]
+StorageClass:      local-path
+Status:            Bound
+Claim:             default/postgres-pvc
+Reclaim Policy:    Delete
+Access Modes:      RWO
+VolumeMode:        Filesystem
+Capacity:          1Gi
+Node Affinity:     
+  Required Terms:  
+    Term 0:        kubernetes.io/hostname in [talos-z8f-e8j]
+Message:           
+Source:
+    Type:          HostPath (bare host directory volume)
+    Path:          /var/local-path-provisioner/pvc-f4aebb92-04a4-45e4-9766-ff98dff73caf_default_postgres-pvc
+    HostPathType:  DirectoryOrCreate
+Events:            <none>
+
+=== Variáveis injetadas no Pod (ConfigMap + Secret) ===
+PGDATA=/var/lib/postgresql/data/pgdata
+POSTGRES_DB=sd_pratica
+POSTGRES_USER=postgres

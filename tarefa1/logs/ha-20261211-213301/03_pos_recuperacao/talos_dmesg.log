@@ -1,0 +1,1055 @@
+=== talosctl dmesg (192.168.56.211) — 2026-12-11T21:39:34-03:00 ===
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.316170708Z]: Linux version 6.18.58-talos (root@buildkitsandbox) (clang version 22.1.8, LLD 22.1.8) #1 SMP PREEMPT_DYNAMIC Fri Oct 23 16:03:47 UTC 2026
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316176116Z]: Command line: talos.platform=metal console=tty0 slab_nomerge pti=on consoleblank=0 printk.devkmsg=on selinux=1 module.sig_enforce=1 proc_mem.force_override=never
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316191943Z]: BIOS-provided physical RAM map:
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316194004Z]: BIOS-e820: [mem 0x0000000000000000-0x000000000009ffff] usable
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316199598Z]: BIOS-e820: [mem 0x0000000000100000-0x000000003dea2fff] usable
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316201551Z]: BIOS-e820: [mem 0x000000003dea3000-0x000000003dfb6fff] reserved
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316206819Z]: BIOS-e820: [mem 0x000000003dfb7000-0x000000003eaecfff] usable
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316208804Z]: BIOS-e820: [mem 0x000000003eaed000-0x000000003ed6cfff] reserved
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316213117Z]: BIOS-e820: [mem 0x000000003ed6d000-0x000000003ed7efff] ACPI data
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316215014Z]: BIOS-e820: [mem 0x000000003ed7f000-0x000000003edfefff] ACPI NVS
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.31621962Z]: BIOS-e820: [mem 0x000000003edff000-0x000000003f134fff] usable
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316221636Z]: BIOS-e820: [mem 0x000000003f135000-0x000000003f138fff] reserved
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316225772Z]: BIOS-e820: [mem 0x000000003f139000-0x000000003f13afff] ACPI NVS
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316227728Z]: BIOS-e820: [mem 0x000000003f13b000-0x000000003f16dfff] usable
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316231745Z]: BIOS-e820: [mem 0x000000003f16e000-0x000000003ffeffff] reserved
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316233762Z]: BIOS-e820: [mem 0x00000000ffc00000-0x00000000ffffffff] reserved
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316237972Z]: NX (Execute Disable) protection: active
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316240182Z]: APIC: Static calls initialized
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316244793Z]: efi: EFI v2.7 by EDK II
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316248369Z]: efi: ACPI=0x3ed7e000 ACPI 2.0=0x3ed7e014 SMBIOS=0x3edfd000 RNG=0x3ed75f18 INITRD=0x3d41de18 
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.316252978Z]: random: crng init done
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316254984Z]: efi: Remove mem116: MMIO range=[0xffc00000-0xffffffff] (4MB) from e820 map
+192.168.56.211: kern:   debug: [2026-12-12T00:39:18.316260635Z]: e820: remove [mem 0xffc00000-0xffffffff] reserved
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.31626249Z]: SMBIOS 2.5 present.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316266801Z]: DMI: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316268704Z]: DMI: Memory slots populated: 0/0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316273828Z]: Hypervisor detected: KVM
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316275741Z]: last_pfn = 0x3f16e max_arch_pfn = 0x400000000
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.3162801Z]: kvm-clock: Using msrs 4b564d01 and 4b564d00
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316283026Z]: kvm-clock: using sched offset of 6488594659 cycles
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316289298Z]: clocksource: kvm-clock: mask: 0xffffffffffffffff max_cycles: 0x1cd42e4dffb, max_idle_ns: 881590591483 ns
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316295234Z]: tsc: Detected 2918.398 MHz processor
+192.168.56.211: kern:   debug: [2026-12-12T00:39:18.316785252Z]: e820: update [mem 0x00000000-0x00000fff] usable ==> reserved
+192.168.56.211: kern:   debug: [2026-12-12T00:39:18.316789309Z]: e820: remove [mem 0x000a0000-0x000fffff] usable
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316798668Z]: last_pfn = 0x3f16e max_arch_pfn = 0x400000000
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.31684764Z]: MTRR map: 5 entries (3 fixed + 2 variable; max 35), built from 16 variable MTRRs
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316854816Z]: x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316972772Z]: found SMP MP-table at [mem 0x0009fff0-0x0009ffff]
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.316994954Z]: Kernel/User page tables isolation: force enabled on command line.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317154799Z]: Secure boot disabled
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317160122Z]: RAMDISK: [mem 0x28530000-0x2e141fff]
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317165045Z]: ACPI: Early table checksum verification disabled
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317172283Z]: ACPI: RSDP 0x000000003ED7E014 000024 (v02 VBOX  )
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.31717816Z]: ACPI: XSDT 0x000000003ED7D0E8 000044 (v01 VBOX   VBOXFACP 00000001      01000013)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317187437Z]: ACPI: FACP 0x000000003ED79000 0000F4 (v04 VBOX   VBOXFACP 00000001 ASL  00000061)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317194451Z]: ACPI: DSDT 0x000000003ED7A000 002353 (v02 VBOX   VBOXBIOS 00000002 VBOX 0002AC8D)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.31720163Z]: ACPI: FACS 0x000000003EDFE000 000040
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.31720546Z]: ACPI: APIC 0x000000003ED78000 000054 (v02 VBOX   VBOXAPIC 00000001 ASL  00000061)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317212813Z]: ACPI: SSDT 0x000000003ED77000 000038 (v01 VBOX   VBOXCPUT 00000002 VBOX 0002AC8D)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317218825Z]: ACPI: BGRT 0x000000003ED76000 000038 (v01 INTEL  EDK2     00000002      01000013)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317224213Z]: ACPI: Reserving FACP table memory at [mem 0x3ed79000-0x3ed790f3]
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317227185Z]: ACPI: Reserving DSDT table memory at [mem 0x3ed7a000-0x3ed7c352]
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317232443Z]: ACPI: Reserving FACS table memory at [mem 0x3edfe000-0x3edfe03f]
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317234392Z]: ACPI: Reserving APIC table memory at [mem 0x3ed78000-0x3ed78053]
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317239629Z]: ACPI: Reserving SSDT table memory at [mem 0x3ed77000-0x3ed77037]
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.31724166Z]: ACPI: Reserving BGRT table memory at [mem 0x3ed76000-0x3ed76037]
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317383926Z]: No NUMA configuration found
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317386056Z]: Faking a node at [mem 0x0000000000000000-0x000000003f16dfff]
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.31739595Z]: NODE_DATA(0) allocated [mem 0x3f0ad540-0x3f0d7fff]
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317539891Z]: Zone ranges:
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317545229Z]:   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317548165Z]:   DMA32    [mem 0x0000000001000000-0x000000003f16dfff]
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317553537Z]:   Normal   empty
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317556491Z]:   Device   empty
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.31756181Z]: Movable zone start for each node
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317564673Z]: Early memory node ranges
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317570998Z]:   node   0: [mem 0x0000000000001000-0x000000000009ffff]
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317573947Z]:   node   0: [mem 0x0000000000100000-0x000000003dea2fff]
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317578807Z]:   node   0: [mem 0x000000003dfb7000-0x000000003eaecfff]
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317581719Z]:   node   0: [mem 0x000000003edff000-0x000000003f134fff]
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317585898Z]:   node   0: [mem 0x000000003f13b000-0x000000003f16dfff]
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317588866Z]: Initmem setup node 0 [mem 0x0000000000001000-0x000000003f16dfff]
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317598246Z]: On node 0, zone DMA: 1 pages in unavailable ranges
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.317615146Z]: On node 0, zone DMA: 96 pages in unavailable ranges
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.318685415Z]: On node 0, zone DMA32: 276 pages in unavailable ranges
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.318696325Z]: On node 0, zone DMA32: 786 pages in unavailable ranges
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.318700445Z]: On node 0, zone DMA32: 6 pages in unavailable ranges
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.318721331Z]: On node 0, zone DMA32: 3730 pages in unavailable ranges
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.318975468Z]: ACPI: PM-Timer IO Port: 0xb008
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.31901642Z]: IOAPIC[0]: apic_id 1, version 32, address 0xfec00000, GSI 0-23
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.319023776Z]: ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.319026764Z]: ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 low level)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.31903524Z]: ACPI: Using ACPI (MADT) for SMP configuration information
+192.168.56.211: kern:   debug: [2026-12-12T00:39:18.319045162Z]: e820: update [mem 0x3d3dc000-0x3d3fcfff] usable ==> reserved
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.31905837Z]: CPU topo: Max. logical packages:   1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.319060296Z]: CPU topo: Max. logical dies:       1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.319065356Z]: CPU topo: Max. dies per package:   1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.319069228Z]: CPU topo: Max. threads per core:   1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.319074433Z]: CPU topo: Num. cores per package:     1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.319076675Z]: CPU topo: Num. threads per package:   1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.319080871Z]: CPU topo: Allowing 1 present CPUs plus 0 hotplug CPUs
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.319099898Z]: [mem 0x3fff0000-0xffffffff] available for PCI devices
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.319105067Z]: Booting paravirtualized kernel on KVM
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.319108106Z]: clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645519600211568 ns
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.327370504Z]: setup_percpu: NR_CPUS:8192 nr_cpumask_bits:1 nr_cpu_ids:1 nr_node_ids:1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.3275276Z]: percpu: Embedded 82 pages/cpu s212992 r8192 d114688 u2097152
+192.168.56.211: kern:   debug: [2026-12-12T00:39:18.327536083Z]: pcpu-alloc: s212992 r8192 d114688 u2097152 alloc=1*2097152
+192.168.56.211: kern:   debug: [2026-12-12T00:39:18.327539049Z]: pcpu-alloc: [0] 0 
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.3275636Z]: Kernel command line: talos.platform=metal console=tty0 slab_nomerge pti=on consoleblank=0 printk.devkmsg=on selinux=1 module.sig_enforce=1 proc_mem.force_override=never
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.327654796Z]: Unknown kernel command line parameters "selinux=1", will be passed to user space.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.327669337Z]: printk: log buffer data + meta data: 262144 + 917504 = 1179648 bytes
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.327738493Z]: Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.32779287Z]: Inode-cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.327834857Z]: Fallback order for Node 0: 0 
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.327840084Z]: Built 1 zonelists, mobility grouping on.  Total pages: 257249
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.327843032Z]: Policy zone: DMA32
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.327998239Z]: mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.331046215Z]: SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.331664426Z]: allocated 2097152 bytes of page_ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.331715363Z]: Kernel/User page tables isolation: enabled
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.332050303Z]: ftrace: allocating 74840 entries in 293 pages
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.332054274Z]: ftrace: allocated 293 pages with 4 groups
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.333701688Z]: Dynamic Preempt: none
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.33432966Z]: rcu: Preemptible hierarchical RCU implementation.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.334335568Z]: rcu: 	RCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=1.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.334338863Z]: 	Trampoline variant of Tasks RCU enabled.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.334345012Z]: 	Rude variant of Tasks RCU enabled.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.334347047Z]: 	Tracing variant of Tasks RCU enabled.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.334352235Z]: rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.334354247Z]: rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.334364702Z]: RCU Tasks: Setting shift to 0 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=1.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.334367833Z]: RCU Tasks Rude: Setting shift to 0 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=1.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.334373282Z]: RCU Tasks Trace: Setting shift to 0 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=1.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.339248268Z]: NR_IRQS: 524544, nr_irqs: 256, preallocated irqs: 16
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.339441614Z]: rcu: srcu_init: Setting srcu_struct sizes based on contention.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.339485657Z]: clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.339626039Z]: kfence: initialized - using 2097152 bytes for 255 objects at 0x(____ptrval____)-0x(____ptrval____)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.339660069Z]: Console: colour dummy device 80x25
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.339666274Z]: printk: legacy console [tty0] enabled
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.339773232Z]: ACPI: Core revision 20250807
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.339851484Z]: APIC: Switch to symmetric I/O mode setup
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.340064269Z]: x2apic enabled
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.340314456Z]: APIC: Switched APIC routing to: physical x2apic
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.341282375Z]: ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.34130669Z]: clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x2a1126e309d, max_idle_ns: 440795258009 ns
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.341313843Z]: Calibrating delay loop (skipped) preset value.. 5836.79 BogoMIPS (lpj=11673592)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.341449205Z]: Last level iTLB entries: 4KB 0, 2MB 0, 4MB 0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.341453194Z]: Last level dTLB entries: 4KB 0, 2MB 0, 4MB 0, 1GB 0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.341462607Z]: process: using mwait in idle threads
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.341468605Z]: mitigations: Enabled attack vectors: user_kernel, user_user, guest_host, guest_guest, SMT mitigations: auto
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.341477292Z]: Speculative Store Bypass: Vulnerable
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.341481188Z]: Spectre V2 : Mitigation: Retpolines
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.341487325Z]: ITS: Mitigation: Aligned branch/return thunks
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.34149027Z]: Register File Data Sampling: Mitigation: Clear Register File
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.34149558Z]: Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.341499678Z]: Spectre V2 : Spectre v2 / SpectreRSB: Filling RSB on context switch and VMEXIT
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.341506082Z]: active return thunk: its_return_thunk
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.341513063Z]: Spectre V2 : Spectre BHI mitigation: SW BHB clearing on syscall and VM exit
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.341530474Z]: x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.341534534Z]: x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.341540776Z]: x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.341543697Z]: x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.3415499Z]: x86/fpu: Enabled xstate features 0x7, context size is 832 bytes, using 'standard' format.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.371423875Z]: Freeing SMP alternatives memory: 76K
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.37144022Z]: pid_max: default: 32768 minimum: 301
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.371482141Z]: LSM: initializing lsm=lockdown,capability,yama,selinux,safesetid,bpf,landlock
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.371519463Z]: Yama: becoming mindful.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.371526744Z]: SELinux:  Initializing.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.371777824Z]: LSM support for eBPF active
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.37179671Z]: landlock: Up and running.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.37181896Z]: Mount-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.371824981Z]: Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.480849291Z]: smpboot: CPU0: 13th Gen Intel(R) Core(TM) i7-13620H (family: 0x6, model: 0xba, stepping: 0x2)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.481090473Z]: Performance Events: unsupported CPU family 6 model 186 no PMU driver, software events only.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.481116867Z]: signal: max sigframe size: 1776
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.48114779Z]: rcu: Hierarchical SRCU implementation.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.481154102Z]: rcu: 	Max phase no-delay instances is 1000.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.481417081Z]: smp: Bringing up secondary CPUs ...
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.481421354Z]: smp: Brought up 1 node, 1 CPU
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.481423364Z]: smpboot: Total of 1 processors activated (5836.79 BogoMIPS)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.48142777Z]: Memory: 809764K/1028996K available (27950K kernel code, 4838K rwdata, 16556K rodata, 5220K init, 4212K bss, 210548K reserved, 0K cma-reserved)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.481429816Z]: devtmpfs: initialized
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.48143445Z]: x86/mm: Memory block size: 128MB
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.481436478Z]: ACPI: PM: Registering ACPI NVS region [mem 0x3ed7f000-0x3edfefff] (524288 bytes)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.48144092Z]: ACPI: PM: Registering ACPI NVS region [mem 0x3f139000-0x3f13afff] (8192 bytes)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.481442981Z]: posixtimers hash table entries: 512 (order: 1, 8192 bytes, linear)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.481447499Z]: futex hash table entries: 256 (16384 bytes on 1 NUMA nodes, total 16 KiB, linear).
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.481449488Z]: pinctrl core: initialized pinctrl subsystem
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.481458324Z]: PM: RTC time: 00:39:17, date: 2026-12-12
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.482705291Z]: NET: Registered PF_NETLINK/PF_ROUTE protocol family
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.482804556Z]: DMA: preallocated 128 KiB GFP_KERNEL pool for atomic allocations
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.482826621Z]: DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.48313305Z]: DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.483146103Z]: audit: initializing netlink subsys (disabled)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.483232115Z]: thermal_sys: Registered thermal governor 'step_wise'
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.483235071Z]: thermal_sys: Registered thermal governor 'user_space'
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.483246315Z]: audit: type=2000 audit(1797035965.318:1): state=initialized audit_enabled=0 res=1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.483254285Z]: cpuidle: using governor menu
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.485690593Z]: efi: Freeing EFI boot services memory: 25036K
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.485695517Z]: acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.485786868Z]: PCI: Using configuration type 1 for base access
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.485885935Z]: kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.529526377Z]: HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.529535432Z]: HugeTLB: 28 KiB vmemmap can be freed for a 2.00 MiB page
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.537697904Z]: ACPI: Added _OSI(Module Device)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.537702826Z]: ACPI: Added _OSI(Processor Device)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.537708961Z]: ACPI: Added _OSI(Processor Aggregator Device)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.538306897Z]: ACPI: 2 ACPI AML tables successfully acquired and loaded
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.541608074Z]: ACPI: Interpreter enabled
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.541618996Z]: ACPI: PM: (supports S0 S5)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.541626046Z]: ACPI: Using IOAPIC for interrupt routing
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.54173311Z]: PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.541739606Z]: PCI: Using E820 reservations for host bridge windows
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.541786597Z]: ACPI: Enabled 2 GPEs in block 00 to 07
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.543900968Z]: ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.543910586Z]: acpi PNP0A03:00: _OSC: OS supports [ASPM ClockPM Segments MSI EDR HPX-Type3]
+ SUBSYSTEM=acpi
+ DEVICE=+acpi:PNP0A03:00
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.543918314Z]: acpi PNP0A03:00: _OSC: not requesting OS control; OS requires [ExtendedConfig ASPM ClockPM MSI]
+ SUBSYSTEM=acpi
+ DEVICE=+acpi:PNP0A03:00
+192.168.56.211: kern: warning: [2026-12-12T00:39:18.544063658Z]: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+ SUBSYSTEM=acpi
+ DEVICE=+acpi:PNP0A03:00
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.544241702Z]: PCI host bridge to bus 0000:00
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.544246835Z]: pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+ SUBSYSTEM=pci_bus
+ DEVICE=+pci_bus:0000:00
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.544253557Z]: pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+ SUBSYSTEM=pci_bus
+ DEVICE=+pci_bus:0000:00
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.544257875Z]: pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+ SUBSYSTEM=pci_bus
+ DEVICE=+pci_bus:0000:00
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.544264601Z]: pci_bus 0000:00: root bus resource [mem 0x40000000-0xfdffffff window]
+ SUBSYSTEM=pci_bus
+ DEVICE=+pci_bus:0000:00
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.544268779Z]: pci_bus 0000:00: root bus resource [bus 00-ff]
+ SUBSYSTEM=pci_bus
+ DEVICE=+pci_bus:0000:00
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.544370624Z]: pci 0000:00:00.0: [8086:1237] type 00 class 0x060000 conventional PCI endpoint
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:00.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.54470301Z]: pci 0000:00:01.0: [8086:7000] type 00 class 0x060100 conventional PCI endpoint
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:01.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.545054446Z]: pci 0000:00:01.1: [8086:7111] type 00 class 0x01018a conventional PCI endpoint
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:01.1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.545260731Z]: pci 0000:00:01.1: BAR 4 [io  0xc180-0xc18f]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:01.1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.545291792Z]: pci 0000:00:01.1: BAR 0 [io  0x01f0-0x01f7]: legacy IDE quirk
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:01.1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.545295942Z]: pci 0000:00:01.1: BAR 1 [io  0x03f6]: legacy IDE quirk
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:01.1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.545307012Z]: pci 0000:00:01.1: BAR 2 [io  0x0170-0x0177]: legacy IDE quirk
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:01.1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.545310259Z]: pci 0000:00:01.1: BAR 3 [io  0x0376]: legacy IDE quirk
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:01.1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.545414725Z]: pci 0000:00:02.0: [15ad:0405] type 00 class 0x030000 conventional PCI endpoint
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:02.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.545905663Z]: pci 0000:00:02.0: BAR 0 [io  0xc170-0xc17f]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:02.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.545937272Z]: pci 0000:00:02.0: BAR 1 [mem 0x80000000-0x80ffffff pref]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:02.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.545945465Z]: pci 0000:00:02.0: BAR 2 [mem 0x81400000-0x815fffff]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:02.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.546039997Z]: pci 0000:00:02.0: Video device with shadowed ROM at [mem 0x000c0000-0x000dffff]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:02.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.54625927Z]: pci 0000:00:03.0: [8086:100e] type 00 class 0x020000 conventional PCI endpoint
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:03.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.546714839Z]: pci 0000:00:03.0: BAR 0 [mem 0x81620000-0x8163ffff]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:03.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.546758978Z]: pci 0000:00:03.0: BAR 2 [io  0xc1a8-0xc1af]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:03.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.547139543Z]: pci 0000:00:04.0: [80ee:cafe] type 00 class 0x088000 conventional PCI endpoint
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:04.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.547523734Z]: pci 0000:00:04.0: BAR 0 [io  0xc140-0xc15f]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:04.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.547564287Z]: pci 0000:00:04.0: BAR 1 [mem 0x81000000-0x813fffff]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:04.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.547572568Z]: pci 0000:00:04.0: BAR 2 [mem 0x81640000-0x81643fff pref]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:04.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.547820223Z]: pci 0000:00:05.0: [8086:2415] type 00 class 0x040100 conventional PCI endpoint
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:05.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.54800839Z]: pci 0000:00:05.0: BAR 0 [io  0xc000-0xc0ff]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:05.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.548019918Z]: pci 0000:00:05.0: BAR 1 [io  0xc100-0xc13f]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:05.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.548149081Z]: pci 0000:00:07.0: [8086:7113] type 00 class 0x068000 conventional PCI endpoint
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:07.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.548390773Z]: pci 0000:00:07.0: quirk: [io  0xb000-0xb03f] claimed by PIIX4 ACPI
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:07.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.54840001Z]: pci 0000:00:07.0: quirk: [io  0x4100-0x410f] claimed by PIIX4 SMB
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:07.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.548572046Z]: pci 0000:00:08.0: [8086:100e] type 00 class 0x020000 conventional PCI endpoint
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:08.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.548965342Z]: pci 0000:00:08.0: BAR 0 [mem 0x81600000-0x8161ffff]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:08.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.549012843Z]: pci 0000:00:08.0: BAR 2 [io  0xc1a0-0xc1a7]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:08.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.549440989Z]: pci 0000:00:0d.0: [8086:2829] type 00 class 0x010601 conventional PCI endpoint
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:0d.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.54986921Z]: pci 0000:00:0d.0: BAR 0 [io  0xc198-0xc19f]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:0d.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.549896382Z]: pci 0000:00:0d.0: BAR 1 [io  0xc1b4-0xc1b7]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:0d.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.549906861Z]: pci 0000:00:0d.0: BAR 2 [io  0xc190-0xc197]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:0d.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.549916977Z]: pci 0000:00:0d.0: BAR 3 [io  0xc1b0-0xc1b3]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:0d.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.5499285Z]: pci 0000:00:0d.0: BAR 4 [io  0xc160-0xc16f]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:0d.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.54993762Z]: pci 0000:00:0d.0: BAR 5 [mem 0x81644000-0x81645fff]
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:0d.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.551686094Z]: ACPI: PCI: Interrupt link LNKA configured for IRQ 10
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.55178814Z]: ACPI: PCI: Interrupt link LNKB configured for IRQ 10
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.551833565Z]: ACPI: PCI: Interrupt link LNKC configured for IRQ 11
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.55187368Z]: ACPI: PCI: Interrupt link LNKD configured for IRQ 11
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.561731668Z]: iommu: Default domain type: Translated
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.561737663Z]: iommu: DMA domain TLB invalidation policy: lazy mode
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.561846086Z]: SCSI subsystem initialized
+192.168.56.211: kern:   debug: [2026-12-12T00:39:18.561875096Z]: libata version 3.00 loaded.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.561908611Z]: ACPI: bus type USB registered
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.561927571Z]: usbcore: registered new interface driver usbfs
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.561936874Z]: usbcore: registered new interface driver hub
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.561942836Z]: usbcore: registered new device driver usb
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.561956776Z]: pps_core: LinuxPPS API ver. 1 registered
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.561960893Z]: pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.561968343Z]: PTP clock support registered
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.56200238Z]: EDAC MC: Ver: 3.0.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.562205676Z]: efivars: Registered efivars operations
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.562390622Z]: NetLabel: Initializing
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.562396993Z]: NetLabel:  domain hash size = 128
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.56239995Z]: NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.562416144Z]: NetLabel:  unlabeled traffic allowed by default
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.562424142Z]: PCI: Using ACPI for IRQ routing
+192.168.56.211: kern:   debug: [2026-12-12T00:39:18.562430508Z]: PCI: pci_cache_line_size set to 64 bytes
+192.168.56.211: kern:   debug: [2026-12-12T00:39:18.562577519Z]: e820: reserve RAM buffer [mem 0x3d3dc000-0x3fffffff]
+192.168.56.211: kern:   debug: [2026-12-12T00:39:18.562586034Z]: e820: reserve RAM buffer [mem 0x3dea3000-0x3fffffff]
+192.168.56.211: kern:   debug: [2026-12-12T00:39:18.562589004Z]: e820: reserve RAM buffer [mem 0x3eaed000-0x3fffffff]
+192.168.56.211: kern:   debug: [2026-12-12T00:39:18.562594307Z]: e820: reserve RAM buffer [mem 0x3f135000-0x3fffffff]
+192.168.56.211: kern:   debug: [2026-12-12T00:39:18.562596285Z]: e820: reserve RAM buffer [mem 0x3f16e000-0x3fffffff]
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.56265794Z]: pci 0000:00:02.0: vgaarb: setting as boot VGA device
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:02.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.562662076Z]: pci 0000:00:02.0: vgaarb: bridge control possible
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:02.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.562668433Z]: pci 0000:00:02.0: vgaarb: VGA device added: decodes=io+mem,owns=io+mem,locks=none
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:02.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.562672533Z]: vgaarb: loaded
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.562747861Z]: clocksource: Switched to clocksource kvm-clock
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.650390822Z]: VFS: Disk quotas dquot_6.6.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.650406688Z]: VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.650501673Z]: netfs: FS-Cache loaded
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.650534956Z]: pnp: PnP ACPI init
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.651090008Z]: pnp: PnP ACPI: found 2 devices
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.656370961Z]: clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.656417057Z]: NET: Registered PF_INET protocol family
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.656454581Z]: IP idents hash table entries: 16384 (order: 5, 131072 bytes, linear)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.659459696Z]: tcp_listen_portaddr_hash hash table entries: 512 (order: 1, 8192 bytes, linear)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.659464243Z]: Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.659466327Z]: TCP established hash table entries: 8192 (order: 4, 65536 bytes, linear)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.659470874Z]: TCP bind hash table entries: 8192 (order: 6, 262144 bytes, linear)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.659472973Z]: TCP: Hash tables configured (established 8192 bind 8192)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.65947738Z]: UDP hash table entries: 512 (order: 3, 32768 bytes, linear)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.659479536Z]: UDP-Lite hash table entries: 512 (order: 3, 32768 bytes, linear)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.659484002Z]: NET: Registered PF_UNIX/PF_LOCAL protocol family
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.659486006Z]: RPC: Registered named UNIX socket transport module.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.659490277Z]: RPC: Registered udp transport module.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.65949222Z]: RPC: Registered tcp transport module.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.659496696Z]: RPC: Registered tcp-with-tls transport module.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.659498766Z]: RPC: Registered tcp NFSv4.1 backchannel transport module.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.659503968Z]: NET: Registered PF_XDP protocol family
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.659506051Z]: pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]
+ SUBSYSTEM=pci_bus
+ DEVICE=+pci_bus:0000:00
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.659510735Z]: pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]
+ SUBSYSTEM=pci_bus
+ DEVICE=+pci_bus:0000:00
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.659512958Z]: pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]
+ SUBSYSTEM=pci_bus
+ DEVICE=+pci_bus:0000:00
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.659517687Z]: pci_bus 0000:00: resource 7 [mem 0x40000000-0xfdffffff window]
+ SUBSYSTEM=pci_bus
+ DEVICE=+pci_bus:0000:00
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.669992644Z]: pci 0000:00:00.0: Limiting direct PCI/PCI transfers
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:00.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.670110175Z]: PCI: CLS 0 bytes, default 64
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.670200307Z]: RAPL PMU: API unit is 2^-32 Joules, 0 fixed counters, 335544320 ms ovfl timer
+192.168.56.211: kern:     err: [2026-12-12T00:39:18.670236883Z]: kvm_intel: VMX not supported by CPU 0
+192.168.56.211: kern:     err: [2026-12-12T00:39:18.670242991Z]: kvm_amd: CPU 0 isn't AMD or Hygon
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.67025082Z]: clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x2a1126e309d, max_idle_ns: 440795258009 ns
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.670311965Z]: Unpacking initramfs...
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.707101398Z]: clocksource: Switched to clocksource tsc
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.707143692Z]: platform rtc_cmos: registered platform RTC device (no PNP device found)
+ SUBSYSTEM=platform
+ DEVICE=+platform:rtc_cmos
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.707377464Z]: Initialise system trusted keyrings
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.707387477Z]: Key type blacklist registered
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.707442161Z]: workingset: timestamp_bits=36 max_order=18 bucket_order=0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.707595298Z]: squashfs: version 4.0 (2009/01/31) Phillip Lougher
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.707663856Z]: NFS: Registering the id_resolver key type
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.707668901Z]: Key type id_resolver registered
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.707674346Z]: Key type id_legacy registered
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.707680478Z]: nfs4filelayout_init: NFSv4 File Layout Driver Registering...
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.707692103Z]: nfs4flexfilelayout_init: NFSv4 Flexfile Layout Driver Registering...
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.707844142Z]: Key type cifs.spnego registered
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.707851695Z]: Key type cifs.idmap registered
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.707875679Z]: fuse: init (API version 7.45)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.707935203Z]: SGI XFS with ACLs, security attributes, scrub, repair, quota, no debug enabled
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.708188297Z]: ceph: loaded (mds proto 32)
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.70833892Z]: integrity: Platform Keyring initialized
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.708375961Z]: cryptd: max_cpu_qlen set to 1000
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.711151527Z]: Key type asymmetric registered
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.711153577Z]: Asymmetric key parser 'x509' registered
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.711158237Z]: Block layer SCSI generic (bsg) driver version 0.4 loaded (major 246)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.715457396Z]: io scheduler mq-deadline registered
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.715466355Z]: io scheduler kyber registered
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.715476382Z]: io scheduler bfq registered
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.715583841Z]: IPMI message handler: version 39.2
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.715589807Z]: ipmi device interface
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.71561055Z]: IPMI poweroff: Copyright (C) 2004 MontaVista Software - IPMI Powerdown via sys_reboot
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.715756861Z]: Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.71599039Z]: Non-volatile memory driver v1.3
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.716011441Z]: ACPI: bus type drm_connector registered
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.716606917Z]: loop: module loaded
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.716639898Z]: rbd: loaded (major 253)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.716674408Z]: Loading iSCSI transport class v2.0-870.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.716733408Z]: alua: device handler registered
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.716747887Z]: iscsi: registered transport (tcp)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.717085981Z]: wireguard: WireGuard 1.0.0 loaded. See www.wireguard.com for information.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.717092878Z]: wireguard: Copyright (C) 2015-2019 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.717235403Z]: tun: Universal TUN/TAP device driver, 1.6
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.717269963Z]: PPP generic driver version 2.4.2
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.717309046Z]: usbcore: registered new interface driver usbserial_generic
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.717317572Z]: usbserial: USB Serial support registered for generic
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.717342679Z]: i8042: PNP: PS/2 Controller [PNP0303:PS2K,PNP0f03:PS2M] at 0x60,0x64 irq 1,12
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.717736259Z]: serio: i8042 KBD port at 0x60,0x64 irq 1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.71774232Z]: serio: i8042 AUX port at 0x60,0x64 irq 12
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.717797807Z]: mousedev: PS/2 mouse device common for all mice
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.718168943Z]: input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.718325806Z]: rtc_cmos rtc_cmos: registered as rtc0
+ SUBSYSTEM=platform
+ DEVICE=+platform:rtc_cmos
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.718373045Z]: rtc_cmos rtc_cmos: alarms up to one day, 114 bytes nvram
+ SUBSYSTEM=platform
+ DEVICE=+platform:rtc_cmos
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.71841927Z]: device-mapper: ioctl: 4.50.0-ioctl (2025-04-28) initialised: dm-devel@lists.linux.dev
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.718453347Z]: intel_pstate: CPU model not supported
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.718469977Z]: No iBFT detected.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.718580057Z]: [drm] Initialized simpledrm 1.0.0 for simple-framebuffer.0 on minor 0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.721265688Z]: Console: switching to colour frame buffer device 128x48
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.721701039Z]: simple-framebuffer simple-framebuffer.0: [drm] fb0: simpledrmdrmfb frame buffer device
+ SUBSYSTEM=platform
+ DEVICE=+platform:simple-framebuffer.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.721748888Z]: hid: raw HID events driver (C) Jiri Kosina
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.721817911Z]: GACT probability NOT on
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.721826691Z]: Mirror/redirect action on
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.721834662Z]: Simple TC action Loaded
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.721910025Z]: netem: version 1.3
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.721918036Z]: u32 classifier
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.721924467Z]:     input device check on
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.721928437Z]:     Actions configured
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.722350362Z]: xt_time: kernel timezone is -0000
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.722361402Z]: IPVS: Registered protocols (TCP, UDP)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.722371078Z]: IPVS: Connection hash table configured (size=4096, memory=32Kbytes)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.722400117Z]: IPVS: ipvs loaded.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.722406578Z]: IPVS: [rr] scheduler registered.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.722411617Z]: IPVS: [wrr] scheduler registered.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.722418106Z]: IPVS: [lc] scheduler registered.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.722423179Z]: IPVS: [sh] scheduler registered.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.722430095Z]: IPVS: [mh] scheduler registered.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.722553085Z]: ipip: IPv4 and MPLS over IPv4 tunneling driver
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.722703555Z]: gre: GRE over IPv4 demultiplexer driver
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.722790574Z]: Initializing XFRM netlink socket
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.722880052Z]: NET: Registered PF_INET6 protocol family
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.724478058Z]: Segment Routing with IPv6
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.724565459Z]: In-situ OAM (IOAM) with IPv6
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.724665445Z]: mip6: Mobile IPv6
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.724753576Z]: sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.724963747Z]: NET: Registered PF_PACKET protocol family
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.725060395Z]: Bridge firewalling registered
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.72533547Z]: l2tp_core: L2TP core driver, V2.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.725412027Z]: 8021q: 802.1Q VLAN Support v1.8
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.725491152Z]: sctp: Hash tables configured (bind 256/256)
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.725608718Z]: Key type dns_resolver registered
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.725680973Z]: Key type ceph registered
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.728210165Z]: libceph: loaded (mon/osd proto 15/24)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.728302269Z]: openvswitch: Open vSwitch switching datapath
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.729890854Z]: NET: Registered PF_VSOCK protocol family
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.729967891Z]: mpls_gso: MPLS GSO support
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.730319547Z]: IPI shorthand broadcast: enabled
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.732168745Z]: sched_clock: Marking stable (408835995, 1795048)->(414662840, -4031797)
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.732491513Z]: registered taskstats version 1
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.732678617Z]: Loading compiled-in X.509 certificates
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.733200427Z]: Loaded X.509 cert 'Sidero Labs, Inc.: Build time throw-away kernel key: e0a9cc77b110395961feb1351b17ea3adc3d8667'
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.74045464Z]: Demotion targets for Node 0: null
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.740784299Z]: Key type .fscrypt registered
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.740857365Z]: Key type fscrypt-provisioning registered
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.741302938Z]: PM:   Magic number: 6:69:658
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.741411058Z]: netconsole: network logging started
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.745239098Z]: clk: Disabling unused clocks
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.77127017Z]: Freeing initrd memory: 94280K
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.77454087Z]: Freeing unused decrypted memory: 2028K
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.775283967Z]: Freeing unused kernel image (initmem) memory: 5220K
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.775401623Z]: Write protecting the kernel read-only data: 47104k
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.775687795Z]: Freeing unused kernel image (text/rodata gap) memory: 720K
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.776103657Z]: Freeing unused kernel image (rodata/data gap) memory: 1876K
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.777788798Z]: x86/mm: Checked W+X mappings: passed, no W+X pages found.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.777864411Z]: x86/mm: Checking user space page tables
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.778094763Z]: x86/mm: Checked W+X mappings: passed, no W+X pages found.
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.778172915Z]: Run /init as init process
+192.168.56.211: kern:   debug: [2026-12-12T00:39:18.778243999Z]:   with arguments:
+192.168.56.211: kern:   debug: [2026-12-12T00:39:18.778248553Z]:     /init
+192.168.56.211: kern:   debug: [2026-12-12T00:39:18.778251602Z]:   with environment:
+192.168.56.211: kern:   debug: [2026-12-12T00:39:18.778257351Z]:     HOME=/
+192.168.56.211: kern:   debug: [2026-12-12T00:39:18.778259377Z]:     TERM=linux
+192.168.56.211: kern:   debug: [2026-12-12T00:39:18.778265167Z]:     selinux=1
+192.168.56.211: user: warning: [2026-12-12T00:39:18.780851406Z]: [talos] [initramfs] TPM device is not available
+192.168.56.211: user: warning: [2026-12-12T00:39:18.782417524Z]: [talos] [initramfs] TPM device is not available, skipping PCR extension
+192.168.56.211: user: warning: [2026-12-12T00:39:18.782499791Z]: [talos] [initramfs] booting Talos v1.14.5
+192.168.56.211: user: warning: [2026-12-12T00:39:18.782578561Z]: [talos] [initramfs] CPU: 13th Gen Intel(R) Core(TM) i7-13620H, 1 core(s), 1 thread(s) per core
+192.168.56.211: user: warning: [2026-12-12T00:39:18.782657893Z]: [talos] [initramfs] x86_64 microarchitecture level: 3
+192.168.56.211: user: warning: [2026-12-12T00:39:18.782738149Z]: [talos] [initramfs] mounting the rootfs
+192.168.56.211: user: warning: [2026-12-12T00:39:18.782901506Z]: [talos] [initramfs] enabling system extension schematic 376567988ad370138ad8b2698212367b8edcb69b5fd68c80be1f2ec7d603b4ba
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.783101395Z]: loop0: detected capacity change from 0 to 8
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.787539535Z]: loop1: detected capacity change from 0 to 183648
+192.168.56.211: user: warning: [2026-12-12T00:39:18.800683393Z]: [talos] [initramfs] bind mounting /.extra
+192.168.56.211: user: warning: [2026-12-12T00:39:18.80082658Z]: [talos] [initramfs] entering the rootfs
+192.168.56.211: user: warning: [2026-12-12T00:39:18.80091718Z]: [talos] [initramfs] moving mounts to the new rootfs
+192.168.56.211: user: warning: [2026-12-12T00:39:18.801048377Z]: [talos] [initramfs] changing working directory into /root
+192.168.56.211: user: warning: [2026-12-12T00:39:18.801152067Z]: [talos] [initramfs] moving /root to /
+192.168.56.211: user: warning: [2026-12-12T00:39:18.801240211Z]: [talos] [initramfs] changing root directory
+192.168.56.211: user: warning: [2026-12-12T00:39:18.801329014Z]: [talos] [initramfs] cleaning up initramfs
+192.168.56.211: user: warning: [2026-12-12T00:39:18.801509128Z]: [talos] [initramfs] selinux: loading policy
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.804527312Z]: SELinux:  policy capability network_peer_controls=0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.804611508Z]: SELinux:  policy capability open_perms=1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.804696216Z]: SELinux:  policy capability extended_socket_class=1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.80477439Z]: SELinux:  policy capability always_check_network=0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.804852109Z]: SELinux:  policy capability cgroup_seclabel=1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.804926234Z]: SELinux:  policy capability nnp_nosuid_transition=1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.80500097Z]: SELinux:  policy capability genfs_seclabel_symlinks=1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.805073117Z]: SELinux:  policy capability ioctl_skip_cloexec=1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.805146765Z]: SELinux:  policy capability userspace_initial_context=1
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.805214913Z]: SELinux:  policy capability netlink_xperm=0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.805284663Z]: SELinux:  policy capability netif_wildcard=0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.805352828Z]: SELinux:  policy capability genfs_seclabel_wildcard=0
+192.168.56.211: kern:    info: [2026-12-12T00:39:18.805422528Z]: SELinux:  policy capability functionfs_seclabel=0
+192.168.56.211: kern:  notice: [2026-12-12T00:39:18.811621768Z]: audit: type=1403 audit(1797035965.646:2): auid=4294967295 ses=4294967295 lsm=selinux res=1
+192.168.56.211: user: warning: [2026-12-12T00:39:18.811878945Z]: [talos] [initramfs] selinux: policy loaded
+192.168.56.211: user: warning: [2026-12-12T00:39:18.812125181Z]: [talos] [initramfs] TPM device is not available, skipping PCR extension
+192.168.56.211: user: warning: [2026-12-12T00:39:18.812355922Z]: [talos] [initramfs] executing /sbin/init
+192.168.56.211: user: warning: [2026-12-12T00:39:18.960814063Z]: [talos] machined logger initialized
+192.168.56.211: user: warning: [2026-12-12T00:39:18.962800459Z]: [talos] platform information {"component": "early-startup", "mode": "metal"}
+192.168.56.211: user: warning: [2026-12-12T00:39:18.962897781Z]: [talos] FIPS mode {"component": "early-startup", "enabled": false, "strict": false}
+192.168.56.211: user: warning: [2026-12-12T00:39:18.963037748Z]: [talos] mounting "" to "/run" {"component": "early-startup"}
+192.168.56.211: user: warning: [2026-12-12T00:39:18.963180024Z]: [talos] mounting "" to "/system" {"component": "early-startup"}
+192.168.56.211: user: warning: [2026-12-12T00:39:18.963295778Z]: [talos] mounting "" to "/tmp" {"component": "early-startup"}
+192.168.56.211: user: warning: [2026-12-12T00:39:18.963761093Z]: [talos] initializing cgroups {"component": "early-startup", "root": "/"}
+192.168.56.211: user: warning: [2026-12-12T00:39:18.964749849Z]: [talos] early startup done {"component": "early-startup", "duration": "1.935782ms"}
+192.168.56.211: user: warning: [2026-12-12T00:39:18.966122722Z]: [talos] initialize sequence: 8 phase(s)
+192.168.56.211: user: warning: [2026-12-12T00:39:18.966368809Z]: [talos] phase systemRequirements (1/8): 1 tasks(s)
+192.168.56.211: user: warning: [2026-12-12T00:39:18.967880988Z]: [talos] task enforceKSPPRequirements (1/1): starting
+192.168.56.211: user: warning: [2026-12-12T00:39:18.968954302Z]: [talos] mounting "" to "/etc/cni" {"component": "controller-runtime"}
+192.168.56.211: user: warning: [2026-12-12T00:39:18.969249551Z]: [talos] mounting "" to "/etc/kubernetes" {"component": "controller-runtime"}
+192.168.56.211: user: warning: [2026-12-12T00:39:18.969498588Z]: [talos] composed writable /etc overlay, bound read-only at /etc {"component": "controller-runtime"}
+192.168.56.211: user: warning: [2026-12-12T00:39:18.997474039Z]: [talos] mounted writable udev hwdb at /usr/lib/udev/hwdb.bin {"component": "controller-runtime"}
+192.168.56.211: user: warning: [2026-12-12T00:39:19.005813385Z]: [talos] pre-created iptables-nft table 'mangle'/'KUBE-IPTABLES-HINT' {"component": "controller-runtime", "controller": "network.NfTablesChainController"}
+192.168.56.211: user: warning: [2026-12-12T00:39:19.006082882Z]: [talos] nftables chains updated {"component": "controller-runtime", "controller": "network.NfTablesChainController", "chains": []}
+192.168.56.211: user: warning: [2026-12-12T00:39:19.023236945Z]: [talos] TPM device is not available, skipping PCR extension
+192.168.56.211: user: warning: [2026-12-12T00:39:19.024941247Z]: [talos] TPM is ready for disk encryption operations (if available) {"component": "controller-runtime", "controller": "hardware.PCRStatusController"}
+192.168.56.211: user: warning: [2026-12-12T00:39:19.026234819Z]: [talos] task enforceKSPPRequirements (1/1): done, 59.575704ms
+192.168.56.211: user: warning: [2026-12-12T00:39:19.02633603Z]: [talos] phase systemRequirements (1/8): done, 59.927365ms
+192.168.56.211: user: warning: [2026-12-12T00:39:19.026431734Z]: [talos] phase earlyServices (2/8): 7 tasks(s)
+192.168.56.211: user: warning: [2026-12-12T00:39:19.026534809Z]: [talos] task startSandboxd (7/7): starting
+192.168.56.211: user: warning: [2026-12-12T00:39:19.026669464Z]: [talos] service[sandboxd](Starting): Starting service
+192.168.56.211: user: warning: [2026-12-12T00:39:19.026764587Z]: [talos] service[sandboxd](Preparing): Running pre state
+192.168.56.211: user: warning: [2026-12-12T00:39:19.02685837Z]: [talos] service[sandboxd](Preparing): Creating service runner
+192.168.56.211: user: warning: [2026-12-12T00:39:19.030475564Z]: [talos] task startMachined (1/7): starting
+192.168.56.211: user: warning: [2026-12-12T00:39:19.030788185Z]: [talos] task waitForUdevd (2/7): starting
+192.168.56.211: user: warning: [2026-12-12T00:39:19.03107329Z]: [talos] task startApid (3/7): starting
+192.168.56.211: user: warning: [2026-12-12T00:39:19.031333313Z]: [talos] task startAuditd (4/7): starting
+192.168.56.211: user: warning: [2026-12-12T00:39:19.031602466Z]: [talos] task startSyslogd (5/7): starting
+192.168.56.211: user: warning: [2026-12-12T00:39:19.031861133Z]: [talos] task startContainerd (6/7): starting
+192.168.56.211: user: warning: [2026-12-12T00:39:19.032142257Z]: [talos] task startSandboxd (7/7): done, 5.575692ms
+192.168.56.211: user: warning: [2026-12-12T00:39:19.035109459Z]: [talos] service[machined](Starting): Starting service
+192.168.56.211: user: warning: [2026-12-12T00:39:19.035226659Z]: [talos] service[machined](Preparing): Running pre state
+192.168.56.211: user: warning: [2026-12-12T00:39:19.035328303Z]: [talos] service[machined](Preparing): Creating service runner
+192.168.56.211: user: warning: [2026-12-12T00:39:19.035497483Z]: [talos] service[apid](Starting): Starting service
+192.168.56.211: user: warning: [2026-12-12T00:39:19.035611796Z]: [talos] service[apid](Waiting): Waiting for service "containerd" to be "up", api certificates, config to be ready
+192.168.56.211: user: warning: [2026-12-12T00:39:19.036188121Z]: [talos] service[machined](Running): Service started as goroutine
+192.168.56.211: user: warning: [2026-12-12T00:39:19.037003728Z]: [talos] service[containerd](Starting): Starting service
+192.168.56.211: user: warning: [2026-12-12T00:39:19.042003922Z]: [talos] service[containerd](Preparing): Running pre state
+192.168.56.211: user: warning: [2026-12-12T00:39:19.042120542Z]: [talos] service[containerd](Preparing): Creating service runner
+192.168.56.211: user: warning: [2026-12-12T00:39:19.042268726Z]: [talos] task startApid (3/7): done, 11.149036ms
+192.168.56.211: user: warning: [2026-12-12T00:39:19.042416516Z]: [talos] service[auditd](Starting): Starting service
+192.168.56.211: user: warning: [2026-12-12T00:39:19.042512664Z]: [talos] service[auditd](Preparing): Running pre state
+192.168.56.211: user: warning: [2026-12-12T00:39:19.04261042Z]: [talos] service[auditd](Preparing): Creating service runner
+192.168.56.211: user: warning: [2026-12-12T00:39:19.045694595Z]: [talos] task startAuditd (4/7): done, 14.303415ms
+192.168.56.211: user: warning: [2026-12-12T00:39:19.045841339Z]: [talos] service[auditd](Running): Service started as goroutine
+192.168.56.211: user: warning: [2026-12-12T00:39:19.053911511Z]: [talos] service[syslogd](Starting): Starting service
+192.168.56.211: user: warning: [2026-12-12T00:39:19.054339237Z]: [talos] service[syslogd](Waiting): Waiting for service "machined" to be "up"
+192.168.56.211: user: warning: [2026-12-12T00:39:19.054531395Z]: [talos] task startSyslogd (5/7): done, 22.861753ms
+192.168.56.211: user: warning: [2026-12-12T00:39:19.075461417Z]: [talos] setting resolvers {"component": "controller-runtime", "controller": "network.ResolverSpecController", "resolvers": ["1.1.1.1", "8.8.8.8"], "search_domains": []}
+192.168.56.211: user: warning: [2026-12-12T00:39:19.093871699Z]: [talos] service[udevd](Starting): Starting service
+192.168.56.211: user: warning: [2026-12-12T00:39:19.095815476Z]: [talos] service[udevd](Preparing): Running pre state
+192.168.56.211: user: warning: [2026-12-12T00:39:19.103684789Z]: [talos] assigned address {"component": "controller-runtime", "controller": "network.AddressSpecController", "address": "127.0.0.1/8", "link": "lo"}
+192.168.56.211: user: warning: [2026-12-12T00:39:19.104258953Z]: [talos] service[containerd](Running): Process Process(["/bin/containerd" "--address" "/system/run/containerd/containerd.sock" "--state" "/system/run/containerd" "--root" "/system/var/lib/containerd"]) started with PID 90
+192.168.56.211: user: warning: [2026-12-12T00:39:19.10560457Z]: [talos] setting time servers {"component": "controller-runtime", "controller": "network.TimeServerSpecController", "addresses": ["time.cloudflare.com"], "nts": true}
+192.168.56.211: user: warning: [2026-12-12T00:39:19.108508096Z]: [talos] setting time servers {"component": "controller-runtime", "controller": "network.TimeServerSpecController", "addresses": ["time.cloudflare.com"], "nts": true}
+192.168.56.211: user: warning: [2026-12-12T00:39:19.126916586Z]: [talos] setting resolvers {"component": "controller-runtime", "controller": "network.ResolverSpecController", "resolvers": ["1.1.1.1", "8.8.8.8"], "search_domains": []}
+192.168.56.211: user: warning: [2026-12-12T00:39:19.149501602Z]: [talos] service[udevd](Preparing): Creating service runner
+192.168.56.211: user: warning: [2026-12-12T00:39:19.162463857Z]: [talos] service[udevd](Running): Process Process(["/sbin/systemd-udevd" "--resolve-names=never"]) started with PID 101
+192.168.56.211: user: warning: [2026-12-12T00:39:19.210485353Z]: [talos] service[sandboxd](Running): sandboxd started with PID 87
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.299933628Z]: input: Power Button as /devices/platform/LNXPWRBN:00/input/input2
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.303638509Z]: ACPI: button: Power Button [PWRF]
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.303803709Z]: input: Sleep Button as /devices/platform/LNXSLPBN:00/input/input3
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.319353487Z]: ACPI: button: Sleep Button [SLPF]
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.353746791Z]: ACPI: AC: AC Adapter [AC] (on-line)
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.377179346Z]: ACPI: battery: Slot [BAT0] (battery present)
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.411511531Z]: ACPI: video: Video Device [GFX0] (multi-head: yes  rom: no  post: no)
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.411743414Z]: input: Video Bus as /devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A03:00/LNXVIDEO:00/input/input4
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.438084714Z]: e1000: Intel(R) PRO/1000 Network Driver
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.438249516Z]: e1000: Copyright (c) 1999-2006 Intel Corporation.
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.440965817Z]: ahci 0000:00:0d.0: SSS flag set, parallel bus scan disabled
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:0d.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.441801544Z]: ahci 0000:00:0d.0: AHCI vers 0001.0100, 32 command slots, 3 Gbps, SATA mode
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:0d.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.441915943Z]: ahci 0000:00:0d.0: 30/30 ports implemented (port mask 0x3fffffff)
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:0d.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.442022135Z]: ahci 0000:00:0d.0: flags: 64bit ncq stag only ccc 
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:0d.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.45158949Z]: scsi host0: ata_piix
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host0
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.452047347Z]: scsi host2: ata_piix
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host2
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.452330677Z]: ata1: PATA max UDMA/33 cmd 0x1f0 ctl 0x3f6 bmdma 0xc180 irq 14 lpm-pol 0
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.452441646Z]: ata2: PATA max UDMA/33 cmd 0x170 ctl 0x376 bmdma 0xc188 irq 15 lpm-pol 0
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.453124919Z]: scsi host1: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host1
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.453494561Z]: scsi host3: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host3
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.45386969Z]: scsi host4: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host4
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.454239325Z]: scsi host5: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host5
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.454600421Z]: scsi host6: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host6
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.454933573Z]: scsi host7: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host7
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.455250686Z]: scsi host8: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host8
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.455586365Z]: scsi host9: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host9
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.455916635Z]: scsi host10: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host10
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.456671397Z]: scsi host11: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host11
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.45700778Z]: scsi host12: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host12
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.457318499Z]: scsi host13: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host13
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.457628645Z]: scsi host14: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host14
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.457935334Z]: scsi host15: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host15
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.458345509Z]: scsi host16: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host16
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.45864313Z]: scsi host17: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host17
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.45895127Z]: scsi host18: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host18
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.459264008Z]: scsi host19: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host19
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.459582143Z]: scsi host20: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host20
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.459902802Z]: scsi host21: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host21
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.460208947Z]: scsi host22: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host22
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.460511643Z]: scsi host23: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host23
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.460932765Z]: scsi host24: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host24
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.46123393Z]: scsi host25: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host25
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.461529113Z]: scsi host26: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host26
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.462641768Z]: scsi host27: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host27
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.462945734Z]: scsi host28: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host28
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.463243156Z]: scsi host29: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host29
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.46354159Z]: scsi host30: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host30
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.463838939Z]: scsi host31: ahci
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:host31
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.46411841Z]: ata3: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644100 irq 21 lpm-pol 1
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.46417778Z]: ata4: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644180 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.464226289Z]: ata5: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644200 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.464275014Z]: ata6: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644280 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.464318465Z]: ata7: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644300 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.464362696Z]: ata8: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644380 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.464403126Z]: ata9: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644400 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.464445143Z]: ata10: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644480 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.464485543Z]: ata11: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644500 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.464527277Z]: ata12: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644580 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.46456578Z]: ata13: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644600 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.464605089Z]: ata14: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644680 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.464641512Z]: ata15: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644700 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.464678524Z]: ata16: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644780 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.464718944Z]: ata17: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644800 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.46475623Z]: ata18: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644880 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.464790649Z]: ata19: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644900 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.464827682Z]: ata20: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644980 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.464862124Z]: ata21: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644a00 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.464899087Z]: ata22: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644a80 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.464933595Z]: ata23: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644b00 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.464971765Z]: ata24: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644b80 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.46501017Z]: ata25: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644c00 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.465047247Z]: ata26: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644c80 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.465081722Z]: ata27: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644d00 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.46511867Z]: ata28: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644d80 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.465153046Z]: ata29: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644e00 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.465191075Z]: ata30: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644e80 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.465225445Z]: ata31: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644f00 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.465263587Z]: ata32: SATA max UDMA/133 abar m8192@0x81644000 port 0x81644f80 irq 21 lpm-pol 1 ext
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.503214068Z]: input: ImExPS/2 Generic Explorer Mouse as /devices/platform/i8042/serio1/input/input5
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.634954867Z]: ata1.00: ATAPI: VBOX CD-ROM, 1.0, max UDMA/133
+192.168.56.211: kern:  notice: [2026-12-12T00:39:19.648526921Z]: scsi 0:0:0:0: CD-ROM            VBOX     CD-ROM           1.0  PQ: 0 ANSI: 5
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:0:0:0:0
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.702121475Z]: sr 0:0:0:0: [sr0] scsi3-mmc drive: 32x/32x xa/form2 tray
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:0:0:0:0
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.708239907Z]: cdrom: Uniform CD-ROM driver Revision: 3.20
+192.168.56.211: kern:   debug: [2026-12-12T00:39:19.732895144Z]: sr 0:0:0:0: Attached scsi CD-ROM sr0
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:0:0:0:0
+192.168.56.211: kern:  notice: [2026-12-12T00:39:19.733637527Z]: sr 0:0:0:0: Attached scsi generic sg0 type 5
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:0:0:0:0
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.792249713Z]: ata3: SATA link up 3.0 Gbps (SStatus 123 SControl 300)
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.794172045Z]: ata3.00: ATA-6: VBOX HARDDISK, 1.0, max UDMA/133
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.794238156Z]: ata3.00: 81920000 sectors, multi 128: LBA48 NCQ (depth 32)
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.794668572Z]: ata3.00: configured for UDMA/133
+192.168.56.211: kern:  notice: [2026-12-12T00:39:19.794838715Z]: scsi 1:0:0:0: Direct-Access     ATA      VBOX HARDDISK    1.0  PQ: 0 ANSI: 5
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:1:0:0:0
+192.168.56.211: kern:  notice: [2026-12-12T00:39:19.79503743Z]: scsi 1:0:0:0: Attached scsi generic sg1 type 0
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:1:0:0:0
+192.168.56.211: kern:  notice: [2026-12-12T00:39:19.795220711Z]: sd 1:0:0:0: [sda] 81920000 512-byte logical blocks: (41.9 GB/39.1 GiB)
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:1:0:0:0
+192.168.56.211: kern:  notice: [2026-12-12T00:39:19.795289185Z]: sd 1:0:0:0: [sda] Write Protect is off
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:1:0:0:0
+192.168.56.211: kern:   debug: [2026-12-12T00:39:19.795350157Z]: sd 1:0:0:0: [sda] Mode Sense: 00 3a 00 00
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:1:0:0:0
+192.168.56.211: kern:  notice: [2026-12-12T00:39:19.795357779Z]: sd 1:0:0:0: [sda] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:1:0:0:0
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.79542847Z]: sd 1:0:0:0: [sda] Preferred minimum I/O size 512 bytes
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:1:0:0:0
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.833452908Z]:  sda: sda1 sda2 sda3 sda4
+192.168.56.211: kern:  notice: [2026-12-12T00:39:19.833698928Z]: sd 1:0:0:0: [sda] Attached SCSI disk
+ SUBSYSTEM=scsi
+ DEVICE=+scsi:1:0:0:0
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.949775482Z]: e1000 0000:00:03.0 eth0: (PCI:33MHz:32-bit) 08:00:27:f8:e2:96
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:03.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:19.94989477Z]: e1000 0000:00:03.0 eth0: Intel(R) PRO/1000 Network Connection
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:03.0
+192.168.56.211: user: warning: [2026-12-12T00:39:20.03161025Z]: [talos] service[sandboxd](Running): Health check successful
+192.168.56.211: user: warning: [2026-12-12T00:39:20.042481733Z]: [talos] volume status {"component": "controller-runtime", "controller": "block.VolumeManagerController", "volume": "META", "phase": "waiting -> ready", "location": "/dev/sda2", "parentLocation": "/dev/sda"}
+192.168.56.211: user: warning: [2026-12-12T00:39:20.042925071Z]: [talos] service[machined](Running): Health check successful
+192.168.56.211: user: warning: [2026-12-12T00:39:20.043107875Z]: [talos] task startMachined (1/7): done, 1.01130966s
+192.168.56.211: user: warning: [2026-12-12T00:39:20.043205243Z]: [talos] service[syslogd](Preparing): Running pre state
+192.168.56.211: user: warning: [2026-12-12T00:39:20.043294182Z]: [talos] service[syslogd](Preparing): Creating service runner
+192.168.56.211: user: warning: [2026-12-12T00:39:20.043436537Z]: [talos] service[syslogd](Running): Service started as goroutine
+192.168.56.211: user: warning: [2026-12-12T00:39:20.046282984Z]: [talos] service[auditd](Running): Health check successful
+192.168.56.211: user: warning: [2026-12-12T00:39:20.065368316Z]: [talos] service[containerd](Running): Health check successful
+192.168.56.211: user: warning: [2026-12-12T00:39:20.067324296Z]: [talos] task startContainerd (6/7): done, 1.034131221s
+192.168.56.211: kern:    info: [2026-12-12T00:39:20.117921698Z]: ata4: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: user: warning: [2026-12-12T00:39:20.152750211Z]: [talos] volume status {"component": "controller-runtime", "controller": "block.VolumeManagerController", "volume": "STATE", "phase": "waiting -> ready", "location": "/dev/sda3", "parentLocation": "/dev/sda"}
+192.168.56.211: kern:  notice: [2026-12-12T00:39:20.160588943Z]: XFS (sda3): Mounting V5 Filesystem 0fbf4671-24ce-4ab4-a4b7-3646e4c43988
+192.168.56.211: kern:    info: [2026-12-12T00:39:20.292659227Z]: XFS (sda3): Ending clean mount
+192.168.56.211: user: warning: [2026-12-12T00:39:20.295354918Z]: [talos] volume mount {"component": "controller-runtime", "controller": "block.MountController", "mount_request.id": "STATE", "volume": "STATE", "source": "/dev/sda3", "target": "/system/state", "filesystem": "xfs", "read_only": false, "secure": false, "no_exec": false, "disable_access_time": false, "detached": true}
+192.168.56.211: user: warning: [2026-12-12T00:39:20.296454829Z]: [talos] encryption salt established {"component": "controller-runtime", "controller": "secrets.EncryptionSaltController", "salt_checksum": "0dcc8cf6c740c81f2e09818f471007d535efdf9c4ab1ad459989b5c556894286"}
+192.168.56.211: user: warning: [2026-12-12T00:39:20.297223562Z]: [talos] node identity established {"component": "controller-runtime", "controller": "cluster.NodeIdentityController", "node_id": "EXVOOD1fcQOjx1tdsiny15niySQz4e51UJs7GaXqwhY"}
+192.168.56.211: kern:  notice: [2026-12-12T00:39:20.311596324Z]: XFS (sda3): Unmounting Filesystem 0fbf4671-24ce-4ab4-a4b7-3646e4c43988
+192.168.56.211: kern:    info: [2026-12-12T00:39:20.328288879Z]: e1000 0000:00:08.0 eth1: (PCI:33MHz:32-bit) 08:00:27:32:23:b3
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:08.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:20.328437216Z]: e1000 0000:00:08.0 eth1: Intel(R) PRO/1000 Network Connection
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:08.0
+192.168.56.211: user: warning: [2026-12-12T00:39:20.331769847Z]: [talos] volume unmount {"component": "controller-runtime", "controller": "block.MountController", "volume": "STATE", "source": "/dev/sda3", "target": "/system/state", "filesystem": "xfs"}
+192.168.56.211: kern:    info: [2026-12-12T00:39:20.442047197Z]: ata5: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: kern:    info: [2026-12-12T00:39:20.757548503Z]: ata6: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: user: warning: [2026-12-12T00:39:20.874447543Z]: [talos] controller failed {"component": "controller-runtime", "controller": "network.DNSResolveCacheController", "error": "error updating dns runner 'Network: udp, Addr: 127.0.0.53:53': error creating runner: error creating \"udp\" packet conn: listen udp4 127.0.0.53:53: bind: cannot assign requested address"}
+192.168.56.211: user: warning: [2026-12-12T00:39:21.037482175Z]: [talos] service[apid](Waiting): Waiting for api certificates, config to be ready
+192.168.56.211: user: warning: [2026-12-12T00:39:21.044349361Z]: [talos] service[syslogd](Running): Health check successful
+192.168.56.211: kern:    info: [2026-12-12T00:39:21.073581706Z]: ata7: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: kern:    info: [2026-12-12T00:39:21.389883983Z]: ata8: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: user: warning: [2026-12-12T00:39:21.565239805Z]: [talos] controller failed {"component": "controller-runtime", "controller": "network.DNSResolveCacheController", "error": "error updating dns runner 'Network: udp, Addr: 127.0.0.53:53': error creating runner: error creating \"udp\" packet conn: listen udp4 127.0.0.53:53: bind: cannot assign requested address"}
+192.168.56.211: kern:    info: [2026-12-12T00:39:21.701390446Z]: ata9: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: user: warning: [2026-12-12T00:39:22.013082236Z]: [talos] controller failed {"component": "controller-runtime", "controller": "network.DNSResolveCacheController", "error": "error updating dns runner 'Network: udp, Addr: 127.0.0.53:53': error creating runner: error creating \"udp\" packet conn: listen udp4 127.0.0.53:53: bind: cannot assign requested address"}
+192.168.56.211: kern:    info: [2026-12-12T00:39:22.020001922Z]: ata10: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: kern:    info: [2026-12-12T00:39:22.333664307Z]: ata11: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: user: warning: [2026-12-12T00:39:22.365608854Z]: [talos] controller failed {"component": "controller-runtime", "controller": "network.DNSResolveCacheController", "error": "error updating dns runner 'Network: udp, Addr: 127.0.0.53:53': error creating runner: error creating \"udp\" packet conn: listen udp4 127.0.0.53:53: bind: cannot assign requested address"}
+192.168.56.211: kern:    info: [2026-12-12T00:39:22.649860681Z]: ata12: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: user: warning: [2026-12-12T00:39:22.681830135Z]: [talos] controller failed {"component": "controller-runtime", "controller": "network.DNSResolveCacheController", "error": "error updating dns runner 'Network: udp, Addr: 127.0.0.53:53': error creating runner: error creating \"udp\" packet conn: listen udp4 127.0.0.53:53: bind: cannot assign requested address"}
+192.168.56.211: kern:    info: [2026-12-12T00:39:22.96630597Z]: ata13: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: user: warning: [2026-12-12T00:39:23.068374491Z]: [talos] controller failed {"component": "controller-runtime", "controller": "network.DNSResolveCacheController", "error": "error updating dns runner 'Network: udp, Addr: 127.0.0.53:53': error creating runner: error creating \"udp\" packet conn: listen udp4 127.0.0.53:53: bind: cannot assign requested address"}
+192.168.56.211: kern:    info: [2026-12-12T00:39:23.281833247Z]: ata14: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: kern:    info: [2026-12-12T00:39:23.597793289Z]: ata15: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: user: warning: [2026-12-12T00:39:23.665754008Z]: [talos] controller failed {"component": "controller-runtime", "controller": "network.DNSResolveCacheController", "error": "error updating dns runner 'Network: udp, Addr: 127.0.0.53:53': error creating runner: error creating \"udp\" packet conn: listen udp4 127.0.0.53:53: bind: cannot assign requested address"}
+192.168.56.211: kern:    info: [2026-12-12T00:39:23.914155602Z]: ata16: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: user: warning: [2026-12-12T00:39:24.150623295Z]: [talos] controller failed {"component": "controller-runtime", "controller": "network.DNSResolveCacheController", "error": "error updating dns runner 'Network: udp, Addr: 127.0.0.53:53': error creating runner: error creating \"udp\" packet conn: listen udp4 127.0.0.53:53: bind: cannot assign requested address"}
+192.168.56.211: kern:    info: [2026-12-12T00:39:24.233397993Z]: ata17: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: kern:    info: [2026-12-12T00:39:24.549560312Z]: ata18: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: user: warning: [2026-12-12T00:39:24.79329771Z]: [talos] controller failed {"component": "controller-runtime", "controller": "network.DNSResolveCacheController", "error": "error updating dns runner 'Network: udp, Addr: 127.0.0.53:53': error creating runner: error creating \"udp\" packet conn: listen udp4 127.0.0.53:53: bind: cannot assign requested address"}
+192.168.56.211: kern:    info: [2026-12-12T00:39:24.864669603Z]: ata19: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: kern:    info: [2026-12-12T00:39:25.18132957Z]: ata20: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: user: warning: [2026-12-12T00:39:25.245756386Z]: [talos] controller failed {"component": "controller-runtime", "controller": "network.DNSResolveCacheController", "error": "error updating dns runner 'Network: udp, Addr: 127.0.0.53:53': error creating runner: error creating \"udp\" packet conn: listen udp4 127.0.0.53:53: bind: cannot assign requested address"}
+192.168.56.211: kern:    info: [2026-12-12T00:39:25.493737834Z]: ata21: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: kern:    info: [2026-12-12T00:39:25.809712086Z]: ata22: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: user: warning: [2026-12-12T00:39:25.898674427Z]: [talos] controller failed {"component": "controller-runtime", "controller": "network.DNSResolveCacheController", "error": "error updating dns runner 'Network: udp, Addr: 127.0.0.53:53': error creating runner: error creating \"udp\" packet conn: listen udp4 127.0.0.53:53: bind: cannot assign requested address"}
+192.168.56.211: kern:    info: [2026-12-12T00:39:26.125600481Z]: ata23: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: kern:    info: [2026-12-12T00:39:26.441339714Z]: ata24: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: user: warning: [2026-12-12T00:39:26.47293266Z]: [talos] controller failed {"component": "controller-runtime", "controller": "network.DNSResolveCacheController", "error": "error updating dns runner 'Network: udp, Addr: 127.0.0.53:53': error creating runner: error creating \"udp\" packet conn: listen udp4 127.0.0.53:53: bind: cannot assign requested address"}
+192.168.56.211: kern:    info: [2026-12-12T00:39:26.758543193Z]: ata25: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: user: warning: [2026-12-12T00:39:26.855468085Z]: [talos] controller failed {"component": "controller-runtime", "controller": "network.DNSResolveCacheController", "error": "error updating dns runner 'Network: udp, Addr: 127.0.0.53:53': error creating runner: error creating \"udp\" packet conn: listen udp4 127.0.0.53:53: bind: cannot assign requested address"}
+192.168.56.211: kern:    info: [2026-12-12T00:39:27.069645929Z]: ata26: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: user: warning: [2026-12-12T00:39:27.29786389Z]: [talos] controller failed {"component": "controller-runtime", "controller": "network.DNSResolveCacheController", "error": "error updating dns runner 'Network: udp, Addr: 127.0.0.53:53': error creating runner: error creating \"udp\" packet conn: listen udp4 127.0.0.53:53: bind: cannot assign requested address"}
+192.168.56.211: kern:    info: [2026-12-12T00:39:27.386046652Z]: ata27: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: kern:    info: [2026-12-12T00:39:27.700970077Z]: ata28: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: user: warning: [2026-12-12T00:39:27.994236936Z]: [talos] controller failed {"component": "controller-runtime", "controller": "network.DNSResolveCacheController", "error": "error updating dns runner 'Network: udp, Addr: 127.0.0.53:53': error creating runner: error creating \"udp\" packet conn: listen udp4 127.0.0.53:53: bind: cannot assign requested address"}
+192.168.56.211: kern:    info: [2026-12-12T00:39:28.014352089Z]: ata29: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: kern:    info: [2026-12-12T00:39:28.330376504Z]: ata30: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: user: warning: [2026-12-12T00:39:28.409488436Z]: [talos] controller failed {"component": "controller-runtime", "controller": "network.DNSResolveCacheController", "error": "error updating dns runner 'Network: udp, Addr: 127.0.0.53:53': error creating runner: error creating \"udp\" packet conn: listen udp4 127.0.0.53:53: bind: cannot assign requested address"}
+192.168.56.211: kern:    info: [2026-12-12T00:39:28.64619956Z]: ata31: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: user: warning: [2026-12-12T00:39:28.907179247Z]: [talos] controller failed {"component": "controller-runtime", "controller": "network.DNSResolveCacheController", "error": "error updating dns runner 'Network: udp, Addr: 127.0.0.53:53': error creating runner: error creating \"udp\" packet conn: listen udp4 127.0.0.53:53: bind: cannot assign requested address"}
+192.168.56.211: kern:    info: [2026-12-12T00:39:28.960891389Z]: ata32: SATA link down (SStatus 0 SControl 300)
+192.168.56.211: kern:    info: [2026-12-12T00:39:29.019285936Z]: e1000 0000:00:03.0 enp0s3: renamed from eth0
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:03.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:29.027855654Z]: e1000 0000:00:08.0 enp0s8: renamed from eth1
+ SUBSYSTEM=pci
+ DEVICE=+pci:0000:00:08.0
+192.168.56.211: kern:    info: [2026-12-12T00:39:29.032457313Z]: intel_rapl_msr: PL4 support detected.
+192.168.56.211: user: warning: [2026-12-12T00:39:29.154040708Z]: [talos] service[udevd](Running): Health check successful
+192.168.56.211: user: warning: [2026-12-12T00:39:29.154340229Z]: [talos] task waitForUdevd (2/7): done, 10.121934149s
+192.168.56.211: user: warning: [2026-12-12T00:39:29.154555741Z]: [talos] phase earlyServices (2/8): done, 10.126482038s
+192.168.56.211: user: warning: [2026-12-12T00:39:29.154741387Z]: [talos] phase meta (3/8): 1 tasks(s)
+192.168.56.211: user: warning: [2026-12-12T00:39:29.154939099Z]: [talos] task reloadMeta (1/1): starting
+192.168.56.211: kern:    info: [2026-12-12T00:39:29.171107639Z]: 8021q: adding VLAN 0 to HW filter on device enp0s3
+192.168.56.211: user: warning: [2026-12-12T00:39:29.172896431Z]: [talos] link state changed {"component": "controller-runtime", "controller": "network.LinkStatusController", "link": "enp0s3", "up": true}
+192.168.56.211: kern:    info: [2026-12-12T00:39:29.177788262Z]: 8021q: adding VLAN 0 to HW filter on device enp0s8
+192.168.56.211: user: warning: [2026-12-12T00:39:29.180927972Z]: [talos] link state changed {"component": "controller-runtime", "controller": "network.LinkStatusController", "link": "enp0s8", "up": true}
+192.168.56.211: kern:    info: [2026-12-12T00:39:29.185908856Z]: e1000: enp0s3 NIC Link is Up 1000 Mbps Full Duplex, Flow Control: RX
+192.168.56.211: kern:    info: [2026-12-12T00:39:29.18676791Z]: e1000: enp0s8 NIC Link is Up 1000 Mbps Full Duplex, Flow Control: RX
+192.168.56.211: user: warning: [2026-12-12T00:39:29.197621838Z]: [talos] setting resolvers {"component": "controller-runtime", "controller": "network.ResolverSpecController", "resolvers": ["10.0.2.3"], "search_domains": ["."]}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.20737661Z]: [talos] assigned address {"component": "controller-runtime", "controller": "network.AddressSpecController", "address": "10.0.2.15/24", "link": "enp0s3"}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.207909741Z]: [talos] assigned address {"component": "controller-runtime", "controller": "network.AddressSpecController", "address": "192.168.56.211/24", "link": "enp0s8"}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.238420623Z]: [talos] updated dns server nameservers {"component": "dns-resolve-cache", "addrs": ["10.0.2.3:53"]}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.256054321Z]: [talos] META: loading from /dev/sda2
+192.168.56.211: user: warning: [2026-12-12T00:39:29.260435572Z]: [talos] META: loaded 1 keys
+192.168.56.211: user: warning: [2026-12-12T00:39:29.26489905Z]: [talos] task reloadMeta (1/1): done, 109.886214ms
+192.168.56.211: user: warning: [2026-12-12T00:39:29.265743644Z]: [talos] phase meta (3/8): done, 110.922451ms
+192.168.56.211: user: warning: [2026-12-12T00:39:29.266449179Z]: [talos] phase dashboard (5/8): 1 tasks(s)
+192.168.56.211: user: warning: [2026-12-12T00:39:29.267075686Z]: [talos] task startDashboard (1/1): starting
+192.168.56.211: user: warning: [2026-12-12T00:39:29.267640234Z]: [talos] service[dashboard](Starting): Starting service
+192.168.56.211: user: warning: [2026-12-12T00:39:29.268166879Z]: [talos] service[dashboard](Waiting): Waiting for service "machined" to be "up", file "/system/run/machined/machine.sock" to exist
+192.168.56.211: user: warning: [2026-12-12T00:39:29.269476577Z]: [talos] task startDashboard (1/1): done, 2.388954ms
+192.168.56.211: user: warning: [2026-12-12T00:39:29.26990092Z]: [talos] phase dashboard (5/8): done, 3.43686ms
+192.168.56.211: user: warning: [2026-12-12T00:39:29.27033643Z]: [talos] phase config (8/8): 1 tasks(s)
+192.168.56.211: user: warning: [2026-12-12T00:39:29.270749833Z]: [talos] task loadConfig (1/1): starting
+192.168.56.211: user: warning: [2026-12-12T00:39:29.271193342Z]: [talos] service[dashboard](Preparing): Running pre state
+192.168.56.211: user: warning: [2026-12-12T00:39:29.272299729Z]: [talos] service[dashboard](Preparing): Creating service runner
+192.168.56.211: user: warning: [2026-12-12T00:39:29.281307301Z]: [talos] service[dashboard](Running): Process Process(["/sbin/dashboard"]) started with PID 244
+192.168.56.211: kern:  notice: [2026-12-12T00:39:29.287849902Z]: XFS (sda3): Mounting V5 Filesystem 0fbf4671-24ce-4ab4-a4b7-3646e4c43988
+192.168.56.211: kern:    info: [2026-12-12T00:39:29.291608512Z]: XFS (sda3): Ending clean mount
+192.168.56.211: user: warning: [2026-12-12T00:39:29.292312565Z]: [talos] volume mount {"component": "controller-runtime", "controller": "block.MountController", "mount_request.id": "STATE", "volume": "STATE", "source": "/dev/sda3", "target": "/system/state", "filesystem": "xfs", "read_only": true, "secure": false, "no_exec": false, "disable_access_time": false, "detached": true}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.292912028Z]: [talos] volume remounted {"component": "controller-runtime", "controller": "block.MountController", "mount_request.id": "STATE", "volume": "STATE", "read_only": "true -> false"}
+192.168.56.211: kern:  notice: [2026-12-12T00:39:29.30612321Z]: XFS (sda3): Unmounting Filesystem 0fbf4671-24ce-4ab4-a4b7-3646e4c43988
+192.168.56.211: user: warning: [2026-12-12T00:39:29.310617913Z]: [talos] machine config loaded successfully {"component": "controller-runtime", "controller": "config.AcquireController", "sources": ["state"]}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.310647726Z]: [talos] task loadConfig (1/1): done, 39.862642ms
+192.168.56.211: user: warning: [2026-12-12T00:39:29.310658393Z]: [talos] phase config (8/8): done, 40.272509ms
+192.168.56.211: user: warning: [2026-12-12T00:39:29.310666925Z]: [talos] initialize sequence: done: 10.342694271s
+192.168.56.211: user: warning: [2026-12-12T00:39:29.310698532Z]: [talos] install sequence: 0 phase(s)
+192.168.56.211: user: warning: [2026-12-12T00:39:29.310705997Z]: [talos] install sequence: done: 2.998µs
+192.168.56.211: user: warning: [2026-12-12T00:39:29.310714741Z]: [talos] boot sequence: 9 phase(s)
+192.168.56.211: user: warning: [2026-12-12T00:39:29.310723039Z]: [talos] phase memorySizeCheck (1/9): 1 tasks(s)
+192.168.56.211: user: warning: [2026-12-12T00:39:29.310731634Z]: [talos] task memorySizeCheck (1/1): starting
+192.168.56.211: user: warning: [2026-12-12T00:39:29.310803106Z]: [talos] task memorySizeCheck (1/1): NOTE: recommended memory size is 1848 MiB
+192.168.56.211: user: warning: [2026-12-12T00:39:29.310808839Z]: [talos] task memorySizeCheck (1/1): NOTE: current total memory size is 925 MiB
+192.168.56.211: user: warning: [2026-12-12T00:39:29.31081927Z]: [talos] task memorySizeCheck (1/1): done, 73.173µs
+192.168.56.211: user: warning: [2026-12-12T00:39:29.310826014Z]: [talos] phase memorySizeCheck (1/9): done, 82.959µs
+192.168.56.211: user: warning: [2026-12-12T00:39:29.310833379Z]: [talos] phase diskSizeCheck (2/9): 1 tasks(s)
+192.168.56.211: user: warning: [2026-12-12T00:39:29.310840899Z]: [talos] task diskSizeCheck (1/1): starting
+192.168.56.211: user: warning: [2026-12-12T00:39:29.311469374Z]: [talos] kubeprism KubePrism is enabled {"component": "controller-runtime", "controller": "k8s.KubePrismController", "endpoint": "127.0.0.1:7445"}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.312552228Z]: [talos] service[cri](Starting): Starting service
+192.168.56.211: user: warning: [2026-12-12T00:39:29.312584996Z]: [talos] service[cri](Waiting): Waiting for volumes /var/lib, /var/lib/cni, CRI, /var/run, /var/run/lock, /opt to be mounted, service "sandboxd" to be "up", network, /etc files ["machine-id" "cri/conf.d/cri.toml" "cri/conf.d/base-spec.json"] to be ready, unattended install
+192.168.56.211: user: warning: [2026-12-12T00:39:29.314988489Z]: [talos] assigned address {"component": "controller-runtime", "controller": "network.AddressSpecController", "address": "169.254.116.108/32", "link": "lo"}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.315174592Z]: [talos] setting hostname {"component": "controller-runtime", "controller": "network.HostnameSpecController", "hostname": "talos-84o-cj6", "domainname": ""}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.316463537Z]: [talos] starting discovery client {"component": "controller-runtime", "controller": "cluster.DiscoveryServiceController", "name": "default", "endpoint": "discovery.talos.dev:443", "insecure": false}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.320478512Z]: [talos] setting hostname {"component": "controller-runtime", "controller": "network.HostnameSpecController", "hostname": "talos-84o-cj6", "domainname": ""}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.330876349Z]: [talos] volume unmount {"component": "controller-runtime", "controller": "block.MountController", "volume": "STATE", "source": "/dev/sda3", "target": "/system/state", "filesystem": "xfs"}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.335150818Z]: [talos] service[apid](Preparing): Running pre state
+192.168.56.211: user: warning: [2026-12-12T00:39:29.335283334Z]: [talos] service[apid](Preparing): Creating service runner
+192.168.56.211: user: warning: [2026-12-12T00:39:29.546151408Z]: [talos] service[apid](Running): Started task apid (PID 293) for container apid
+192.168.56.211: user: warning: [2026-12-12T00:39:29.655132426Z]: [talos] growing XFS filesystem {"component": "controller-runtime", "controller": "block.VolumeManagerController", "volume": "EPHEMERAL", "device": "/dev/sda4"}
+192.168.56.211: kern:  notice: [2026-12-12T00:39:29.655548376Z]: XFS (sda4): Mounting V5 Filesystem c0a89144-ee6b-404a-82ce-f9956e1737b2
+192.168.56.211: kern:  notice: [2026-12-12T00:39:29.66333117Z]: XFS (sda4): Starting recovery (logdev: internal)
+192.168.56.211: kern:  notice: [2026-12-12T00:39:29.666995587Z]: XFS (sda4): Ending recovery (logdev: internal)
+192.168.56.211: user: warning: [2026-12-12T00:39:29.667599609Z]: [talos] mounting "/dev/sda4" to "/tmp/talos-growfs-174511411" {"component": "controller-runtime", "controller": "block.VolumeManagerController", "volume": "EPHEMERAL"}
+192.168.56.211: kern:  notice: [2026-12-12T00:39:29.669416189Z]: XFS (sda4): Unmounting Filesystem c0a89144-ee6b-404a-82ce-f9956e1737b2
+192.168.56.211: user: warning: [2026-12-12T00:39:29.67632006Z]: [talos] volume status {"component": "controller-runtime", "controller": "block.VolumeManagerController", "volume": "EPHEMERAL", "phase": "waiting -> ready", "location": "/dev/sda4", "parentLocation": "/dev/sda"}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.676594418Z]: [talos] task diskSizeCheck (1/1): disk size is OK
+192.168.56.211: user: warning: [2026-12-12T00:39:29.676602932Z]: [talos] task diskSizeCheck (1/1): disk size is 37796 MiB
+192.168.56.211: user: warning: [2026-12-12T00:39:29.676618325Z]: [talos] task diskSizeCheck (1/1): done, 365.671752ms
+192.168.56.211: user: warning: [2026-12-12T00:39:29.676629565Z]: [talos] phase diskSizeCheck (2/9): done, 365.685501ms
+192.168.56.211: user: warning: [2026-12-12T00:39:29.676637992Z]: [talos] phase env (3/9): 2 tasks(s)
+192.168.56.211: user: warning: [2026-12-12T00:39:29.676647572Z]: [talos] task waitForCARoots (2/2): starting
+192.168.56.211: user: warning: [2026-12-12T00:39:29.676772834Z]: [talos] task setUserEnvVars (1/2): starting
+192.168.56.211: user: warning: [2026-12-12T00:39:29.676790489Z]: [talos] task setUserEnvVars (1/2): done, 15.754µs
+192.168.56.211: user: warning: [2026-12-12T00:39:29.676802148Z]: [talos] task waitForCARoots (2/2): done, 141.952µs
+192.168.56.211: user: warning: [2026-12-12T00:39:29.676811254Z]: [talos] phase env (3/9): done, 152.716µs
+192.168.56.211: user: warning: [2026-12-12T00:39:29.676821679Z]: [talos] phase dbus (4/9): 1 tasks(s)
+192.168.56.211: user: warning: [2026-12-12T00:39:29.676831504Z]: [talos] task startDBus (1/1): starting
+192.168.56.211: user: warning: [2026-12-12T00:39:29.678219191Z]: [talos] TPM device is not available, skipping PCR extension
+192.168.56.211: user: warning: [2026-12-12T00:39:29.678233141Z]: [talos] TPM is locked to block any disk encryption operation (if available) {"component": "controller-runtime", "controller": "hardware.PCRStatusController"}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.678682749Z]: [talos] task startDBus (1/1): done, 1.824913ms
+192.168.56.211: user: warning: [2026-12-12T00:39:29.678695611Z]: [talos] phase dbus (4/9): done, 1.841447ms
+192.168.56.211: user: warning: [2026-12-12T00:39:29.678707961Z]: [talos] phase ephemeral (5/9): 1 tasks(s)
+192.168.56.211: user: warning: [2026-12-12T00:39:29.678717896Z]: [talos] task mountEphemeralPartition (1/1): starting
+192.168.56.211: kern:  notice: [2026-12-12T00:39:29.679569443Z]: XFS (sda4): Mounting V5 Filesystem c0a89144-ee6b-404a-82ce-f9956e1737b2
+192.168.56.211: kern:    info: [2026-12-12T00:39:29.685633506Z]: XFS (sda4): Ending clean mount
+192.168.56.211: user: warning: [2026-12-12T00:39:29.686427041Z]: [talos] mounting "/dev/sda4" to "/var" {"component": "controller-runtime", "controller": "block.MountController", "mount_request.id": "EPHEMERAL"}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.686620447Z]: [talos] volume mount {"component": "controller-runtime", "controller": "block.MountController", "mount_request.id": "EPHEMERAL", "volume": "EPHEMERAL", "source": "/dev/sda4", "target": "/var", "filesystem": "xfs", "read_only": false, "secure": true, "no_exec": false, "disable_access_time": false, "detached": false}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.687731524Z]: [talos] task mountEphemeralPartition (1/1): done, 8.975301ms
+192.168.56.211: user: warning: [2026-12-12T00:39:29.687746125Z]: [talos] phase ephemeral (5/9): done, 8.995776ms
+192.168.56.211: user: warning: [2026-12-12T00:39:29.687758507Z]: [talos] phase promotableVolumes (6/9): 1 tasks(s)
+192.168.56.211: user: warning: [2026-12-12T00:39:29.687767449Z]: [talos] task mountPromotableSystemPartitions (1/1): starting
+192.168.56.211: user: warning: [2026-12-12T00:39:29.687786902Z]: [talos] task mountPromotableSystemPartitions (1/1): done, 9.547µs
+192.168.56.211: user: warning: [2026-12-12T00:39:29.687794732Z]: [talos] phase promotableVolumes (6/9): done, 19.399µs
+192.168.56.211: user: warning: [2026-12-12T00:39:29.687805534Z]: [talos] phase userDisks (7/9): 1 tasks(s)
+192.168.56.211: user: warning: [2026-12-12T00:39:29.687813113Z]: [talos] task mountUserDisks (1/1): starting
+192.168.56.211: user: warning: [2026-12-12T00:39:29.687836747Z]: [talos] task mountUserDisks (1/1): done, 14.937µs
+192.168.56.211: user: warning: [2026-12-12T00:39:29.687843628Z]: [talos] phase userDisks (7/9): done, 22.315µs
+192.168.56.211: user: warning: [2026-12-12T00:39:29.687855771Z]: [talos] phase userSetup (8/9): 1 tasks(s)
+192.168.56.211: user: warning: [2026-12-12T00:39:29.68786349Z]: [talos] task writeUserFiles (1/1): starting
+192.168.56.211: user: warning: [2026-12-12T00:39:29.687876187Z]: [talos] task writeUserFiles (1/1): done, 4.283µs
+192.168.56.211: user: warning: [2026-12-12T00:39:29.687883382Z]: [talos] phase userSetup (8/9): done, 10.974µs
+192.168.56.211: user: warning: [2026-12-12T00:39:29.687894254Z]: [talos] phase startEverything (9/9): 1 tasks(s)
+192.168.56.211: user: warning: [2026-12-12T00:39:29.687902043Z]: [talos] task startAllServices (1/1): starting
+192.168.56.211: user: warning: [2026-12-12T00:39:29.687919379Z]: [talos] task startAllServices (1/1): waiting for 9 services
+192.168.56.211: user: warning: [2026-12-12T00:39:29.687951876Z]: [talos] task startAllServices (1/1): service "apid" to be up/finished, service "auditd" to be up/finished, service "containerd" to be up/finished, service "cri" to be up/finished, service "dashboard" to be up/finished, service "machined" to be up/finished, service "sandboxd" to be up/finished, service "syslogd" to be up/finished, service "udevd" to be up/finished
+192.168.56.211: user: warning: [2026-12-12T00:39:29.696491221Z]: [talos] creating directory tree "/var/system/overlays/opt-diff" {"component": "controller-runtime", "controller": "block.MountController"}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.696527558Z]: [talos] creating directory tree "/var/system/overlays/opt-workdir" {"component": "controller-runtime", "controller": "block.MountController"}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.696773665Z]: [talos] service[kubelet](Starting): Starting service
+192.168.56.211: user: warning: [2026-12-12T00:39:29.696804807Z]: [talos] service[kubelet](Waiting): Waiting for volumes /var/lib, KUBELET, LOG, /var/log/audit, /var/log/containers, /var/log/pods, /var/lib/kubelet/seccomp, /var/lib/kubelet/seccomp/profiles, /var/log/audit/kube, /var/mnt to be mounted, service "cri" to be "up", time sync, network
+192.168.56.211: user: warning: [2026-12-12T00:39:29.697754247Z]: [talos] mounting "" to "/opt" {"component": "controller-runtime", "controller": "block.MountController"}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.697796341Z]: [talos] overlay mount {"component": "controller-runtime", "controller": "block.MountController", "volume": "/opt", "target": "/opt", "parent": "EPHEMERAL"}
+192.168.56.211: user: warning: [2026-12-12T00:39:29.698365146Z]: [talos] service[cri](Preparing): Running pre state
+192.168.56.211: user: warning: [2026-12-12T00:39:29.698390751Z]: [talos] service[cri](Preparing): Creating service runner
+192.168.56.211: user: warning: [2026-12-12T00:39:29.751757011Z]: [talos] service[cri](Running): Process Process(["/bin/containerd" "--address" "/run/containerd/containerd.sock" "--config" "/etc/cri/containerd.toml"]) started with PID 337
+192.168.56.211: user: warning: [2026-12-12T00:39:29.853948982Z]: [talos] created route {"component": "controller-runtime", "controller": "network.RouteSpecController", "destination": "default", "gateway": "10.0.2.2", "table": "main", "link": "enp0s3", "priority": 1024, "family": "inet4", "type": "unicast"}
+192.168.56.211: user: warning: [2026-12-12T00:39:30.167563264Z]: [talos] storage devices settled {"component": "controller-runtime", "controller": "block.DiscoveredVolumesStatusController", "duration": "1.003580676s", "devices": 215}
+192.168.56.211: user: warning: [2026-12-12T00:39:30.23373071Z]: [talos] established NTS session {"component": "controller-runtime", "controller": "time.SyncController", "server": "time.cloudflare.com"}
+192.168.56.211: user: warning: [2026-12-12T00:39:30.246020493Z]: [talos] adjusting time (jump) by -6.523227079s via time.cloudflare.com, state TIME_OK, status STA_NANO {"component": "controller-runtime", "controller": "time.SyncController"}
+192.168.56.211: user: warning: [2026-12-12T00:39:30.246366172Z]: [talos] synchronized RTC with system clock {"component": "controller-runtime", "controller": "time.SyncController"}
+192.168.56.211: user: warning: [2026-12-12T00:39:30.344597478Z]: [talos] service[apid](Running): Health check successful
+192.168.56.211: user: warning: [2026-12-12T00:39:30.697486266Z]: [talos] service[kubelet](Waiting): Waiting for service "cri" to be "up"
+192.168.56.211: user: warning: [2026-12-12T00:39:30.700450296Z]: [talos] service[cri](Running): Health check successful
+192.168.56.211: user: warning: [2026-12-12T00:39:30.700642374Z]: [talos] task startAllServices (1/1): done, 1.01259615s
+192.168.56.211: user: warning: [2026-12-12T00:39:30.700683014Z]: [talos] phase startEverything (9/9): done, 1.012635488s
+192.168.56.211: user: warning: [2026-12-12T00:39:30.700700946Z]: [talos] boot sequence: done: 1.389485894s
+192.168.56.211: user: warning: [2026-12-12T00:39:30.700751198Z]: [talos] service[kubelet](Preparing): Running pre state
+192.168.56.211: user: warning: [2026-12-12T00:39:30.701304988Z]: [talos] connected to the container runtime, containers can now be started {"component": "controller-runtime", "controller": "containers.RuntimeController"}
+192.168.56.211: user: warning: [2026-12-12T00:39:30.71984097Z]: [talos] service[kubelet](Preparing): Creating service runner
+192.168.56.211: user: warning: [2026-12-12T00:39:30.823890853Z]: [talos] service[kubelet](Running): Started task kubelet (PID 55) for container kubelet
+192.168.56.211: user: warning: [2026-12-12T00:39:32.742717179Z]: [talos] service[kubelet](Running): Health check successful
+192.168.56.211: user: warning: [2026-12-12T00:39:32.751026223Z]: [talos] machine is running and ready {"component": "controller-runtime", "controller": "runtime.MachineStatusController"}
