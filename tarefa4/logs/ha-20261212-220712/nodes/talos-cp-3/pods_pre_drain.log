@@ -1,0 +1,35 @@
+=== Pods antes do drain (talos-xa3-5if / talos-cp-3) — 2026-12-12T22:15:04-03:00 ===
+NAMESPACE            NAME                                      READY   STATUS    RESTARTS        AGE     IP               NODE            NOMINATED NODE   READINESS GATES
+default              app-api-f6c4786bd-jnnpp                   1/1     Running   0               6m2s    10.244.4.34      talos-84o-cj6   <none>           <none>
+default              app-api-f6c4786bd-scn62                   1/1     Running   0               5m9s    10.244.1.49      talos-xmr-vr2   <none>           <none>
+default              app-web-59c6775f58-2zswh                  1/1     Running   0               5m9s    10.244.1.51      talos-xmr-vr2   <none>           <none>
+default              app-web-59c6775f58-lqk4p                  1/1     Running   0               6m2s    10.244.4.36      talos-84o-cj6   <none>           <none>
+default              nginx-web-69798ccdb6-27vm9                1/1     Running   0               5m9s    10.244.1.48      talos-xmr-vr2   <none>           <none>
+default              nginx-web-69798ccdb6-82z94                1/1     Running   0               6m2s    10.244.4.38      talos-84o-cj6   <none>           <none>
+default              nginx-web-69798ccdb6-w7vqn                1/1     Running   0               6m2s    10.244.4.35      talos-84o-cj6   <none>           <none>
+default              postgres-db-654f6675b6-l9th6              1/1     Running   0               5m9s    10.244.5.29      talos-z8f-e8j   <none>           <none>
+kube-system          coredns-f98564579-df8ns                   1/1     Running   5 (3h27m ago)   26h     10.244.2.7       talos-xa3-5if   <none>           <none>
+kube-system          coredns-f98564579-gx588                   1/1     Running   0               3m9s    10.244.0.6       talos-deq-4wg   <none>           <none>
+kube-system          kube-apiserver-talos-deq-4wg              1/1     Running   0               101m    192.168.56.201   talos-deq-4wg   <none>           <none>
+kube-system          kube-apiserver-talos-o1w-ftw              1/1     Running   0               29s     192.168.56.202   talos-o1w-ftw   <none>           <none>
+kube-system          kube-apiserver-talos-xa3-5if              1/1     Running   0               99m     192.168.56.203   talos-xa3-5if   <none>           <none>
+kube-system          kube-controller-manager-talos-deq-4wg     1/1     Running   0               98m     192.168.56.201   talos-deq-4wg   <none>           <none>
+kube-system          kube-controller-manager-talos-o1w-ftw     1/1     Running   0               29s     192.168.56.202   talos-o1w-ftw   <none>           <none>
+kube-system          kube-controller-manager-talos-xa3-5if     1/1     Running   0               97m     192.168.56.203   talos-xa3-5if   <none>           <none>
+kube-system          kube-flannel-8sdb5                        1/1     Running   0               5m55s   192.168.56.212   talos-xmr-vr2   <none>           <none>
+kube-system          kube-flannel-m4mkd                        1/1     Running   0               3h28m   192.168.56.201   talos-deq-4wg   <none>           <none>
+kube-system          kube-flannel-nfmdb                        1/1     Running   7 (3h27m ago)   27h     192.168.56.203   talos-xa3-5if   <none>           <none>
+kube-system          kube-flannel-pbf8g                        1/1     Running   0               6m50s   192.168.56.211   talos-84o-cj6   <none>           <none>
+kube-system          kube-flannel-qwx5t                        1/1     Running   0               99s     192.168.56.202   talos-o1w-ftw   <none>           <none>
+kube-system          kube-flannel-wwf6b                        1/1     Running   0               4m1s    192.168.56.213   talos-z8f-e8j   <none>           <none>
+kube-system          kube-proxy-2g294                          1/1     Running   0               5m43s   192.168.56.212   talos-xmr-vr2   <none>           <none>
+kube-system          kube-proxy-g54lc                          1/1     Running   0               99s     192.168.56.202   talos-o1w-ftw   <none>           <none>
+kube-system          kube-proxy-jfxlq                          1/1     Running   0               95m     192.168.56.203   talos-xa3-5if   <none>           <none>
+kube-system          kube-proxy-jh8zp                          1/1     Running   0               6m51s   192.168.56.211   talos-84o-cj6   <none>           <none>
+kube-system          kube-proxy-lsqsf                          1/1     Running   0               96m     192.168.56.201   talos-deq-4wg   <none>           <none>
+kube-system          kube-proxy-thb2h                          1/1     Running   0               4m      192.168.56.213   talos-z8f-e8j   <none>           <none>
+kube-system          kube-scheduler-talos-deq-4wg              1/1     Running   0               97m     192.168.56.201   talos-deq-4wg   <none>           <none>
+kube-system          kube-scheduler-talos-o1w-ftw              1/1     Running   0               29s     192.168.56.202   talos-o1w-ftw   <none>           <none>
+kube-system          kube-scheduler-talos-xa3-5if              1/1     Running   0               96m     192.168.56.203   talos-xa3-5if   <none>           <none>
+local-path-storage   local-path-provisioner-78d698bbc5-bw4tk   1/1     Running   0               6m2s    10.244.4.37      talos-84o-cj6   <none>           <none>
+traefik              traefik-55974d678c-k284s                  1/1     Running   0               5m8s    10.244.1.50      talos-xmr-vr2   <none>           <none>

@@ -1,0 +1,105 @@
+192.168.56.213: pulled image factory.talos.dev/metal-installer/376567988ad370138ad8b2698212367b8edcb69b5fd68c80be1f2ec7d603b4ba@sha256:53d3b1b49c9a6f15607c87a9cf67b29719b5958489ddb943f878290824cad618
+192.168.56.213: 2026/12/13 01:11:01 running Talos installer v1.15.0-rc.0
+192.168.56.213: 2026/12/13 01:11:01 running pre-flight checks
+192.168.56.213: 2026/12/13 01:11:01 host Talos version: v1.14.5
+192.168.56.213: 2026/12/13 01:11:01 all pre-flight checks successful
+192.168.56.213: 2026/12/13 01:11:01 probing bootloader on "/dev/sda"
+192.168.56.213: 2026/12/13 01:11:01 GRUB: BOOT partition not found, skipping probing
+192.168.56.213: 2026/12/13 01:11:01 sd-boot: found UKI files: [Talos-v1.14.5.efi]
+192.168.56.213: 2026/12/13 01:11:01 sd-boot: LoaderEntryDefault: Talos-v1.14.5.efi
+192.168.56.213: 2026/12/13 01:11:01 sd-boot: LoaderEntrySelected: talos-v1.14.5.efi
+192.168.56.213: 2026/12/13 01:11:01 sd-boot: LoaderEntryOneShot:
+192.168.56.213: 2026/12/13 01:11:01 sd-boot: LoaderEntryRebootReason: shutdown
+192.168.56.213: 2026/12/13 01:11:01 sd-boot: booted entry: talos-v1.14.5.efi, next boot entry: Talos-v1.14.5.efi
+192.168.56.213: 2026/12/13 01:11:01 found sd-boot bootloader on "/dev/sda"
+192.168.56.213: 2026/12/13 01:11:01 sd-boot: found existing UKIs during upgrade: [Talos-v1.14.5.efi]
+192.168.56.213: 2026/12/13 01:11:01 copying /usr/install/amd64/vmlinuz.efi to /boot/EFI/EFI/Linux/Talos-v1.15.0-rc.0.efi
+192.168.56.213: 2026/12/13 01:11:02 copying /usr/install/amd64/systemd-boot.efi to /boot/EFI/EFI/boot/BOOTX64.efi
+192.168.56.213: 2026/12/13 01:11:02 updating EFI variables
+192.168.56.213: 2026/12/13 01:11:02 using disk gpt with partition 1 and UUID 1c4d696f-4b46-4396-8cbf-061d9f1e19bb
+192.168.56.213: 2026/12/13 01:11:02 Current BootOrder: [0 2]
+192.168.56.213: 2026/12/13 01:11:02 Existing boot entries: [0 2 3]
+192.168.56.213: 2026/12/13 01:11:02 Found existing Talos Linux UKI boot entries: [3]
+192.168.56.213: 2026/12/13 01:11:02 created Talos Linux UKI boot entry at index 3
+192.168.56.213: 2026/12/13 01:11:02 META: loading from /dev/sda2
+192.168.56.213: 2026/12/13 01:11:02 META: loaded 1 keys
+192.168.56.213: 2026/12/13 01:11:02 META: saving to /dev/sda2
+192.168.56.213: 2026/12/13 01:11:02 META: saved 3 keys
+192.168.56.213: 2026/12/13 01:11:02 installation of v1.15.0-rc.0 complete
+192.168.56.213: Exit code: 0
+192.168.56.213: upgrade completed
+"192.168.56.213": waiting for actor ID
+"192.168.56.213": actor ID: 376a1184-8601-44ae-9d0e-2acc832b724f
+"192.168.56.213": sequence: reboot action: START
+"192.168.56.213": error: reboot sequence completed
+"192.168.56.213": phase: cleanup action: START
+"192.168.56.213": task: stopAllPods action: START
+"192.168.56.213": task: stopAllPods action: STOP
+"192.168.56.213": phase: cleanup action: STOP
+"192.168.56.213": phase: preShutdown action: START
+"192.168.56.213": task: preShutdownServices action: START
+"192.168.56.213": task: preShutdownServices action: STOP
+"192.168.56.213": phase: preShutdown action: STOP
+"192.168.56.213": phase: dbus action: START
+"192.168.56.213": task: stopDBus action: START
+"192.168.56.213": task: stopDBus action: STOP
+"192.168.56.213": phase: dbus action: STOP
+"192.168.56.213": phase: denyNewServices action: START
+"192.168.56.213": task: denyNewServices action: START
+"192.168.56.213": task: denyNewServices action: STOP
+"192.168.56.213": phase: denyNewServices action: STOP
+"192.168.56.213": phase: stopContainers action: START
+"192.168.56.213": task: teardownContainerLifecycle action: START
+"192.168.56.213": task: teardownContainerLifecycle action: STOP
+"192.168.56.213": phase: stopContainers action: STOP
+"192.168.56.213": phase: stopServices action: START
+"192.168.56.213": task: stopServicesForUpgrade action: START
+"192.168.56.213": task: stopServicesForUpgrade action: STOP
+"192.168.56.213": phase: stopServices action: STOP
+"192.168.56.213": phase: umount action: START
+"192.168.56.213": task: unmountPodMounts action: START
+"192.168.56.213": task: unmountPodMounts action: STOP
+"192.168.56.213": phase: umount action: STOP
+"192.168.56.213": phase: unmountBind action: START
+"192.168.56.213": task: unmountSystemDiskBindMounts action: START
+"192.168.56.213": task: unmountSystemDiskBindMounts action: STOP
+"192.168.56.213": phase: unmountBind action: STOP
+"192.168.56.213": phase: unmountPromotable action: START
+"192.168.56.213": task: unmountPromotableSystemPartitions action: START
+"192.168.56.213": task: unmountPromotableSystemPartitions action: STOP
+"192.168.56.213": phase: unmountPromotable action: STOP
+"192.168.56.213": phase: unmountSystem action: START
+"192.168.56.213": task: unmountEphemeralPartition action: START
+"192.168.56.213": task: unmountEphemeralPartition action: STOP
+"192.168.56.213": phase: unmountSystem action: STOP
+"192.168.56.213": phase: volumeFinalize action: START
+"192.168.56.213": task: teardownLifecycle action: START
+"192.168.56.213": task: teardownLifecycle action: STOP
+"192.168.56.213": phase: volumeFinalize action: STOP
+"192.168.56.213": phase: stopEverything action: START
+"192.168.56.213": task: stopAllServices action: START
+"192.168.56.213": error: stopAllServices task completed
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": unavailable, retrying...
+"192.168.56.213": events check condition met
+"192.168.56.213": post check passed

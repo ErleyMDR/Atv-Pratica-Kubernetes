@@ -832,3 +832,79 @@ is_control_plane_vm() {
   done
   return 1
 }
+
+get_node_k8s_version() {
+  local node_name="$1"
+  kubectl get node "${node_name}" -o jsonpath='{.status.nodeInfo.kubeletVersion}' 2>/dev/null || true
+}
+
+get_node_talos_version() {
+  local node_ip="$1"
+  talosctl --talosconfig "${TALOSCONFIG_PATH}" --endpoints "${node_ip}" --nodes "${node_ip}" version --short 2>/dev/null \
+    | awk '/^Server:/{s=1; next} s && $1 == "Tag:" {print $2; exit}'
+}
+
+get_local_pv_nodes() {
+  kubectl get pv -o jsonpath='{range .items[*]}{.spec.nodeAffinity.required.nodeSelectorTerms[0].matchExpressions[0].values[0]}{"\n"}{end}' 2>/dev/null \
+    | sed '/^$/d' | sort -u || true
+}
+
+get_default_talos_installer_image() {
+  local target_ver="$1"
+  local repo_base=""
+  if [[ -f "${CLUSTER_DIR}/controlplane.yaml" ]]; then
+    repo_base=$(grep -oE 'factory\.talos\.dev/metal-installer/[a-f0-9]+' "${CLUSTER_DIR}/controlplane.yaml" 2>/dev/null | head -n 1 || true)
+  fi
+  repo_base="${repo_base:-factory.talos.dev/metal-installer/376567988ad370138ad8b2698212367b8edcb69b5fd68c80be1f2ec7d603b4ba}"
+  echo "${repo_base}:${target_ver}"
+}
+
+# Monta a fila ordenada segura para drain + talosctl upgrade:
+#   1) Workers sem PV local  2) Workers com PV local  3) CPs secundários  4) CP bootstrap
+ORDERED_UPGRADE_VMS=()
+ORDERED_UPGRADE_IPS=()
+
+build_ordered_upgrade_queue() {
+  ORDERED_UPGRADE_VMS=()
+  ORDERED_UPGRADE_IPS=()
+
+  local pv_nodes
+  pv_nodes=$(get_local_pv_nodes)
+
+  local i k8s_node
+  local workers_no_pv_vm=() workers_no_pv_ip=()
+  local workers_pv_vm=() workers_pv_ip=()
+
+  for i in "${!WORKER_NAMES[@]}"; do
+    k8s_node=$(get_k8s_node_by_ip "${WORKER_IPS[$i]}")
+    if [[ -n "${k8s_node}" ]] && echo "${pv_nodes}" | grep -qx "${k8s_node}"; then
+      workers_pv_vm+=("${WORKER_NAMES[$i]}")
+      workers_pv_ip+=("${WORKER_IPS[$i]}")
+    else
+      workers_no_pv_vm+=("${WORKER_NAMES[$i]}")
+      workers_no_pv_ip+=("${WORKER_IPS[$i]}")
+    fi
+  done
+
+  for i in "${!workers_no_pv_vm[@]}"; do
+    ORDERED_UPGRADE_VMS+=("${workers_no_pv_vm[$i]}")
+    ORDERED_UPGRADE_IPS+=("${workers_no_pv_ip[$i]}")
+  done
+
+  for i in "${!workers_pv_vm[@]}"; do
+    ORDERED_UPGRADE_VMS+=("${workers_pv_vm[$i]}")
+    ORDERED_UPGRADE_IPS+=("${workers_pv_ip[$i]}")
+  done
+
+  for i in "${!CP_NAMES[@]}"; do
+    if (( i > 0 )); then
+      ORDERED_UPGRADE_VMS+=("${CP_NAMES[$i]}")
+      ORDERED_UPGRADE_IPS+=("${CP_IPS[$i]}")
+    fi
+  done
+
+  if [[ ${#CP_NAMES[@]} -gt 0 ]]; then
+    ORDERED_UPGRADE_VMS+=("${CP_NAMES[0]}")
+    ORDERED_UPGRADE_IPS+=("${CP_IPS[0]}")
+  fi
+}

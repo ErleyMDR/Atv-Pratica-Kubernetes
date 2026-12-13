@@ -1,0 +1,271 @@
+2026-12-12T22:07:12-03:00 | HTTP 200 | 0.023934s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-4nn2f","ip":"10.244.4.29"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:07:14-03:00 | HTTP 200 | 0.137055s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:07:17-03:00 | HTTP 200 | 0.080541s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:07:19-03:00 | HTTP 200 | 0.026679s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:07:21-03:00 | HTTP 200 | 0.016912s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:07:23-03:00 | HTTP 200 | 0.035923s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:07:25-03:00 | HTTP 200 | 0.013101s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:07:27-03:00 | HTTP 200 | 0.070335s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:07:29-03:00 | HTTP 200 | 0.003964s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:07:31-03:00 | HTTP 200 | 0.011886s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:07:33-03:00 | HTTP 200 | 0.022718s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:07:35-03:00 | HTTP 200 | 0.003735s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:07:37-03:00 | HTTP 200 | 0.004258s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:07:39-03:00 | HTTP 200 | 0.093048s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:07:41-03:00 | HTTP 200 | 0.008218s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:07:43-03:00 | HTTP 200 | 0.004895s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:07:45-03:00 | HTTP 200 | 0.115038s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:07:47-03:00 | HTTP 200 | 0.074887s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:07:49-03:00 | HTTP 200 | 0.052502s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:07:52-03:00 | HTTP 200 | 0.027996s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:07:54-03:00 | HTTP 200 | 0.004148s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:07:56-03:00 | HTTP 200 | 0.020490s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:07:58-03:00 | HTTP 200 | 0.022685s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:08:00-03:00 | HTTP 200 | 0.010644s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:08:02-03:00 | HTTP 200 | 0.007507s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:08:04-03:00 | HTTP 200 | 0.065020s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:08:06-03:00 | HTTP 200 | 0.003312s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:08:08-03:00 | HTTP 200 | 0.066401s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:08:10-03:00 | HTTP 200 | 0.004400s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:08:12-03:00 | HTTP 200 | 0.346623s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:08:14-03:00 | HTTP 200 | 0.099159s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:08:16-03:00 | HTTP 200 | 0.097723s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:08:19-03:00 | HTTP 200 | 0.015540s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:08:21-03:00 | HTTP 200 | 0.007528s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:08:23-03:00 | HTTP 200 | 0.002575s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:08:25-03:00 | HTTP 200 | 0.173737s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:08:27-03:00 | HTTP 200 | 0.116128s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:08:29-03:00 | HTTP 200 | 0.008937s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:08:31-03:00 | HTTP 200 | 0.026332s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:08:33-03:00 | HTTP 200 | 0.006596s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:08:35-03:00 | HTTP 200 | 0.025146s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:08:37-03:00 | HTTP 200 | 0.116475s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:08:39-03:00 | HTTP 200 | 0.075040s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:08:41-03:00 | HTTP 200 | 0.058797s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:08:43-03:00 | HTTP 200 | 0.121862s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:08:45-03:00 | HTTP 200 | 0.053885s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:08:48-03:00 | HTTP 200 | 0.122192s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:08:50-03:00 | HTTP 200 | 0.023287s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:08:52-03:00 | HTTP 200 | 0.043951s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:08:54-03:00 | HTTP 200 | 0.004832s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:08:56-03:00 | HTTP 200 | 0.003767s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:08:58-03:00 | HTTP 200 | 0.018099s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:09:00-03:00 | HTTP 200 | 0.004599s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:09:02-03:00 | HTTP 200 | 0.003147s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnjsv","ip":"10.244.1.47"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:09:04-03:00 | HTTP 200 | 0.146645s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:09:06-03:00 | HTTP 200 | 0.117989s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:09:08-03:00 | HTTP 200 | 0.159334s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:09:10-03:00 | HTTP 200 | 0.147814s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:09:13-03:00 | HTTP 200 | 0.150823s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:09:15-03:00 | HTTP 200 | 0.115575s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:09:17-03:00 | HTTP 200 | 0.078393s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:09:19-03:00 | HTTP 200 | 0.783815s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:09:22-03:00 | HTTP 200 | 0.026947s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:09:24-03:00 | HTTP 200 | 0.004937s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:09:26-03:00 | HTTP 200 | 0.085576s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:09:28-03:00 | HTTP 200 | 0.376079s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:09:30-03:00 | HTTP 200 | 0.111250s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:09:32-03:00 | HTTP 200 | 0.172860s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:09:35-03:00 | HTTP 200 | 0.117859s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:09:37-03:00 | HTTP 200 | 0.110999s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:09:39-03:00 | HTTP 200 | 0.139749s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:09:41-03:00 | HTTP 200 | 0.127986s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:09:43-03:00 | HTTP 200 | 0.050956s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:09:45-03:00 | HTTP 200 | 0.003730s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:09:47-03:00 | HTTP 200 | 0.095883s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:09:49-03:00 | HTTP 200 | 0.076933s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:09:51-03:00 | HTTP 200 | 0.181283s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:09:54-03:00 | HTTP 200 | 0.077756s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-qtgx5","ip":"10.244.5.28"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:09:56-03:00 | HTTP 200 | 0.967704s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:09:59-03:00 | HTTP 200 | 0.051460s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:10:01-03:00 | HTTP 200 | 0.009061s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:03-03:00 | HTTP 000 | 0.000578000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:05-03:00 | HTTP 000 | 0.000610000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:07-03:00 | HTTP 000 | 0.000664000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:09-03:00 | HTTP 000 | 0.000533000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:11-03:00 | HTTP 000 | 0.000769000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:13-03:00 | HTTP 000 | 0.000709000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:15-03:00 | HTTP 000 | 0.000662000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:17-03:00 | HTTP 000 | 0.000683000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:19-03:00 | HTTP 000 | 0.000477000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:21-03:00 | HTTP 000 | 0.000578000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:23-03:00 | HTTP 000 | 0.000339000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:25-03:00 | HTTP 000 | 0.000563000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:27-03:00 | HTTP 000 | 0.000613000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:29-03:00 | HTTP 000 | 0.000363000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:31-03:00 | HTTP 000 | 0.000698000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:33-03:00 | HTTP 000 | 0.000782000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:35-03:00 | HTTP 000 | 0.000593000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:37-03:00 | HTTP 000 | 0.000627000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:39-03:00 | HTTP 000 | 0.000629000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:41-03:00 | HTTP 000 | 0.000408000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:43-03:00 | HTTP 000 | 0.000443000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:45-03:00 | HTTP 000 | 0.000444000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:47-03:00 | HTTP 000 | 0.000646000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:49-03:00 | HTTP 000 | 0.000655000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:51-03:00 | HTTP 000 | 0.000572000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:53-03:00 | HTTP 000 | 0.000501000 3.000s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:55-03:00 | HTTP 200 | 0.007278s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:10:57-03:00 | HTTP 200 | 0.005427s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:10:59-03:00 | HTTP 200 | 0.003969s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:11:01-03:00 | HTTP 200 | 0.005442s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:11:03-03:00 | HTTP 200 | 0.002572s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:11:05-03:00 | HTTP 200 | 0.003004s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:11:07-03:00 | HTTP 200 | 0.001979s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:11:09-03:00 | HTTP 200 | 0.004950s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:11:11-03:00 | HTTP 200 | 0.004367s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:11:13-03:00 | HTTP 200 | 0.003477s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:11:15-03:00 | HTTP 200 | 0.004254s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:11:18-03:00 | HTTP 200 | 0.004961s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:11:20-03:00 | HTTP 200 | 0.003750s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:11:22-03:00 | HTTP 200 | 0.004675s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:11:24-03:00 | HTTP 200 | 0.003924s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:11:26-03:00 | HTTP 200 | 0.010942s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:11:28-03:00 | HTTP 200 | 0.004482s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:11:30-03:00 | HTTP 200 | 0.003049s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:11:32-03:00 | HTTP 200 | 0.003934s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:11:34-03:00 | HTTP 200 | 0.004830s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:11:36-03:00 | HTTP 200 | 0.003459s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:11:38-03:00 | HTTP 200 | 0.002346s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:11:40-03:00 | HTTP 200 | 0.004009s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:11:42-03:00 | HTTP 200 | 0.004496s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:11:44-03:00 | HTTP 200 | 0.004037s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:11:46-03:00 | HTTP 200 | 0.010943s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:11:48-03:00 | HTTP 200 | 0.004168s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:11:50-03:00 | HTTP 200 | 0.004458s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:11:52-03:00 | HTTP 200 | 0.004955s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:11:54-03:00 | HTTP 200 | 0.004086s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:11:56-03:00 | HTTP 200 | 0.003420s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:11:58-03:00 | HTTP 200 | 0.003442s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:12:00-03:00 | HTTP 200 | 0.003050s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:12:02-03:00 | HTTP 200 | 0.004347s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:12:04-03:00 | HTTP 200 | 0.004290s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:12:06-03:00 | HTTP 200 | 0.004900s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:12:08-03:00 | HTTP 200 | 0.002120s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:12:10-03:00 | HTTP 200 | 0.004296s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:12:12-03:00 | HTTP 200 | 0.003690s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:12:14-03:00 | HTTP 200 | 0.004503s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:12:16-03:00 | HTTP 200 | 0.003286s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:12:18-03:00 | HTTP 200 | 0.005402s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:12:20-03:00 | HTTP 200 | 0.003258s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:12:22-03:00 | HTTP 200 | 0.004734s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:12:24-03:00 | HTTP 200 | 0.003863s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:12:26-03:00 | HTTP 200 | 0.005094s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:12:28-03:00 | HTTP 200 | 0.003885s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:12:30-03:00 | HTTP 200 | 0.005284s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:12:32-03:00 | HTTP 200 | 0.002969s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:12:34-03:00 | HTTP 200 | 0.004878s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:12:36-03:00 | HTTP 200 | 0.004712s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:12:38-03:00 | HTTP 200 | 0.002765s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:12:40-03:00 | HTTP 200 | 0.002311s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:12:42-03:00 | HTTP 200 | 0.004575s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:12:44-03:00 | HTTP 200 | 0.002543s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:12:46-03:00 | HTTP 200 | 0.002738s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:12:48-03:00 | HTTP 200 | 0.004033s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:12:50-03:00 | HTTP 200 | 0.005313s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:12:52-03:00 | HTTP 200 | 0.003959s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:12:55-03:00 | HTTP 200 | 0.002923s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:12:57-03:00 | HTTP 200 | 0.002195s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:12:59-03:00 | HTTP 200 | 0.004930s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:13:01-03:00 | HTTP 200 | 0.004388s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:13:03-03:00 | HTTP 200 | 0.005626s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:13:05-03:00 | HTTP 200 | 0.003576s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:13:07-03:00 | HTTP 200 | 0.003828s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:13:09-03:00 | HTTP 200 | 0.003936s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:13:11-03:00 | HTTP 200 | 0.003533s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:13:13-03:00 | HTTP 200 | 0.002432s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:13:15-03:00 | HTTP 200 | 0.004477s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:13:17-03:00 | HTTP 200 | 0.003991s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:13:19-03:00 | HTTP 200 | 0.004685s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:13:21-03:00 | HTTP 200 | 0.004051s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:13:23-03:00 | HTTP 200 | 0.004537s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:13:25-03:00 | HTTP 200 | 0.002985s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:13:27-03:00 | HTTP 200 | 0.004722s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:13:29-03:00 | HTTP 200 | 0.004229s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:13:31-03:00 | HTTP 200 | 0.003330s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:13:33-03:00 | HTTP 200 | 0.002788s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:13:35-03:00 | HTTP 200 | 0.004935s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:13:37-03:00 | HTTP 200 | 0.003402s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:13:39-03:00 | HTTP 200 | 0.003005s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:13:41-03:00 | HTTP 200 | 0.004055s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:13:43-03:00 | HTTP 200 | 0.005242s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:13:45-03:00 | HTTP 200 | 0.004120s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:13:47-03:00 | HTTP 200 | 0.004601s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:13:49-03:00 | HTTP 200 | 0.003905s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:13:51-03:00 | HTTP 200 | 0.003986s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:13:53-03:00 | HTTP 200 | 0.002497s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:13:55-03:00 | HTTP 200 | 0.004409s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:13:57-03:00 | HTTP 200 | 0.002597s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:13:59-03:00 | HTTP 200 | 0.002384s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:14:01-03:00 | HTTP 200 | 0.004230s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:14:03-03:00 | HTTP 200 | 0.004765s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:14:05-03:00 | HTTP 200 | 0.003885s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:14:07-03:00 | HTTP 200 | 0.004855s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:14:09-03:00 | HTTP 200 | 0.003573s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:14:11-03:00 | HTTP 200 | 0.002089s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:14:13-03:00 | HTTP 200 | 0.002314s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:14:15-03:00 | HTTP 200 | 0.002566s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:14:17-03:00 | HTTP 200 | 0.002732s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:14:19-03:00 | HTTP 200 | 0.005203s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:14:21-03:00 | HTTP 200 | 0.002909s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:14:23-03:00 | HTTP 200 | 0.003148s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:14:25-03:00 | HTTP 200 | 0.002512s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:14:27-03:00 | HTTP 200 | 0.003371s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:14:29-03:00 | HTTP 200 | 0.004123s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:14:31-03:00 | HTTP 200 | 0.005220s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:14:34-03:00 | HTTP 200 | 0.004140s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:14:36-03:00 | HTTP 200 | 0.003237s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:14:38-03:00 | HTTP 200 | 0.002910s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:14:40-03:00 | HTTP 200 | 0.004654s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:14:42-03:00 | HTTP 200 | 0.009300s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:14:44-03:00 | HTTP 200 | 0.003660s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:14:46-03:00 | HTTP 200 | 0.004386s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:14:48-03:00 | HTTP 200 | 0.004160s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:14:50-03:00 | HTTP 200 | 0.008520s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:14:52-03:00 | HTTP 200 | 0.003185s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:14:54-03:00 | HTTP 200 | 0.003074s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:14:56-03:00 | HTTP 200 | 0.005868s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:14:58-03:00 | HTTP 200 | 0.004124s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:15:00-03:00 | HTTP 200 | 0.004583s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:15:02-03:00 | HTTP 200 | 0.004319s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:15:04-03:00 | HTTP 200 | 0.004693s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:15:06-03:00 | HTTP 200 | 0.003529s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:15:08-03:00 | HTTP 200 | 0.002573s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:15:10-03:00 | HTTP 200 | 0.004919s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:15:12-03:00 | HTTP 200 | 0.004068s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:15:14-03:00 | HTTP 200 | 0.003434s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:15:16-03:00 | HTTP 200 | 0.004676s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:15:18-03:00 | HTTP 200 | 0.003882s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:15:20-03:00 | HTTP 200 | 0.004577s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:15:22-03:00 | HTTP 200 | 0.018638s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:15:24-03:00 | HTTP 200 | 0.007133s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:15:26-03:00 | HTTP 200 | 0.007984s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:15:28-03:00 | HTTP 200 | 0.003279s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:15:30-03:00 | HTTP 200 | 0.002325s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:15:32-03:00 | HTTP 200 | 0.003984s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:15:34-03:00 | HTTP 200 | 0.003866s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:15:36-03:00 | HTTP 200 | 0.004558s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:15:38-03:00 | HTTP 200 | 0.002234s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:15:40-03:00 | HTTP 200 | 0.004404s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:15:42-03:00 | HTTP 200 | 0.004968s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:15:44-03:00 | HTTP 200 | 0.004678s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:15:46-03:00 | HTTP 200 | 0.003548s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:15:48-03:00 | HTTP 200 | 0.004732s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:15:50-03:00 | HTTP 200 | 0.002391s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:15:52-03:00 | HTTP 200 | 0.003139s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:15:54-03:00 | HTTP 200 | 0.004804s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:15:56-03:00 | HTTP 200 | 0.034832s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:15:58-03:00 | HTTP 200 | 0.004298s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:16:00-03:00 | HTTP 200 | 0.004777s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:16:03-03:00 | HTTP 200 | 0.003879s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:16:05-03:00 | HTTP 200 | 0.004108s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:16:07-03:00 | HTTP 200 | 0.004053s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:16:09-03:00 | HTTP 200 | 0.004907s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:16:11-03:00 | HTTP 200 | 0.017261s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:16:13-03:00 | HTTP 200 | 0.004595s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:16:15-03:00 | HTTP 200 | 0.004361s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:16:17-03:00 | HTTP 200 | 0.005119s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:16:19-03:00 | HTTP 200 | 0.003865s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:16:21-03:00 | HTTP 200 | 0.005068s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:16:23-03:00 | HTTP 200 | 0.003717s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:16:25-03:00 | HTTP 200 | 0.005057s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1

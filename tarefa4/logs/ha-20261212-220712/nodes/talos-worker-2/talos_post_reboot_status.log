@@ -1,0 +1,28 @@
+=== talosctl version (192.168.56.212) — 2026-12-12T22:09:38-03:00 ===
+Client:
+	Tag:         v1.14.5
+	SHA:         dad8d3ed
+	Built:       
+	Go version:  go1.26.10
+	OS/Arch:     linux/amd64
+Server:
+	NODE:        192.168.56.212
+	Tag:         v1.15.0-rc.0
+	SHA:         0589c176
+	Built:       
+	Go version:  go1.27.5
+	OS/Arch:     linux/amd64
+	Enabled:     RBAC
+
+=== talosctl service ===
+NODE             SERVICE      STATE     HEALTH   LAST CHANGE    LAST EVENT
+192.168.56.212   apid         Running   OK       -2h5m17s ago   Health check successful
+192.168.56.212   auditd       Running   OK       -2h5m6s ago    Health check successful
+192.168.56.212   containerd   Running   OK       -2h5m6s ago    Health check successful
+192.168.56.212   cri          Running   OK       -2h5m17s ago   Health check successful
+192.168.56.212   dashboard    Running   ?        -2h5m16s ago   Process Process(["/sbin/dashboard"]) started with PID 389
+192.168.56.212   kubelet      Running   OK       10s ago        Health check successful
+192.168.56.212   machined     Running   OK       -2h5m6s ago    Health check successful
+192.168.56.212   sandboxd     Running   OK       -2h5m17s ago   Health check successful
+192.168.56.212   syslogd      Running   OK       -2h5m6s ago    Health check successful
+192.168.56.212   udevd        Running   OK       -2h5m16s ago   Health check successful

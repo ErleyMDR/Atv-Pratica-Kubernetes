@@ -1,0 +1,13 @@
+2026-12-12T22:18:31-03:00 | HTTP 200 | 0.004700s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-jnnpp","ip":"10.244.4.34"},"node":{"name": "talos-84o-cj6","ip":"1
+2026-12-12T22:18:33-03:00 | HTTP 200 | 0.002330s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:18:35-03:00 | HTTP 200 | 0.002831s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:18:37-03:00 | HTTP 200 | 0.003953s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-tjsrx","ip":"10.244.5.31"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:18:39-03:00 | HTTP 200 | 0.002639s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:18:41-03:00 | HTTP 200 | 0.002184s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-tjsrx","ip":"10.244.5.31"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:18:43-03:00 | HTTP 200 | 0.002467s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:18:45-03:00 | HTTP 200 | 0.004881s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-tjsrx","ip":"10.244.5.31"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:18:47-03:00 | HTTP 200 | 0.005397s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:18:49-03:00 | HTTP 200 | 0.004922s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-tjsrx","ip":"10.244.5.31"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:18:51-03:00 | HTTP 200 | 0.003378s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1
+2026-12-12T22:18:53-03:00 | HTTP 200 | 0.003023s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-tjsrx","ip":"10.244.5.31"},"node":{"name": "talos-z8f-e8j","ip":"1
+2026-12-12T22:18:55-03:00 | HTTP 200 | 0.003574s | {"service":"app-api","pod":{"name":"app-api-f6c4786bd-scn62","ip":"10.244.1.49"},"node":{"name": "talos-xmr-vr2","ip":"1

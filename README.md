@@ -13,7 +13,8 @@ Automação e roteiro prático para criação, inicialização e experimentaçã
 - [5. Passo a Passo — Tarefa 1: Deployment Nginx, Falha de VM e Métricas](#5-passo-a-passo--tarefa-1-deployment-nginx-falha-de-vm-e-métricas)
 - [6. Passo a Passo — Tarefa 2: Configurações, Segredos e Persistência de Dados](#6-passo-a-passo--tarefa-2-configurações-segredos-e-persistência-de-dados)
 - [7. Passo a Passo — Tarefa 3: Redes, Serviços e Ingress](#7-passo-a-passo--tarefa-3-redes-serviços-e-ingress)
-- [8. Diagnóstico e Solução de Problemas](#8-diagnóstico-e-solução-de-problemas)
+- [8. Passo a Passo — Tarefa 4: Manutenção, Upgrades e Imutabilidade do SO](#8-passo-a-passo--tarefa-4-manutenção-upgrades-e-imutabilidade-do-so)
+- [9. Diagnóstico e Solução de Problemas](#9-diagnóstico-e-solução-de-problemas)
 
 ---
 
@@ -41,12 +42,15 @@ Automação e roteiro prático para criação, inicialização e experimentaçã
 │           ├── 01_create_tables.sql       # Criação das tabelas (cadeira, trabalho, tarefa)
 │           ├── 02_insert_into_tables.sql  # Carga inicial idempotente com dados do trabalho
 │           └── 03_alter_table_trabalho.sql# Evolução de schema idempotente (coluna data_entrega)
-└── tarefa3/
-    ├── apps-clusterip.yaml                # Deployments app-web/app-api (Downward API + VM map) e ClusterIPs
-    ├── apps-ingress.yaml                  # Regras Ingress (/web e /api) usando IngressClass traefik
-    ├── discover.sh                        # Inspeciona Flannel/kube-proxy/talosctl links/routes e gera .md
-    ├── setup.sh                           # Instala Traefik via Helm (NodePort) e aplica apps + Ingress
-    └── start.sh                           # Menu interativo para testar load balancing por sufixo de IP
+├── tarefa3/
+│   ├── apps-clusterip.yaml                # Deployments app-web/app-api (Downward API + VM map) e ClusterIPs
+│   ├── apps-ingress.yaml                  # Regras Ingress (/web e /api) usando IngressClass traefik
+│   ├── discover.sh                        # Inspeciona Flannel/kube-proxy/talosctl links/routes e gera .md
+│   ├── setup.sh                           # Instala Traefik via Helm (NodePort) e aplica apps + Ingress
+│   └── start.sh                           # Menu interativo para testar load balancing por sufixo de IP
+└── tarefa4/
+    ├── setup.sh                           # Inventário de versões, dry-run K8s e ordem segura de upgrade
+    └── start.sh                           # Upgrade K8s, rolling upgrade Talos, rollback e monitor 0 downtime
 ```
 
 ---
@@ -371,7 +375,51 @@ O script [start.sh](file:///home/erley/Documentos/pessoal/SD/tarefa3/start.sh) v
 
 ---
 
-## 8. Diagnóstico e Solução de Problemas
+## 8. Passo a Passo — Tarefa 4: Manutenção, Upgrades e Imutabilidade do SO
+
+Os scripts da Tarefa 4 ficam em `tarefa4/` e automatizam o planejamento e a execução do ciclo de vida dos nós (upgrade do **Kubernetes/`kubelet`** via `talosctl upgrade-k8s` e upgrade imutável A/B do **Talos Linux** via `talosctl upgrade` com `kubectl drain` / `uncordon`), além de validar **0 downtime** por meio de um processo paralelo em `curl`.
+
+### 8.1. Inventário, Dry-Run do Kubernetes e Ordem Segura (`tarefa4/setup.sh`)
+
+```bash
+./tarefa4/setup.sh
+```
+
+O script [setup.sh](file:///home/erley/Documentos/pessoal/SD/tarefa4/setup.sh) realiza:
+1. **Inventário de versões:** identifica o cenário (`single` ou `ha`) e lista para cada nó a versão atual do **Kubernetes** (`kubeletVersion`) e do **Talos Linux**, além de detectar quais nós possuem `PersistentVolume` local (`local-path`).
+2. **Dry-run do Kubernetes:** executa `talosctl upgrade-k8s --to <versao> --dry-run` (padrão `1.37.2`) para validar compatibilidade e visualizar as imagens/componentes que serão atualizados.
+3. **Ordem segura de `drain` e `upgrade`:** ordena automaticamente os nós — **Workers sem PV local** primeiro (mantendo até o PostgreSQL da Tarefa 2 disponível durante o 1º nó) → **Workers com PV local** → **Control Planes secundários** → **Control Plane bootstrap** por último (preservando o quórum do `etcd`), gravando `tarefa4/logs/<modo>-<timestamp>/plano_upgrade.md`.
+
+Opções úteis:
+- `--k8s-version <ver>` / `--talos-version <ver>`: define versões alvo (padrão: `1.37.2` e `v1.15.0-rc.0`).
+- `--out-file <path>`: caminho alternativo para o plano Markdown.
+
+### 8.2. Executar Upgrade, Rollback e Validação de 0 Downtime (`tarefa4/start.sh`)
+
+```bash
+./tarefa4/start.sh
+```
+
+O script [start.sh](file:///home/erley/Documentos/pessoal/SD/tarefa4/start.sh) executa:
+1. **Monitor de 0 downtime em processo separado:** inicia um processo em background executando `curl` em loop contínuo contra a rota `/api` da Tarefa 3 (gravando `downtime_monitor.log`) para comprovar que as requisições continuam respondendo `HTTP 200` durante a drenagem e o reboot dos nós.
+2. **Upgrade do Kubernetes (`talosctl upgrade-k8s`):** caso haja nós abaixo da versão alvo (ou com `--force-k8s`), aplica o upgrade dos componentes do Control Plane e do `kubelet` e verifica as mensagens de saída.
+3. **Rolling upgrade imutável do Talos nó a nó:**
+   - Executa `kubectl drain <node> --ignore-daemonsets --delete-emptydir-data --force`.
+   - Executa `talosctl upgrade --image <imagem> --drain=false --wait` (com suporte à flag `--reset-nat` ou retry interativo resetando a NIC NAT do VirtualBox em caso de timeout de rede).
+   - Aguarda o reboot na nova partição A/B, coleta `talosctl version`, `talosctl service kubelet` (`Running/OK`), `talosctl dmesg` e `talosctl logs kubelet`, e devolve o nó ao cluster com `kubectl uncordon`.
+   - **Pausa após o 1º nó** (e entre os demais) aguardando confirmação do usuário: `[c]` continuar para o próximo nó, `[r]` executar **rollback** (`drain` → `talosctl rollback` → `uncordon`) ou `[s]` encerrar aqui.
+4. **Relatório consolidado:** encerra o monitor de `curl` e gera `tarefa4/logs/<modo>-<timestamp>/resumo_tarefa4.md` com versões antes/depois e estatísticas de disponibilidade (`0 downtime`).
+
+Opções úteis:
+- `--reset-nat`: reinicia o link NAT da VM (`setlinkstate1 off/on`) antes de cada `talosctl upgrade`.
+- `--rollback <vm|ip>`: executa fluxo direto de rollback (`drain` → `talosctl rollback` → validação → `uncordon`) em um nó específico.
+- `--image <ref>`: especifica manualmente a imagem do instalador Talos.
+- `--skip-k8s` / `--force-k8s` / `--force-talos`: controla idempotência das etapas.
+- `--monitor-url <url>` / `--no-monitor`: ajusta ou desativa o monitor HTTP em background.
+
+---
+
+## 9. Diagnóstico e Solução de Problemas
 
 Comandos rápidos para investigar qualquer anomalia no cluster:
 

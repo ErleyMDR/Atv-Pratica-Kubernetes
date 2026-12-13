@@ -1,0 +1,92 @@
+192.168.56.202: pulled image factory.talos.dev/metal-installer/376567988ad370138ad8b2698212367b8edcb69b5fd68c80be1f2ec7d603b4ba@sha256:53d3b1b49c9a6f15607c87a9cf67b29719b5958489ddb943f878290824cad618
+192.168.56.202: 2026/12/13 01:13:13 running Talos installer v1.15.0-rc.0
+192.168.56.202: 2026/12/13 01:13:13 running pre-flight checks
+192.168.56.202: 2026/12/13 01:13:13 host Talos version: v1.14.5
+192.168.56.202: 2026/12/13 01:13:13 all pre-flight checks successful
+192.168.56.202: 2026/12/13 01:13:13 probing bootloader on "/dev/sda"
+192.168.56.202: 2026/12/13 01:13:13 GRUB: BOOT partition not found, skipping probing
+192.168.56.202: 2026/12/13 01:13:13 sd-boot: found UKI files: [Talos-v1.14.5.efi]
+192.168.56.202: 2026/12/13 01:13:13 sd-boot: LoaderEntryDefault: Talos-v1.14.5.efi
+192.168.56.202: 2026/12/13 01:13:13 sd-boot: LoaderEntrySelected: talos-v1.14.5.efi
+192.168.56.202: 2026/12/13 01:13:13 sd-boot: LoaderEntryOneShot:
+192.168.56.202: 2026/12/13 01:13:13 sd-boot: LoaderEntryRebootReason: shutdown
+192.168.56.202: 2026/12/13 01:13:13 sd-boot: booted entry: talos-v1.14.5.efi, next boot entry: Talos-v1.14.5.efi
+192.168.56.202: 2026/12/13 01:13:13 found sd-boot bootloader on "/dev/sda"
+192.168.56.202: 2026/12/13 01:13:13 sd-boot: found existing UKIs during upgrade: [Talos-v1.14.5.efi]
+192.168.56.202: 2026/12/13 01:13:13 copying /usr/install/amd64/vmlinuz.efi to /boot/EFI/EFI/Linux/Talos-v1.15.0-rc.0.efi
+192.168.56.202: 2026/12/13 01:13:14 copying /usr/install/amd64/systemd-boot.efi to /boot/EFI/EFI/boot/BOOTX64.efi
+192.168.56.202: 2026/12/13 01:13:14 updating EFI variables
+192.168.56.202: 2026/12/13 01:13:14 using disk gpt with partition 1 and UUID 0d4aefaf-9647-4979-8106-3912453379a5
+192.168.56.202: 2026/12/13 01:13:14 Current BootOrder: [0 2]
+192.168.56.202: 2026/12/13 01:13:14 Existing boot entries: [0 2 3]
+192.168.56.202: 2026/12/13 01:13:14 Found existing Talos Linux UKI boot entries: [3]
+192.168.56.202: 2026/12/13 01:13:14 created Talos Linux UKI boot entry at index 3
+192.168.56.202: 2026/12/13 01:13:14 META: loading from /dev/sda2
+192.168.56.202: 2026/12/13 01:13:14 META: loaded 1 keys
+192.168.56.202: 2026/12/13 01:13:14 META: saving to /dev/sda2
+192.168.56.202: 2026/12/13 01:13:14 META: saved 3 keys
+192.168.56.202: 2026/12/13 01:13:14 installation of v1.15.0-rc.0 complete
+192.168.56.202: Exit code: 0
+192.168.56.202: upgrade completed
+"192.168.56.202": waiting for actor ID
+"192.168.56.202": actor ID: 5268a8a7-d636-4c93-9418-ec00048ee03e
+"192.168.56.202": sequence: reboot action: START
+"192.168.56.202": error: reboot sequence completed
+"192.168.56.202": phase: cleanup action: START
+"192.168.56.202": task: stopAllPods action: START
+"192.168.56.202": task: stopAllPods action: STOP
+"192.168.56.202": phase: cleanup action: STOP
+"192.168.56.202": phase: preShutdown action: START
+"192.168.56.202": task: preShutdownServices action: START
+"192.168.56.202": task: preShutdownServices action: STOP
+"192.168.56.202": phase: preShutdown action: STOP
+"192.168.56.202": phase: dbus action: START
+"192.168.56.202": task: stopDBus action: START
+"192.168.56.202": task: stopDBus action: STOP
+"192.168.56.202": phase: dbus action: STOP
+"192.168.56.202": phase: denyNewServices action: START
+"192.168.56.202": task: denyNewServices action: START
+"192.168.56.202": task: denyNewServices action: STOP
+"192.168.56.202": phase: denyNewServices action: STOP
+"192.168.56.202": phase: stopContainers action: START
+"192.168.56.202": task: teardownContainerLifecycle action: START
+"192.168.56.202": task: teardownContainerLifecycle action: STOP
+"192.168.56.202": phase: stopContainers action: STOP
+"192.168.56.202": phase: stopServices action: START
+"192.168.56.202": task: stopServicesForUpgrade action: START
+"192.168.56.202": task: stopServicesForUpgrade action: STOP
+"192.168.56.202": phase: stopServices action: STOP
+"192.168.56.202": phase: umount action: START
+"192.168.56.202": task: unmountPodMounts action: START
+"192.168.56.202": task: unmountPodMounts action: STOP
+"192.168.56.202": phase: umount action: STOP
+"192.168.56.202": phase: unmountBind action: START
+"192.168.56.202": task: unmountSystemDiskBindMounts action: START
+"192.168.56.202": task: unmountSystemDiskBindMounts action: STOP
+"192.168.56.202": phase: unmountBind action: STOP
+"192.168.56.202": phase: unmountPromotable action: START
+"192.168.56.202": task: unmountPromotableSystemPartitions action: START
+"192.168.56.202": task: unmountPromotableSystemPartitions action: STOP
+"192.168.56.202": phase: unmountPromotable action: STOP
+"192.168.56.202": phase: unmountSystem action: START
+"192.168.56.202": task: unmountEphemeralPartition action: START
+"192.168.56.202": task: unmountEphemeralPartition action: STOP
+"192.168.56.202": phase: unmountSystem action: STOP
+"192.168.56.202": phase: volumeFinalize action: START
+"192.168.56.202": task: teardownLifecycle action: START
+"192.168.56.202": task: teardownLifecycle action: STOP
+"192.168.56.202": phase: volumeFinalize action: STOP
+"192.168.56.202": phase: stopEverything action: START
+"192.168.56.202": task: stopAllServices action: START
+"192.168.56.202": error: stopAllServices task completed
+"192.168.56.202": unavailable, retrying...
+"192.168.56.202": unavailable, retrying...
+"192.168.56.202": unavailable, retrying...
+"192.168.56.202": unavailable, retrying...
+"192.168.56.202": unavailable, retrying...
+"192.168.56.202": unavailable, retrying...
+"192.168.56.202": unavailable, retrying...
+"192.168.56.202": unavailable, retrying...
+"192.168.56.202": unavailable, retrying...
+"192.168.56.202": events check condition met
+"192.168.56.202": post check passed
